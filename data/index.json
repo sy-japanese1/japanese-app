@@ -1,0 +1,12 @@
+{
+ "situations": [
+  {
+   "id": "restaurant-order",
+   "topic": "식사·쇼핑",
+   "title": "식당 주문",
+   "titleJa": "レストランで注文",
+   "count": 100,
+   "file": "data/restaurant-order.json"
+  }
+ ]
+}

@@ -1,0 +1,524 @@
+// 화면과 연습 흐름
+(function () {
+  'use strict';
+
+  const $ = (sel) => document.querySelector(sel);
+  const app = $('#app');
+
+  // ---------- 저장 (휴대폰 브라우저 안에만 저장, 로그인 없음) ----------
+  const store = {
+    get(key, def) {
+      try {
+        const v = localStorage.getItem('jp-app:' + key);
+        return v === null ? def : JSON.parse(v);
+      } catch (e) {
+        return def;
+      }
+    },
+    set(key, v) {
+      try {
+        localStorage.setItem('jp-app:' + key, JSON.stringify(v));
+      } catch (e) {
+        /* 저장 공간이 없으면 무시 */
+      }
+    },
+  };
+
+  const settings = Object.assign(
+    { rate: 0.9, pitch: 1.1, showFurigana: true, showRomaji: true, hideJapanese: false },
+    store.get('settings', {})
+  );
+
+  // ---------- 작은 도우미 ----------
+  function el(tag, attrs, ...children) {
+    const e = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (k === 'class') e.className = v;
+      else if (k === 'text') e.textContent = v;
+      else if (k.startsWith('on')) e.addEventListener(k.slice(2), v);
+      else if (v !== false && v !== null && v !== undefined) e.setAttribute(k, v === true ? '' : v);
+    }
+    for (const c of children.flat()) if (c !== null && c !== undefined && c !== false) e.append(c.nodeType ? c : document.createTextNode(c));
+    return e;
+  }
+
+  function rubyNode(segs) {
+    const span = el('span', { class: 'ja', lang: 'ja' });
+    for (const s of segs) {
+      if (s[1]) span.append(el('ruby', {}, s[0], el('rt', { text: s[1] })));
+      else span.append(s[0]);
+    }
+    return span;
+  }
+
+  const say = (text, slow) => Speech.speak(text, { rate: slow ? Math.max(0.6, settings.rate - 0.3) : settings.rate, pitch: settings.pitch });
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+
+  // ---------- 데이터 ----------
+  let situation = null; // 지금은 식당 주문 하나
+  let byId = new Map();
+
+  async function loadData() {
+    const index = await (await fetch('data/index.json')).json();
+    const first = index.situations[0];
+    situation = await (await fetch(first.file)).json();
+    byId = new Map(situation.sentences.map((s) => [s.id, s]));
+  }
+
+  // ---------- 채점 사전 (kuromoji) ----------
+  let dictState = 'loading';
+  function loadDictionary() {
+    if (!window.kuromoji) {
+      dictState = 'failed';
+      return;
+    }
+    Kana.init('https://cdn.jsdelivr.net/npm/kuromoji@0.1.2/dict/')
+      .then(() => {
+        dictState = 'ready';
+        refreshStatus();
+      })
+      .catch(() => {
+        dictState = 'failed';
+        refreshStatus();
+      });
+  }
+
+  // ---------- 상태 표시 ----------
+  let statusBox = null;
+  function refreshStatus() {
+    if (!statusBox) return;
+    const problems = [];
+    const notes = [];
+    if (!Speech.canSpeak) problems.push('이 브라우저는 소리 내어 읽기를 지원하지 않아요.');
+    else if (!Speech.voiceName()) problems.push('일본어 목소리를 찾지 못했어요. 휴대폰 설정에서 일본어 음성 데이터를 내려받아 주세요.');
+    else notes.push('목소리: ' + Speech.voiceName());
+    if (!Speech.canListen) problems.push('이 브라우저는 음성 인식을 지원하지 않아요. 크롬으로 열어 주세요.');
+    if (dictState === 'loading') notes.push('채점 사전 내려받는 중 (처음 한 번만, 약 17MB)…');
+    if (dictState === 'failed') problems.push('채점 사전을 못 받았어요. 인터넷 연결을 확인하고 새로고침해 주세요.');
+    statusBox.className = 'status ' + (problems.length ? 'bad' : dictState === 'ready' ? 'ok' : '');
+    statusBox.textContent = problems.concat(notes).join(' · ') || '준비 완료';
+  }
+
+  // ---------- 화면: 처음 ----------
+  function setHeader(title, showBack) {
+    $('#title').textContent = title;
+    $('#back').hidden = !showBack;
+  }
+
+  function showHome() {
+    Speech.stopSpeaking();
+    setHeader('나만의 일본어 회화', false);
+    app.replaceChildren();
+    statusBox = el('div', { class: 'status' });
+    app.append(statusBox);
+    refreshStatus();
+
+    const s = situation;
+    const core = s.sentences.filter((x) => x.kind === 'core');
+    const vars = s.sentences.filter((x) => x.kind === 'variation');
+    const done = store.get('done', {});
+    const doneCount = (ids) => ids.filter((id) => done[id]).length;
+
+    const menu = el('div', { class: 'menu' });
+    s.dialogs.forEach((d, i) => {
+      const ids = d.turns.map((t) => t.me);
+      menu.append(
+        el('button', { class: 'btn', onclick: () => startDialog(i) }, `대화 ${i + 1}. ${d.title}`, el('span', { class: 'count', text: `${doneCount(ids)}/${ids.length}` }))
+      );
+    });
+    menu.append(
+      el('button', { class: 'btn', onclick: () => startList('core') }, '핵심 문장', el('span', { class: 'count', text: `${doneCount(core.map((x) => x.id))}/${core.length}` })),
+      el('button', { class: 'btn', onclick: () => startList('variation') }, '바꿔 말하기', el('span', { class: 'count', text: `${doneCount(vars.map((x) => x.id))}/${vars.length}` }))
+    );
+
+    app.append(el('div', { class: 'card' }, el('h2', { text: `${s.title} · ${s.titleJa}` }), el('p', { class: 'muted', text: `${s.count}문장 · 대화 5개, 핵심 문장 30개, 바꿔 말하기 20개` }), menu));
+
+    // 이상해요 목록
+    const flags = store.get('flags', []);
+    const review = store.get('review', []);
+    const extra = el('div', { class: 'card' }, el('h2', { text: '내가 표시한 것' }));
+    extra.append(el('p', { class: 'muted', text: `이상해요: ${flags.length}개 · 복습 목록: ${review.length}개` }));
+    if (flags.length) {
+      const text = flags.map((f) => `[${f.id}] ${f.ja}\n  들린 말: ${f.heard || '-'} / 판정: ${f.verdict || '-'}`).join('\n');
+      extra.append(
+        el('pre', { class: 'flags', text }),
+        el('button', {
+          class: 'btn small',
+          text: '복사하기 (Claude에게 보내기용)',
+          onclick: async (e) => {
+            try {
+              await navigator.clipboard.writeText(text);
+              e.target.textContent = '복사했어요';
+            } catch (err) {
+              e.target.textContent = '복사 실패: 위 글을 길게 눌러 복사해 주세요';
+            }
+          },
+        }),
+        el('button', {
+          class: 'btn small',
+          text: '목록 비우기',
+          onclick: () => {
+            if (confirm('이상해요 목록을 비울까요?')) {
+              store.set('flags', []);
+              showHome();
+            }
+          },
+        })
+      );
+    }
+    app.append(extra);
+  }
+
+  // ---------- 연습 ----------
+  // practice = { title, items: [{ app?, id }], index, failCount, retryCount, detour? }
+  let practice = null;
+
+  function startDialog(i) {
+    const d = situation.dialogs[i];
+    practice = { title: `대화 ${i + 1}. ${d.title}`, items: d.turns.map((t) => ({ app: t.app, id: t.me })), index: 0 };
+    showItem(true);
+  }
+
+  function startList(kind) {
+    const items = situation.sentences.filter((s) => s.kind === kind).map((s) => ({ id: s.id }));
+    practice = { title: kind === 'core' ? '핵심 문장' : '바꿔 말하기', items, index: 0 };
+    showItem(true);
+  }
+
+  function currentTarget() {
+    return practice.detour ? byId.get(practice.detour) : byId.get(practice.items[practice.index].id);
+  }
+
+  let resultBox = null;
+  let micBtn = null;
+  let lastHeard = '';
+  let lastVerdict = '';
+
+  async function showItem(autoplay) {
+    Speech.stopSpeaking();
+    const item = practice.items[practice.index];
+    const target = currentTarget();
+    practice.failCount = 0;
+    practice.retryCount = 0;
+    lastHeard = '';
+    lastVerdict = '';
+    setHeader(practice.title, true);
+    app.replaceChildren();
+
+    app.append(el('div', { class: 'progress', text: `${practice.index + 1} / ${practice.items.length}` }));
+
+    if (item.app && !practice.detour) {
+      app.append(
+        el(
+          'div',
+          { class: 'bubble' },
+          el('div', { class: 'who', text: '店員 (점원)' }),
+          settings.showFurigana ? rubyNode(item.app.ruby) : el('span', { class: 'ja', lang: 'ja', text: item.app.ja }),
+          el('div', { class: 'ko muted', text: item.app.ko }),
+          el('button', { class: 'btn small', text: '🔊 다시 듣기', onclick: () => say(item.app.ja) })
+        )
+      );
+    }
+
+    const cls = ['card', 'mine'];
+    if (!settings.showFurigana) cls.push('no-furigana');
+    if (settings.hideJapanese) cls.push('hidden-ja');
+    const card = el(
+      'div',
+      { class: cls.join(' ') },
+      el('div', { class: 'label', text: practice.detour ? '말하려던 문장으로 연습' : '내가 말할 문장' }),
+      rubyNode(target.ruby),
+      settings.showRomaji ? el('div', { class: 'romaji', text: target.romaji }) : null,
+      el('div', { class: 'ko', text: target.ko }),
+      el(
+        'div',
+        { class: 'row' },
+        el('button', { class: 'btn', text: '🔊 듣기', onclick: () => say(target.ja) }),
+        el('button', { class: 'btn', text: '🐢 느리게', onclick: () => say(target.ja, true) })
+      )
+    );
+    app.append(card);
+
+    micBtn = el('button', { class: 'mic', 'aria-label': '말하기', text: '🎤', onclick: onMic });
+    app.append(micBtn, el('div', { class: 'mic-hint', text: '버튼을 누르고 일본어로 말하세요' }));
+
+    resultBox = el('div');
+    app.append(resultBox);
+
+    // 마이크가 안 될 때·시험할 때: 글자로 입력해서 채점
+    const input = el('input', { type: 'text', lang: 'ja', placeholder: '일본어로 입력하고 엔터' });
+    const typed = el(
+      'details',
+      { class: 'typed' },
+      el('summary', { class: 'muted', text: '글자로 입력해서 채점하기' }),
+      el(
+        'form',
+        {
+          onsubmit: (e) => {
+            e.preventDefault();
+            if (input.value.trim()) handleHeard([input.value.trim()]);
+          },
+        },
+        input
+      )
+    );
+    app.append(typed);
+
+    app.append(
+      el(
+        'div',
+        { class: 'row' },
+        el('button', { class: 'btn', text: '‹ 이전', disabled: practice.index === 0 && !practice.detour, onclick: () => move(-1) }),
+        el('button', { class: 'btn', text: '이상해요', onclick: flagCurrent }),
+        el('button', { class: 'btn', text: '다음 ›', onclick: () => move(1) })
+      )
+    );
+
+    if (autoplay) {
+      // 계획서 흐름: 점원 대사 → 내가 말할 문장을 먼저 들려준다
+      if (item.app && !practice.detour) {
+        await say(item.app.ja);
+        await wait(400);
+      }
+      if (currentTarget() === target) await say(target.ja);
+    }
+  }
+
+  function move(step) {
+    if (practice.detour) {
+      practice.detour = null;
+      return showItem(false);
+    }
+    const next = practice.index + step;
+    if (next < 0) return;
+    if (next >= practice.items.length) return showFinished();
+    practice.index = next;
+    showItem(true);
+  }
+
+  function showFinished() {
+    Speech.stopSpeaking();
+    app.replaceChildren(
+      el(
+        'div',
+        { class: 'card' },
+        el('h2', { text: '끝까지 했어요! お疲れさまでした。' }),
+        el('p', { class: 'muted', text: practice.title }),
+        el('button', { class: 'btn primary', text: '처음 화면으로', onclick: showHome })
+      )
+    );
+    say('お疲れさまでした。');
+  }
+
+  function flagCurrent(e) {
+    const t = currentTarget();
+    const flags = store.get('flags', []);
+    flags.push({ id: t.id, ja: t.ja, heard: lastHeard, verdict: lastVerdict, at: new Date().toISOString() });
+    store.set('flags', flags);
+    e.target.textContent = '표시했어요 ✓';
+  }
+
+  async function onMic() {
+    if (micBtn.classList.contains('listening')) {
+      Speech.stopListening();
+      return;
+    }
+    micBtn.classList.add('listening');
+    resultBox.replaceChildren(el('p', { class: 'mic-hint', text: '듣고 있어요… 말이 끝나면 잠시 기다리세요' }));
+    const res = await Speech.listen();
+    micBtn.classList.remove('listening');
+    if (res.ok) return handleHeard(res.texts);
+    if (res.error === 'not-allowed' || res.error === 'service-not-allowed') {
+      return showMessage('retry', '마이크를 쓸 수 없어요', '브라우저가 마이크 사용을 막았어요. 주소창 왼쪽 자물쇠 아이콘 → 권한 → 마이크 허용을 눌러 주세요.');
+    }
+    if (res.error === 'unsupported') return showMessage('retry', '음성 인식이 안 돼요', '크롬 브라우저로 열어 주세요. 아래 "글자로 입력"으로도 채점할 수 있어요.');
+    if (res.error === 'network') return showMessage('retry', '인터넷 연결이 필요해요', '음성 인식은 인터넷이 있어야 해요.');
+    // 아무 말도 못 알아들음 → 다시 듣기 판정
+    handleJudged({ verdict: 'retry', score: 0 }, '');
+  }
+
+  function showMessage(kind, head, body) {
+    resultBox.replaceChildren(el('div', { class: 'result ' + kind }, el('div', { class: 'head', text: head }), el('div', { text: body })));
+  }
+
+  // 인식 후보 여러 개 중: 첫 후보로 판정하되, 첫 후보가 '다시'나 '되묻기'이고 다른 후보가 맞으면 그것을 쓴다
+  function handleHeard(texts) {
+    const target = currentTarget();
+    const others = situation.sentences;
+    const judged = texts.map((t) => ({ text: t, r: Scoring.judge(Kana.toKana(t), target, others) }));
+    let pick = judged[0];
+    if (pick.r.verdict === 'retry' || pick.r.verdict === 'clarify') {
+      const better = judged.find((j) => j.r.verdict === 'correct' || j.r.verdict === 'fix');
+      if (better) pick = better;
+    }
+    handleJudged(pick.r, pick.text);
+  }
+
+  function markDone(id) {
+    const done = store.get('done', {});
+    done[id] = (done[id] || 0) + 1;
+    store.set('done', done);
+  }
+
+  function addReview(id) {
+    const review = store.get('review', []);
+    if (!review.some((r) => r.id === id)) review.push({ id, at: new Date().toISOString() });
+    store.set('review', review);
+  }
+
+  async function handleJudged(r, heardText) {
+    const target = currentTarget();
+    lastHeard = heardText;
+    lastVerdict = r.verdict;
+    const pct = Math.round((r.score || 0) * 100);
+    const heard = heardText ? el('div', { class: 'heard', text: `들린 말: ${heardText} (일치율 ${pct}%)` }) : null;
+
+    if (r.verdict === 'correct') {
+      practice.retryCount = 0;
+      markDone(target.id);
+      resultBox.replaceChildren(
+        el('div', { class: 'result correct' }, el('div', { class: 'head', text: '上手ですね！ 잘했어요!' }), heard, el('button', { class: 'btn primary', text: '다음 ›', onclick: () => move(1) }))
+      );
+      await say('上手ですね！');
+      if (practice.detour) {
+        // 되묻기로 들어간 문장을 맞히면 원래 문장으로 돌아간다
+        await wait(500);
+        practice.detour = null;
+        showItem(true);
+      }
+      return;
+    }
+
+    if (r.verdict === 'fix') {
+      practice.retryCount = 0;
+      practice.failCount = (practice.failCount || 0) + 1;
+      const marks = el('div', { class: 'marks', lang: 'ja' });
+      for (const m of r.marks || []) marks.append(m.ok ? m.ch : el('span', { class: 'bad', text: m.ch }));
+      const reason = r.mistake ? r.mistake.ko : '빨간 글자 부분을 다시 들어 보세요.';
+      const box = el(
+        'div',
+        { class: 'result fix' },
+        el('div', { class: 'head', text: '조금 달라요. 정답을 들려줄게요.' }),
+        marks,
+        el('div', { text: reason }),
+        heard
+      );
+      if (practice.failCount >= 3) {
+        addReview(target.id);
+        box.append(el('div', { class: 'muted', text: '3번 틀려서 복습 목록에 넣었어요. 다음으로 넘어가도 돼요.' }), el('button', { class: 'btn', text: '다음 ›', onclick: () => move(1) }));
+      } else {
+        box.append(el('div', { class: 'muted', text: '따라 말해 보세요. (마이크 버튼)' }));
+      }
+      resultBox.replaceChildren(box);
+      await say(target.ja);
+      await wait(300);
+      await say(target.ja, true);
+      return;
+    }
+
+    if (r.verdict === 'clarify') {
+      const o = r.other;
+      const q = `もしかして『${o.ja.replace(/[。]$/, '')}』と言いたかったんですか？`;
+      resultBox.replaceChildren(
+        el(
+          'div',
+          { class: 'result clarify' },
+          el('div', { class: 'head', text: '혹시 이 말을 하려던 거예요?' }),
+          rubyNode(o.ruby),
+          el('div', { class: 'ko', text: o.ko }),
+          heard,
+          el(
+            'div',
+            { class: 'row' },
+            el('button', {
+              class: 'btn primary',
+              text: 'はい (네)',
+              onclick: () => {
+                practice.detour = o.id;
+                showItem(true);
+              },
+            }),
+            el('button', {
+              class: 'btn',
+              text: 'いいえ (아니요)',
+              onclick: () => {
+                resultBox.replaceChildren();
+                say(target.ja);
+              },
+            })
+          )
+        )
+      );
+      await say(q);
+      return;
+    }
+
+    // retry
+    practice.retryCount = (practice.retryCount || 0) + 1;
+    const twice = practice.retryCount >= 2;
+    resultBox.replaceChildren(
+      el(
+        'div',
+        { class: 'result retry' },
+        el('div', { class: 'head', text: 'すみません、もう一度お願いします。' }),
+        el('div', { text: twice ? '천천히 들려줄게요. 따라 말해 보세요.' : '잘 못 알아들었어요. 다시 말해 주세요.' }),
+        heard
+      )
+    );
+    await say('すみません、もう一度お願いします。');
+    if (twice) {
+      await wait(300);
+      await say(target.ja, true);
+      practice.retryCount = 0;
+    }
+  }
+
+  // ---------- 설정 ----------
+  function initSettings() {
+    const dlg = $('#settings');
+    const bind = (id, key, isCheck) => {
+      const input = $('#' + id);
+      const out = $('#' + id + '-out');
+      if (isCheck) input.checked = settings[key];
+      else input.value = settings[key];
+      const update = () => {
+        settings[key] = isCheck ? input.checked : parseFloat(input.value);
+        if (out) out.textContent = settings[key].toFixed(1) + (key === 'rate' ? '배' : '');
+        store.set('settings', settings);
+      };
+      if (out) out.textContent = settings[key].toFixed(1) + (key === 'rate' ? '배' : '');
+      input.addEventListener('input', update);
+    };
+    bind('rate', 'rate');
+    bind('pitch', 'pitch');
+    bind('show-furigana', 'showFurigana', true);
+    bind('show-romaji', 'showRomaji', true);
+    bind('hide-japanese', 'hideJapanese', true);
+    $('#test-voice').addEventListener('click', () => say('いらっしゃいませ。何名様ですか。'));
+    $('#open-settings').addEventListener('click', () => dlg.showModal());
+    dlg.addEventListener('close', () => {
+      if (practice && $('#back').hidden === false) showItem(false);
+    });
+    $('#back').addEventListener('click', () => {
+      practice = null;
+      showHome();
+    });
+  }
+
+  // ---------- 시작 ----------
+  async function start() {
+    initSettings();
+    loadDictionary();
+    try {
+      await loadData();
+    } catch (e) {
+      app.replaceChildren(el('div', { class: 'status bad', text: '문장 데이터를 불러오지 못했어요. 새로고침해 주세요.' }));
+      return;
+    }
+    showHome();
+    await Speech.voicesReady();
+    refreshStatus();
+  }
+
+  start();
+})();

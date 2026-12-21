@@ -1,0 +1,107 @@
+:root {
+  --red: #c0392b;
+  --red-soft: #fdecea;
+  --green: #1e8449;
+  --green-soft: #e8f6ee;
+  --amber: #b9770e;
+  --amber-soft: #fef5e7;
+  --ink: #222;
+  --muted: #6b6b6b;
+  --line: #e4e4e4;
+  --bg: #faf8f5;
+  --card: #fff;
+  font-size: 17px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.top {
+  position: sticky; top: 0; z-index: 5;
+  display: flex; align-items: center; gap: 8px;
+  padding: 10px 12px;
+  background: var(--red); color: #fff;
+}
+.top h1 { flex: 1; margin: 0; font-size: 1.05rem; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.icon-btn { background: none; border: 0; color: inherit; font-size: 1.6rem; line-height: 1; padding: 4px 8px; cursor: pointer; }
+
+main { max-width: 560px; margin: 0 auto; padding: 14px; }
+
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-bottom: 12px; }
+.card h2 { margin: 0 0 6px; font-size: 1.05rem; }
+.muted { color: var(--muted); font-size: 0.88rem; }
+.status { font-size: 0.88rem; padding: 8px 12px; border-radius: 10px; margin-bottom: 12px; background: var(--amber-soft); color: #7a4f06; }
+.status.ok { background: var(--green-soft); color: #145a32; }
+.status.bad { background: var(--red-soft); color: #922b21; }
+
+.menu { display: grid; gap: 8px; }
+.menu button { text-align: left; }
+.menu .count { float: right; color: var(--muted); font-size: 0.85rem; }
+
+.btn {
+  display: block; width: 100%;
+  padding: 12px 14px; margin: 6px 0;
+  border: 1px solid var(--line); border-radius: 12px;
+  background: #fff; color: var(--ink);
+  font: inherit; cursor: pointer;
+}
+.btn:active { transform: scale(0.98); }
+.btn.primary { background: var(--red); border-color: var(--red); color: #fff; font-weight: 700; }
+.btn.small { display: inline-block; width: auto; padding: 6px 12px; font-size: 0.88rem; margin: 4px 4px 0 0; }
+.row { display: flex; gap: 8px; }
+.row .btn { flex: 1; }
+
+/* 연습 화면 */
+.progress { font-size: 0.85rem; color: var(--muted); margin-bottom: 8px; }
+.bubble { background: #f1f1f1; border-radius: 14px 14px 14px 4px; padding: 12px 14px; margin-bottom: 12px; }
+.bubble .who { font-size: 0.8rem; color: var(--muted); }
+.bubble .ja { font-size: 1.1rem; }
+.mine { border: 2px solid var(--red); }
+.mine .label { font-size: 0.8rem; color: var(--red); font-weight: 700; }
+.ja { font-size: 1.35rem; line-height: 2.1; word-break: keep-all; }
+.ja rt { font-size: 0.55em; color: var(--muted); }
+.no-furigana rt { display: none; }
+.romaji { color: var(--muted); font-size: 0.9rem; }
+.ko { font-size: 1.05rem; margin-top: 4px; }
+.hidden-ja .ja, .hidden-ja .romaji { filter: blur(7px); }
+.hidden-ja .ja:active, .hidden-ja .romaji:active { filter: none; }
+
+.mic {
+  display: block; width: 96px; height: 96px; margin: 14px auto 6px;
+  border-radius: 50%; border: 0;
+  background: var(--red); color: #fff; font-size: 2.4rem;
+  box-shadow: 0 4px 14px rgba(192, 57, 43, 0.35);
+  cursor: pointer;
+}
+.mic.listening { animation: pulse 1s infinite; background: #e74c3c; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+.mic-hint { text-align: center; font-size: 0.85rem; color: var(--muted); }
+
+.result { border-radius: 14px; padding: 14px; margin-top: 12px; }
+.result.correct { background: var(--green-soft); }
+.result.fix { background: var(--red-soft); }
+.result.clarify, .result.retry { background: var(--amber-soft); }
+.result .head { font-weight: 700; font-size: 1.05rem; }
+.result .heard { font-size: 0.88rem; color: var(--muted); margin-top: 4px; }
+.marks { font-size: 1.25rem; letter-spacing: 1px; margin: 6px 0; }
+.marks .bad { color: var(--red); font-weight: 700; text-decoration: underline; }
+
+.typed { margin-top: 10px; }
+.typed input { width: 100%; padding: 10px; font: inherit; border: 1px solid var(--line); border-radius: 10px; }
+
+dialog { border: 0; border-radius: 16px; width: min(92vw, 420px); padding: 18px; }
+dialog::backdrop { background: rgba(0, 0, 0, 0.4); }
+dialog h2 { margin-top: 0; }
+dialog label { display: block; margin: 12px 0; }
+dialog input[type=range] { width: 100%; }
+dialog .check { display: flex; gap: 8px; align-items: center; }
+
+pre.flags { white-space: pre-wrap; font-size: 0.8rem; background: #f4f4f4; padding: 8px; border-radius: 8px; max-height: 240px; overflow: auto; }

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c0392b">
+  <title>나만의 일본어 회화</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="top">
+    <button id="back" class="icon-btn" aria-label="처음 화면으로" hidden>‹</button>
+    <h1 id="title">나만의 일본어 회화</h1>
+    <button id="open-settings" class="icon-btn" aria-label="설정">⚙</button>
+  </header>
+
+  <main id="app"></main>
+
+  <dialog id="settings">
+    <form method="dialog">
+      <h2>설정</h2>
+      <label>목소리 속도 <output id="rate-out"></output>
+        <input type="range" id="rate" min="0.6" max="1.2" step="0.1">
+      </label>
+      <label>목소리 높이 <output id="pitch-out"></output>
+        <input type="range" id="pitch" min="0.8" max="1.4" step="0.1">
+      </label>
+      <label class="check"><input type="checkbox" id="show-furigana"> 후리가나 보이기</label>
+      <label class="check"><input type="checkbox" id="show-romaji"> 로마자 보이기</label>
+      <label class="check"><input type="checkbox" id="hide-japanese"> 일본어 숨기기 (한국어 뜻만 보고 말하기)</label>
+      <button type="button" id="test-voice" class="btn">목소리 들어 보기</button>
+      <button class="btn primary">닫기</button>
+    </form>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/kuromoji@0.1.2/build/kuromoji.js" defer></script>
+  <script src="js/scoring.js" defer></script>
+  <script src="js/kana.js" defer></script>
+  <script src="js/speech.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
