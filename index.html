@@ -4,11 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#c0392b">
+  <!-- 보안: 이 사이트 밖의 스크립트·주소로는 아무것도 보내거나 불러오지 않는다 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
   <title>나만의 일본어 회화</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icons/icon-192.png">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="css/style.css?v=4">
+  <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
   <header class="top">
@@ -36,9 +39,9 @@
     </form>
   </dialog>
 
-  <script src="js/scoring.js?v=4" defer></script>
-  <script src="js/kana.js?v=4" defer></script>
-  <script src="js/speech.js?v=4" defer></script>
-  <script src="js/app.js?v=4" defer></script>
+  <script src="js/scoring.js?v=5" defer></script>
+  <script src="js/kana.js?v=5" defer></script>
+  <script src="js/speech.js?v=5" defer></script>
+  <script src="js/app.js?v=5" defer></script>
 </body>
 </html>
