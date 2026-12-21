@@ -72,7 +72,8 @@
       dictState = 'failed';
       return;
     }
-    Kana.init('https://cdn.jsdelivr.net/npm/kuromoji@0.1.2/dict/')
+    // 사전은 같은 사이트에 둔다. (kuromoji 는 주소의 'https://' 를 'https:/' 로 망가뜨려서 CDN 주소를 쓸 수 없다)
+    Kana.init('vendor/kuromoji/dict/')
       .then(() => {
         dictState = 'ready';
         refreshStatus();
@@ -90,12 +91,12 @@
     const problems = [];
     const notes = [];
     if (!Speech.canSpeak) problems.push('이 브라우저는 소리 내어 읽기를 지원하지 않아요.');
-    else if (!Speech.voiceName()) problems.push('일본어 목소리를 찾지 못했어요. 휴대폰 설정에서 일본어 음성 데이터를 내려받아 주세요.');
+    else if (!Speech.voiceName()) notes.push('일본어 목소리 확인 중 (설정 ⚙ → 목소리 들어 보기로 확인할 수 있어요)');
     else notes.push('목소리: ' + Speech.voiceName());
     if (!Speech.canListen) problems.push('이 브라우저는 음성 인식을 지원하지 않아요. 크롬으로 열어 주세요.');
     if (dictState === 'loading') notes.push('채점 사전 내려받는 중 (처음 한 번만, 약 17MB)…');
     if (dictState === 'failed') problems.push('채점 사전을 못 받았어요. 인터넷 연결을 확인하고 새로고침해 주세요.');
-    statusBox.className = 'status ' + (problems.length ? 'bad' : dictState === 'ready' ? 'ok' : '');
+    statusBox.className = 'status ' + (problems.length ? 'bad' : dictState === 'ready' && Speech.voiceName() ? 'ok' : '');
     statusBox.textContent = problems.concat(notes).join(' · ') || '준비 완료';
   }
 
@@ -518,6 +519,8 @@
     showHome();
     await Speech.voicesReady();
     refreshStatus();
+    // 안드로이드 크롬은 목소리 목록을 늦게 알려주는 경우가 있어, 바뀔 때마다 다시 확인한다
+    if (window.speechSynthesis) window.speechSynthesis.addEventListener('voiceschanged', () => Speech.voicesReady().then(refreshStatus));
   }
 
   start();
