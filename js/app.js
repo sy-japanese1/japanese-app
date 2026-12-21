@@ -66,22 +66,43 @@
   }
 
   // ---------- 채점 사전 (kuromoji) ----------
+  // 사전을 풀고 준비하는 일이 무거워서, 화면이 멈추지 않게 Web Worker 에서 돌린다.
   let dictState = 'loading';
+  let worker = null;
+  let reqId = 0;
+  const pending = new Map();
   function loadDictionary() {
-    if (!window.kuromoji) {
+    try {
+      worker = new Worker('js/kana-worker.js');
+    } catch (e) {
       dictState = 'failed';
       return;
     }
-    // 사전은 같은 사이트에 둔다. (kuromoji 는 주소의 'https://' 를 'https:/' 로 망가뜨려서 CDN 주소를 쓸 수 없다)
-    Kana.init('vendor/kuromoji/dict/')
-      .then(() => {
-        dictState = 'ready';
-        refreshStatus();
-      })
-      .catch(() => {
-        dictState = 'failed';
-        refreshStatus();
-      });
+    worker.onmessage = (e) => {
+      const m = e.data;
+      if (m.type === 'ready') dictState = 'ready';
+      else if (m.type === 'failed') dictState = 'failed';
+      else if (m.type === 'kana') {
+        const resolve = pending.get(m.id);
+        pending.delete(m.id);
+        if (resolve) resolve(m.kanas);
+        return;
+      }
+      refreshStatus();
+    };
+    worker.onerror = () => {
+      dictState = 'failed';
+      refreshStatus();
+    };
+  }
+  // 인식된 글자들을 비교용 가나로 (사전이 준비될 때까지 기다림)
+  function toKanaAll(texts) {
+    if (!worker || dictState === 'failed') return Promise.resolve(texts.map((t) => Kana.toKana(t)));
+    return new Promise((resolve) => {
+      const id = ++reqId;
+      pending.set(id, resolve);
+      worker.postMessage({ id, texts });
+    });
   }
 
   // ---------- 상태 표시 ----------
@@ -343,10 +364,13 @@
   }
 
   // 인식 후보 여러 개 중: 첫 후보로 판정하되, 첫 후보가 '다시'나 '되묻기'이고 다른 후보가 맞으면 그것을 쓴다
-  function handleHeard(texts) {
+  async function handleHeard(texts) {
     const target = currentTarget();
     const others = situation.sentences;
-    const judged = texts.map((t) => ({ text: t, r: Scoring.judge(Kana.toKana(t), target, others) }));
+    if (dictState === 'loading') resultBox.replaceChildren(el('p', { class: 'mic-hint', text: '채점 사전을 준비하는 중이에요. 잠시만요…' }));
+    const kanas = await toKanaAll(texts);
+    if (currentTarget() !== target) return;
+    const judged = texts.map((t, i) => ({ text: t, r: Scoring.judge(kanas[i], target, others) }));
     let pick = judged[0];
     if (pick.r.verdict === 'retry' || pick.r.verdict === 'clarify') {
       const better = judged.find((j) => j.r.verdict === 'correct' || j.r.verdict === 'fix');
