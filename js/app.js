@@ -131,6 +131,22 @@
     Speech.stopSpeaking();
     setHeader('나만의 일본어 회화', false);
     app.replaceChildren();
+    // 카카오톡 등 앱 안의 브라우저는 목소리·마이크가 안 되므로 크롬으로 열도록 안내
+    const ua = navigator.userAgent;
+    if (/KAKAOTALK|NAVER\(inapp|Instagram|FBAN|FBAV|Line\//i.test(ua)) {
+      const here = location.href;
+      const chromeUrl = /android/i.test(ua)
+        ? 'intent://' + here.replace(/^https?:\/\//, '') + '#Intent;scheme=https;package=com.android.chrome;end'
+        : 'kakaotalk://web/openExternal?url=' + encodeURIComponent(here);
+      app.append(
+        el(
+          'div',
+          { class: 'status bad' },
+          '지금은 카카오톡 같은 앱 안에서 열려 있어서 목소리와 마이크가 안 돼요. 아래 버튼으로 크롬에서 열어 주세요.',
+          el('a', { class: 'btn primary', href: chromeUrl, text: '크롬으로 열기' })
+        )
+      );
+    }
     statusBox = el('div', { class: 'status' });
     app.append(statusBox);
     refreshStatus();
