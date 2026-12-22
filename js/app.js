@@ -552,11 +552,21 @@
   function fitPhoneScreen() {
     const root = document.documentElement;
     root.style.zoom = '';
-    const screenW = Math.min(screen.width, screen.height);
+    const ua = navigator.userAgent;
     const touch = navigator.maxTouchPoints > 0;
-    if (touch && screenW && screenW < 700 && window.innerWidth > screenW * 1.4) {
-      root.style.zoom = String(window.innerWidth / screenW);
+    const w = window.innerWidth;
+    if (!touch || w < 700) return;
+    const screenW = Math.min(screen.width, screen.height);
+    let target = 0;
+    if (screenW && screenW < 700 && w > screenW * 1.4) {
+      // 화면 크기를 제대로 알려주는 경우
+      target = screenW;
+    } else if (/Linux/.test(ua) && !/Android/.test(ua)) {
+      // 데스크톱 사이트 모드: 안드로이드 크롬이 'Linux 컴퓨터'인 척하는데 터치 화면이 있음.
+      // 화면 크기도 컴퓨터처럼 알려주므로, 보통 휴대폰 너비(약 400px)로 맞춘다.
+      target = 400;
     }
+    if (target) root.style.zoom = String(w / target);
   }
 
   // ---------- 시작 ----------
