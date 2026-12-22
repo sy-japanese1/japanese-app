@@ -1,11 +1,25 @@
 {
  "situations": [
   {
+   "id": "restaurant-order-easy",
+   "level": "하",
+   "order": 1,
+   "topic": "식사·쇼핑",
+   "title": "식당 주문",
+   "titleJa": "レストランで注文",
+   "count": 77,
+   "lines": 100,
+   "file": "data/restaurant-order-easy.json"
+  },
+  {
    "id": "restaurant-order",
+   "level": "상",
+   "order": 2,
    "topic": "식사·쇼핑",
    "title": "식당 주문",
    "titleJa": "レストランで注文",
    "count": 100,
+   "lines": 100,
    "file": "data/restaurant-order.json"
   }
  ]

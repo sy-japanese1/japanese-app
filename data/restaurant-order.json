@@ -1,9 +1,12 @@
 {
  "id": "restaurant-order",
+ "level": "상",
+ "order": 2,
  "topic": "식사·쇼핑",
  "title": "식당 주문",
  "titleJa": "レストランで注文",
  "count": 100,
+ "lines": 100,
  "sentences": [
   {
    "id": "restaurant-order-c01",
@@ -30,7 +33,8 @@
      "ko": "「すみません」이에요. 가운데 'み'를 분명히 말해요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "스미마센."
   },
   {
    "id": "restaurant-order-c02",
@@ -61,7 +65,8 @@
      "ko": "두 명은 「ににん」이 아니라 「ふたり」예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "후타리 데스."
   },
   {
    "id": "restaurant-order-c03",
@@ -109,7 +114,8 @@
      "ko": "「〜をお願いします」나 「〜でお願いします」라고 해요. が는 어색해요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "킨엔 세키 오 오네가이 시마스."
   },
   {
    "id": "restaurant-order-c04",
@@ -139,7 +145,8 @@
      "ko": "「〜をください」, 조사는 を예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "메뉴- 오 쿠다사이."
   },
   {
    "id": "restaurant-order-c05",
@@ -178,7 +185,8 @@
      "ko": "「ちゅうもん」, 'ちゅう'를 길게 말해요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "추-몬 오 오네가이 시마스."
   },
   {
    "id": "restaurant-order-c06",
@@ -206,7 +214,8 @@
      "ko": "「〜をください」, 조사는 を예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "코레 오 쿠다사이."
   },
   {
    "id": "restaurant-order-c07",
@@ -241,7 +250,8 @@
      "ko": "틀린 말은 아니지만, 처음 물을 때는 「これは」가 자연스러워요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "코레 와 난 데스 카."
   },
   {
    "id": "restaurant-order-c08",
@@ -271,7 +281,8 @@
      "ko": "「おすすめは」, 조사는 は예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "오스스메 와 난 데스 카."
   },
   {
    "id": "restaurant-order-c09",
@@ -304,7 +315,8 @@
      "ko": "「〜をください」, 조사는 を예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "미즈 오 쿠다사이."
   },
   {
    "id": "restaurant-order-c10",
@@ -348,7 +360,8 @@
      "ko": "「いっぱい」, 작은 っ에서 한 박자 쉬어요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "오미즈 오 모- 잇파이 쿠다사이."
   },
   {
    "id": "restaurant-order-c11",
@@ -386,7 +399,8 @@
      "ko": "「ビール」는 'ビー'를 길게. 「ビル」는 빌딩이에요."
     }
    ],
-   "note": "「一つ」 대신 잔을 세는 「一杯(いっぱい)」라고 해도 돼요."
+   "note": "「一つ」 대신 잔을 세는 「一杯(いっぱい)」라고 해도 돼요.",
+   "hangul": "나마비-루 오 히토츠 쿠다사이."
   },
   {
    "id": "restaurant-order-c12",
@@ -425,7 +439,8 @@
      "ko": "「コーヒー」는 'コー'도 길게 늘여요."
     }
    ],
-   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「二つ」라고 해도 똑같이 통해요."
+   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「二つ」라고 해도 똑같이 통해요.",
+   "hangul": "코-히- 오 니하이 쿠다사이."
   },
   {
    "id": "restaurant-order-c13",
@@ -452,7 +467,8 @@
      "ko": "「辛い」는 「辛く」로 바꿔서 「辛くしないで」라고 해요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "카라쿠 시나이데 쿠다사이."
   },
   {
    "id": "restaurant-order-c14",
@@ -479,7 +495,8 @@
      "ko": "「〜にできますか」(~로 할 수 있어요?), 조사는 に예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "오-모리 니 데키마스 카."
   },
   {
    "id": "restaurant-order-c15",
@@ -520,7 +537,8 @@
      "ko": "'적게'는 「少なめ」예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "고한 오 스쿠나메 니 시테 쿠다사이."
   },
   {
    "id": "restaurant-order-c16",
@@ -551,7 +569,8 @@
      "ko": "알레르기는 사람·동물이 아니라서 「あります」를 써요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "타마고 아레루기- 가 아리마스."
   },
   {
    "id": "restaurant-order-c17",
@@ -592,7 +611,8 @@
      "ko": "'들어 있다'는 「入っています」예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "코레 니 타마고 와 하잇테 이마스 카."
   },
   {
    "id": "restaurant-order-c18",
@@ -615,7 +635,8 @@
    ],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "토리자라 오 쿠다사이."
   },
   {
    "id": "restaurant-order-c19",
@@ -640,7 +661,8 @@
      "ko": "「スプーン」은 'プー'를 길게 늘여요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "스푼 오 쿠다사이."
   },
   {
    "id": "restaurant-order-c20",
@@ -667,7 +689,8 @@
      "ko": "「トイレは」, 조사는 は예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "토이레 와 도코 데스 카."
   },
   {
    "id": "restaurant-order-c21",
@@ -701,7 +724,8 @@
      "ko": "아직 안 정한 상태는 「決まっていません」이라고 해요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "마다 키맛테 이마센."
   },
   {
    "id": "restaurant-order-c22",
@@ -738,7 +762,8 @@
      "ko": "「待って」, 작은 っ에서 한 박자 쉬어요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "모- 스코시 맛테 쿠다사이."
   },
   {
    "id": "restaurant-order-c23",
@@ -765,7 +790,8 @@
      "ko": "「いじょう」, 'じょう'를 길게 말해요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "이조- 데스."
   },
   {
    "id": "restaurant-order-c24",
@@ -810,7 +836,8 @@
      "ko": "「〜をお願いします」, 조사는 を예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "오카이케이 오 오네가이 시마스."
   },
   {
    "id": "restaurant-order-c25",
@@ -851,7 +878,8 @@
      "ko": "'낼 수 있어요?'는 「払えますか」예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "카-도 데 하라에마스 카."
   },
   {
    "id": "restaurant-order-c26",
@@ -889,7 +917,8 @@
      "ko": "'낼 수 있어요?'는 「払えますか」예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "베츠베츠 니 하라에마스 카."
   },
   {
    "id": "restaurant-order-c27",
@@ -922,7 +951,8 @@
      "ko": "「りょうしゅうしょ」, 'しゅう'를 길게 말해요."
     }
    ],
-   "note": "「領収書(りょうしゅうしょ)」는 회사 경비 처리용 정식 영수증이에요. 보통 영수증은 「レシート」예요."
+   "note": "「領収書(りょうしゅうしょ)」는 회사 경비 처리용 정식 영수증이에요. 보통 영수증은 「レシート」예요.",
+   "hangul": "료-슈-쇼 오 쿠다사이."
   },
   {
    "id": "restaurant-order-c28",
@@ -955,7 +985,8 @@
      "ko": "「持ち帰りできますか」나 「持ち帰りはできますか」라고 해요. を는 어색해요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "모치카에리 데키마스 카."
   },
   {
    "id": "restaurant-order-c29",
@@ -978,7 +1009,8 @@
      "ko": "い형용사 과거는 「おいしいでした」가 아니라 「おいしかったです」예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "토테모 오이시캇타 데스."
   },
   {
    "id": "restaurant-order-c30",
@@ -1001,7 +1033,8 @@
      "ko": "「ごちそう」, 'そう'를 길게 말해요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "고치소-사마 데시타."
   },
   {
    "id": "restaurant-order-d1-01",
@@ -1026,7 +1059,8 @@
     "三名です。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "산닌 데스."
   },
   {
    "id": "restaurant-order-d1-02",
@@ -1054,7 +1088,8 @@
     "いいえ、吸わないです。"
    ],
    "mistakes": [],
-   "note": "「吸(す)いません」(안 피워요)은 「すいません」(죄송해요)과 발음이 같아요. 앞 대화로 뜻을 구분해요."
+   "note": "「吸(す)いません」(안 피워요)은 「すいません」(죄송해요)과 발음이 같아요. 앞 대화로 뜻을 구분해요.",
+   "hangul": "이이에, 스이마센."
   },
   {
    "id": "restaurant-order-d1-03",
@@ -1078,7 +1113,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "하이, 마치마스."
   },
   {
    "id": "restaurant-order-d1-04",
@@ -1095,7 +1131,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "키무 데스."
   },
   {
    "id": "restaurant-order-d1-05",
@@ -1112,7 +1149,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "아리가토- 고자이마스."
   },
   {
    "id": "restaurant-order-d1-06",
@@ -1140,7 +1178,8 @@
     "テーブル席でお願いします。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "테-부루 세키 가 이이 데스."
   },
   {
    "id": "restaurant-order-d1-07",
@@ -1179,7 +1218,8 @@
     "窓際の席は空いていますか。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "마도가와 노 세키 와 아이테 이마스 카."
   },
   {
    "id": "restaurant-order-d1-08",
@@ -1207,7 +1247,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "니모츠 와 도코 니 오케바 이이 데스 카."
   },
   {
    "id": "restaurant-order-d1-09",
@@ -1232,7 +1273,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "칸코쿠고 노 메뉴- 와 아리마스 카."
   },
   {
    "id": "restaurant-order-d1-10",
@@ -1262,7 +1304,8 @@
    ],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "다이조-부 데스. 니혼고 노 메뉴- 오 쿠다사이."
   },
   {
    "id": "restaurant-order-d2-01",
@@ -1286,7 +1329,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "하이, 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d2-02",
@@ -1324,7 +1368,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "라-멘 오 히토츠 토, 교-자 오 히토츠 쿠다사이."
   },
   {
    "id": "restaurant-order-d2-03",
@@ -1352,7 +1397,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "미소 데 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d2-04",
@@ -1380,7 +1426,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "후츠- 데 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d2-05",
@@ -1408,7 +1455,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "고코 데 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d2-06",
@@ -1434,7 +1482,8 @@
    ],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "우-론차 오 쿠다사이."
   },
   {
    "id": "restaurant-order-d2-07",
@@ -1467,7 +1516,8 @@
     "冷たいのでお願いします。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "츠메타이 노 오 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d2-08",
@@ -1502,7 +1552,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "코-리 와 스쿠나메 데 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d2-09",
@@ -1532,7 +1583,8 @@
     "はい、大丈夫です。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "하이, 소레데 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d2-10",
@@ -1553,7 +1605,8 @@
     "どれくらいかかりますか。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "도노 쿠라이 카카리마스 카."
   },
   {
    "id": "restaurant-order-d3-01",
@@ -1581,7 +1634,8 @@
     "すみません、ちょっと聞いてもいいですか。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "스미마센, 촛토 시츠몬 시테 모 이이 데스 카."
   },
   {
    "id": "restaurant-order-d3-02",
@@ -1619,7 +1673,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "코노 료-리 니 와 나니 가 하잇테 이마스 카."
   },
   {
    "id": "restaurant-order-d3-03",
@@ -1654,7 +1709,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "와타시 와 부타니쿠 가 타베라레마센."
   },
   {
    "id": "restaurant-order-d3-04",
@@ -1685,7 +1741,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "자-, 토리니쿠 니 카에테 쿠다사이."
   },
   {
    "id": "restaurant-order-d3-05",
@@ -1706,7 +1763,8 @@
     "えびアレルギーがあります。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "에비 노 아레루기- 가 아리마스."
   },
   {
    "id": "restaurant-order-d3-06",
@@ -1730,7 +1788,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "아리가토- 고자이마스. 타스카리마스."
   },
   {
    "id": "restaurant-order-d3-07",
@@ -1762,7 +1821,8 @@
     "少し辛めでお願いします。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "스코시 다케 카라쿠 시테 쿠다사이."
   },
   {
    "id": "restaurant-order-d3-08",
@@ -1794,7 +1854,8 @@
     "普通でいいです。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "후츠- 데 다이조-부 데스."
   },
   {
    "id": "restaurant-order-d3-09",
@@ -1811,7 +1872,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "자-, 셋토 니 시마스."
   },
   {
    "id": "restaurant-order-d3-10",
@@ -1835,7 +1897,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "고마 데 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d4-01",
@@ -1865,7 +1928,8 @@
     "あの、これは頼んでいないんですが。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "아노, 코레 와 추-몬 시테 이마센."
   },
   {
    "id": "restaurant-order-d4-02",
@@ -1903,7 +1967,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "하이, 오네가이 시마스. 와타시 와 미소 라-멘 데스."
   },
   {
    "id": "restaurant-order-d4-03",
@@ -1931,7 +1996,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "교-자 가 마다 키테 이마센."
   },
   {
    "id": "restaurant-order-d4-04",
@@ -1959,7 +2025,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "이소이데 이나이 노데 다이조-부 데스."
   },
   {
    "id": "restaurant-order-d4-05",
@@ -2002,7 +2069,8 @@
     "小皿を二枚ください。"
    ],
    "mistakes": [],
-   "note": "접시처럼 납작한 것은 「〜枚(まい)」로 세요. 한국어로는 '두 개'라고도 해요."
+   "note": "접시처럼 납작한 것은 「〜枚(まい)」로 세요. 한국어로는 '두 개'라고도 해요.",
+   "hangul": "치이사이 오사라 오 니마이 쿠다사이."
   },
   {
    "id": "restaurant-order-d4-06",
@@ -2037,7 +2105,8 @@
     "すみません、ビールをもう一杯お願いします。"
    ],
    "mistakes": [],
-   "note": "「一杯(いっぱい)」는 잔, 「一本(いっぽん)」은 병을 세는 말이에요."
+   "note": "「一杯(いっぱい)」는 잔, 「一本(いっぽん)」은 병을 세는 말이에요.",
+   "hangul": "스미마센, 비-루 오 모- 히토츠 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d4-07",
@@ -2068,7 +2137,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "이이에, 나마비-루 데 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d4-08",
@@ -2089,7 +2159,8 @@
     "はい、お願いします。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "하이, 도-조."
   },
   {
    "id": "restaurant-order-d4-09",
@@ -2117,7 +2188,8 @@
     "デザートメニューを見せてください。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "데자-토 노 메뉴- 오 미세테 쿠다사이."
   },
   {
    "id": "restaurant-order-d4-10",
@@ -2148,7 +2220,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "코노 아이스쿠리-무 오 후타츠 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d5-01",
@@ -2179,7 +2252,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "오카이케이 오 오네가이 시타인 데스 가."
   },
   {
    "id": "restaurant-order-d5-02",
@@ -2204,7 +2278,8 @@
     "一人あたりいくらですか。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "히토리 이쿠라 데스 카."
   },
   {
    "id": "restaurant-order-d5-03",
@@ -2232,7 +2307,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "베츠베츠 니 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d5-04",
@@ -2256,7 +2332,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "와카리마시타. 마토메테 하라이마스."
   },
   {
    "id": "restaurant-order-d5-05",
@@ -2280,7 +2357,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "카-도 데 오네가이 시마스."
   },
   {
    "id": "restaurant-order-d5-06",
@@ -2297,7 +2375,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "사인 데 모 이이 데스 카."
   },
   {
    "id": "restaurant-order-d5-07",
@@ -2314,7 +2393,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "하이, 쿠다사이."
   },
   {
    "id": "restaurant-order-d5-08",
@@ -2338,7 +2418,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "이이에, 못테 이마센."
   },
   {
    "id": "restaurant-order-d5-09",
@@ -2362,7 +2443,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "오이시캇타 데스. 마타 키마스."
   },
   {
    "id": "restaurant-order-d5-10",
@@ -2379,7 +2461,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "아리가토- 고자이마시타."
   },
   {
    "id": "restaurant-order-v01",
@@ -2407,7 +2490,8 @@
     "ビールを二つください。"
    ],
    "mistakes": [],
-   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「二つ」라고 해도 똑같이 통해요."
+   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「二つ」라고 해도 똑같이 통해요.",
+   "hangul": "비-루 오 니하이 쿠다사이."
   },
   {
    "id": "restaurant-order-v02",
@@ -2431,7 +2515,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "오렌지 주-스 오 히토츠 쿠다사이."
   },
   {
    "id": "restaurant-order-v03",
@@ -2466,7 +2551,8 @@
     "お茶を三つください。"
    ],
    "mistakes": [],
-   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「三つ」라고 해도 똑같이 통해요."
+   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「三つ」라고 해도 똑같이 통해요.",
+   "hangul": "오차 오 산바이 쿠다사이."
   },
   {
    "id": "restaurant-order-v04",
@@ -2490,7 +2576,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "라-멘 오 후타츠 쿠다사이."
   },
   {
    "id": "restaurant-order-v05",
@@ -2514,7 +2601,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "카레-라이스 오 히토츠 쿠다사이."
   },
   {
    "id": "restaurant-order-v06",
@@ -2546,7 +2634,8 @@
     "唐揚げを一つください。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "카라-게 오 히토사라 쿠다사이."
   },
   {
    "id": "restaurant-order-v07",
@@ -2577,7 +2666,8 @@
      "ko": "네 명은 「しにん」이 아니라 「よにん」이에요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "요닌 데스."
   },
   {
    "id": "restaurant-order-v08",
@@ -2608,7 +2698,8 @@
      "ko": "한 명은 「いちにん」이 아니라 「ひとり」예요."
     }
    ],
-   "note": ""
+   "note": "",
+   "hangul": "히토리 데스."
   },
   {
    "id": "restaurant-order-v09",
@@ -2640,7 +2731,8 @@
     "五人ですが、入れますか。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "고닌 데스 가, 세키 와 아리마스 카."
   },
   {
    "id": "restaurant-order-v10",
@@ -2676,7 +2768,8 @@
     "カウンター席でお願いします。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "카운타- 세키 오 오네가이 시마스."
   },
   {
    "id": "restaurant-order-v11",
@@ -2713,7 +2806,8 @@
     "喫煙席でお願いします。"
    ],
    "mistakes": [],
-   "note": "요즘 일본 식당은 대부분 실내 금연이라 흡연석이 없는 곳이 많아요."
+   "note": "요즘 일본 식당은 대부분 실내 금연이라 흡연석이 없는 곳이 많아요.",
+   "hangul": "키츠엔 세키 오 오네가이 시마스."
   },
   {
    "id": "restaurant-order-v12",
@@ -2734,7 +2828,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "규-뉴- 아레루기- 가 아리마스."
   },
   {
    "id": "restaurant-order-v13",
@@ -2751,7 +2846,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "소바 아레루기- 가 아리마스."
   },
   {
    "id": "restaurant-order-v14",
@@ -2779,7 +2875,8 @@
     "ネギ抜きでお願いします。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "네기 오 누이테 쿠다사이."
   },
   {
    "id": "restaurant-order-v15",
@@ -2807,7 +2904,8 @@
     "わさび抜きでお願いします。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "와사비 오 누이테 쿠다사이."
   },
   {
    "id": "restaurant-order-v16",
@@ -2826,7 +2924,8 @@
    ],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "호-쿠 오 쿠다사이."
   },
   {
    "id": "restaurant-order-v17",
@@ -2845,7 +2944,8 @@
    ],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "오시보리 오 쿠다사이."
   },
   {
    "id": "restaurant-order-v18",
@@ -2868,7 +2968,8 @@
    ],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "쇼-유 오 쿠다사이."
   },
   {
    "id": "restaurant-order-v19",
@@ -2900,7 +3001,8 @@
     "現金でもいいですか。"
    ],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "겐킨 데 하라에마스 카."
   },
   {
    "id": "restaurant-order-v20",
@@ -2928,7 +3030,8 @@
    "alts": [],
    "altsJa": [],
    "mistakes": [],
-   "note": ""
+   "note": "",
+   "hangul": "덴시 마네- 데 하라에마스 카."
   }
  ],
  "dialogs": [
@@ -2950,7 +3053,9 @@
        [
         "ですか。"
        ]
-      ]
+      ],
+      "romaji": "Irasshaimase. Nanmeisama desu ka.",
+      "hangul": "이랏샤이마세. 난메이사마 데스 카."
      },
      "me": "restaurant-order-d1-01"
     },
@@ -2969,7 +3074,9 @@
        [
         "われますか。"
        ]
-      ]
+      ],
+      "romaji": "Otabako wa suwaremasu ka.",
+      "hangul": "오타바코 와 스와레마스 카."
      },
      "me": "restaurant-order-d1-02"
     },
@@ -3002,7 +3109,9 @@
        [
         "ちいただけますか。"
        ]
-      ]
+      ],
+      "romaji": "Tadaima manseki deshite, juppun hodo omachi itadakemasu ka.",
+      "hangul": "타다이마 만세키 데시테, 줏푼 호도 오마치 이타다케마스 카."
      },
      "me": "restaurant-order-d1-03"
     },
@@ -3028,7 +3137,9 @@
        [
         "いします。"
        ]
-      ]
+      ],
+      "romaji": "Kochira ni onamae o onegai shimasu.",
+      "hangul": "코치라 니 오나마에 오 오네가이 시마스."
      },
      "me": "restaurant-order-d1-04"
     },
@@ -3054,7 +3165,9 @@
        [
         "たせしました。どうぞこちらへ。"
        ]
-      ]
+      ],
+      "romaji": "Kimusama, omatase shimashita. Douzo kochira e.",
+      "hangul": "키무사마, 오마타세 시마시타. 도-조 코치라 에."
      },
      "me": "restaurant-order-d1-05"
     },
@@ -3080,7 +3193,9 @@
        [
         "、どちらがよろしいですか。"
        ]
-      ]
+      ],
+      "romaji": "Teeburu seki to kauntaa seki, dochira ga yoroshii desu ka.",
+      "hangul": "테-부루 세키 토 카운타- 세키, 도치라 가 요로시이 데스 카."
      },
      "me": "restaurant-order-d1-06"
     },
@@ -3099,7 +3214,9 @@
        [
         "でよろしいですか。"
        ]
-      ]
+      ],
+      "romaji": "Kochira no oseki de yoroshii desu ka.",
+      "hangul": "코치라 노 오세키 데 요로시이 데스 카."
      },
      "me": "restaurant-order-d1-07"
     },
@@ -3132,7 +3249,9 @@
        [
         "します。"
        ]
-      ]
+      ],
+      "romaji": "Hai, madogawa no oseki ni goannai shimasu.",
+      "hangul": "하이, 마도가와 노 오세키 니 고안나이 시마스."
      },
      "me": "restaurant-order-d1-08"
     },
@@ -3162,7 +3281,9 @@
        [
         "いください。"
        ]
-      ]
+      ],
+      "romaji": "Isu no shita no kago o otsukai kudasai.",
+      "hangul": "이스 노 시타 노 카고 오 오츠카이 쿠다사이."
      },
      "me": "restaurant-order-d1-09"
     },
@@ -3192,7 +3313,9 @@
        [
         "だけなんです。"
        ]
-      ]
+      ],
+      "romaji": "Moushiwake arimasen. Nihongo to eigo dakena n desu.",
+      "hangul": "모-시와케 아리마센. 니혼고 토 에이고 다케난 데스."
      },
      "me": "restaurant-order-d1-10"
     }
@@ -3223,7 +3346,9 @@
        [
         "まりですか。"
        ]
-      ]
+      ],
+      "romaji": "Gochuumon wa okimari desu ka.",
+      "hangul": "고추-몬 와 오키마리 데스 카."
      },
      "me": "restaurant-order-d2-01"
     },
@@ -3235,7 +3360,9 @@
        [
         "はい、どうぞ。"
        ]
-      ]
+      ],
+      "romaji": "Hai, douzo.",
+      "hangul": "하이, 도-조."
      },
      "me": "restaurant-order-d2-02"
     },
@@ -3261,7 +3388,9 @@
        [
         "がございますが、どちらになさいますか。"
        ]
-      ]
+      ],
+      "romaji": "Raamen wa shouyu to miso ga gozaimasu ga, dochira ni nasaimasu ka.",
+      "hangul": "라-멘 와 쇼-유 토 미소 가 고자이마스 가, 도치라 니 나사이마스 카."
      },
      "me": "restaurant-order-d2-03"
     },
@@ -3284,7 +3413,9 @@
        [
         "さはどうなさいますか。"
        ]
-      ]
+      ],
+      "romaji": "Men no katasa wa dou nasaimasu ka.",
+      "hangul": "멘 노 카타사 와 도- 나사이마스 카."
      },
      "me": "restaurant-order-d2-04"
     },
@@ -3314,7 +3445,9 @@
        [
         "がございます。"
        ]
-      ]
+      ],
+      "romaji": "Gyouza wa goko to jukko ga gozaimasu.",
+      "hangul": "교-자 와 고코 토 줏코 가 고자이마스."
      },
      "me": "restaurant-order-d2-05"
     },
@@ -3333,7 +3466,9 @@
        [
         "はいかがですか。"
        ]
-      ]
+      ],
+      "romaji": "Onomimono wa ikaga desu ka.",
+      "hangul": "오노미모노 와 이카가 데스 카."
      },
      "me": "restaurant-order-d2-06"
     },
@@ -3356,7 +3491,9 @@
        [
         "たいの、どちらになさいますか。"
        ]
-      ]
+      ],
+      "romaji": "Atatakai no to tsumetai no, dochira ni nasaimasu ka.",
+      "hangul": "아타타카이 노 토 츠메타이 노, 도치라 니 나사이마스 카."
      },
      "me": "restaurant-order-d2-07"
     },
@@ -3379,7 +3516,9 @@
        [
         "れしますか。"
        ]
-      ]
+      ],
+      "romaji": "Koori wa oire shimasu ka.",
+      "hangul": "코-리 와 오이레 시마스 카."
      },
      "me": "restaurant-order-d2-08"
     },
@@ -3405,7 +3544,9 @@
        [
         "でよろしいですか。"
        ]
-      ]
+      ],
+      "romaji": "Gochuumon wa ijou de yoroshii desu ka.",
+      "hangul": "고추-몬 와 이조- 데 요로시이 데스 카."
      },
      "me": "restaurant-order-d2-09"
     },
@@ -3431,7 +3572,9 @@
        [
         "ちください。"
        ]
-      ]
+      ],
+      "romaji": "Kashikomarimashita. Shoushou omachi kudasai.",
+      "hangul": "카시코마리마시타. 쇼-쇼- 오마치 쿠다사이."
      },
      "me": "restaurant-order-d2-10"
     }
@@ -3462,7 +3605,9 @@
        [
         "まりでしょうか。"
        ]
-      ]
+      ],
+      "romaji": "Gochuumon wa okimari deshou ka.",
+      "hangul": "고추-몬 와 오키마리 데쇼- 카."
      },
      "me": "restaurant-order-d3-01"
     },
@@ -3474,7 +3619,9 @@
        [
         "はい、どうぞ。"
        ]
-      ]
+      ],
+      "romaji": "Hai, douzo.",
+      "hangul": "하이, 도-조."
      },
      "me": "restaurant-order-d3-02"
     },
@@ -3504,7 +3651,9 @@
        [
         "っています。"
        ]
-      ]
+      ],
+      "romaji": "Butaniku to tamanegi to kyabetsu ga haitte imasu.",
+      "hangul": "부타니쿠 토 타마네기 토 캬베츠 가 하잇테 이마스."
      },
      "me": "restaurant-order-d3-03"
     },
@@ -3530,7 +3679,9 @@
        [
         "えることもできますよ。"
        ]
-      ]
+      ],
+      "romaji": "Sore deshitara, toriniku ni kaeru koto mo dekimasu yo.",
+      "hangul": "소레 데시타라, 토리니쿠 니 카에루 코토 모 데키마스 요."
      },
      "me": "restaurant-order-d3-04"
     },
@@ -3549,7 +3700,9 @@
        [
         "なものはございますか。"
        ]
-      ]
+      ],
+      "romaji": "Kashikomarimashita. Hoka ni nigatena mono wa gozaimasu ka.",
+      "hangul": "카시코마리마시타. 호카 니 니가테나 모노 와 고자이마스 카."
      },
      "me": "restaurant-order-d3-05"
     },
@@ -3575,7 +3728,9 @@
        [
         "きますね。"
        ]
-      ]
+      ],
+      "romaji": "Kochira no soosu ni wa ebi ga haitte orimasu node, nukimasu ne.",
+      "hangul": "코치라 노 소-스 니 와 에비 가 하잇테 오리마스 노데, 누키마스 네."
      },
      "me": "restaurant-order-d3-06"
     },
@@ -3598,7 +3753,9 @@
        [
         "べますが、いかがなさいますか。"
        ]
-      ]
+      ],
+      "romaji": "Karasa wa erabemasu ga, ika ga nasaimasu ka.",
+      "hangul": "카라사 와 에라베마스 가, 이카 가 나사이마스 카."
      },
      "me": "restaurant-order-d3-07"
     },
@@ -3631,7 +3788,9 @@
        [
         "ですが、いかがですか。"
        ]
-      ]
+      ],
+      "romaji": "Gohan no oomori wa muryou desu ga, ikaga desu ka.",
+      "hangul": "고한 노 오-모리 와 무료- 데스 가, 이카가 데스 카."
      },
      "me": "restaurant-order-d3-08"
     },
@@ -3650,7 +3809,9 @@
        [
         "きます。"
        ]
-      ]
+      ],
+      "romaji": "Setto ni suru to, sarada to suupu ga tsukimasu.",
+      "hangul": "셋토 니 스루 토, 사라다 토 스-푸 가 츠키마스."
      },
      "me": "restaurant-order-d3-09"
     },
@@ -3669,7 +3830,9 @@
        [
         "とごまがございます。"
        ]
-      ]
+      ],
+      "romaji": "Doresshingu wa wafuu to goma ga gozaimasu.",
+      "hangul": "도렛신구 와 와후- 토 고마 가 고자이마스."
      },
      "me": "restaurant-order-d3-10"
     }
@@ -3693,7 +3856,9 @@
        [
         "たせしました。チャーハンです。"
        ]
-      ]
+      ],
+      "romaji": "Omatase shimashita. Chaahan desu.",
+      "hangul": "오마타세 시마시타. 차-한 데스."
      },
      "me": "restaurant-order-d4-01"
     },
@@ -3720,7 +3885,9 @@
        [
         "えします。"
        ]
-      ]
+      ],
+      "romaji": "Taihen shitsurei shimashita. Sugu ni otorikae shimasu.",
+      "hangul": "타이헨 시츠레이 시마시타. 스구 니 오토리카에 시마스."
      },
      "me": "restaurant-order-d4-02"
     },
@@ -3746,7 +3913,9 @@
        [
         "はおそろいですか。"
        ]
-      ]
+      ],
+      "romaji": "Gochuumon no shina wa osoroi desu ka.",
+      "hangul": "고추-몬 노 시나 와 오소로이 데스 카."
      },
      "me": "restaurant-order-d4-03"
     },
@@ -3769,7 +3938,9 @@
        [
         "ちします。"
        ]
-      ]
+      ],
+      "romaji": "Moushiwakegozaimasen. Sugu ni omochi shimasu.",
+      "hangul": "모-시와케고자이마센. 스구 니 오모치 시마스."
      },
      "me": "restaurant-order-d4-04"
     },
@@ -3792,7 +3963,9 @@
        [
         "ちしましょうか。"
        ]
-      ]
+      ],
+      "romaji": "Nani ka omochi shimashou ka.",
+      "hangul": "나니 카 오모치 시마쇼- 카."
      },
      "me": "restaurant-order-d4-05"
     },
@@ -3804,7 +3977,9 @@
        [
         "はい、こちらです。"
        ]
-      ]
+      ],
+      "romaji": "Hai, kochira desu.",
+      "hangul": "하이, 코치라 데스."
      },
      "me": "restaurant-order-d4-06"
     },
@@ -3820,7 +3995,9 @@
        [
         "ビールでよろしいですか。"
        ]
-      ]
+      ],
+      "romaji": "Binbiiru de yoroshii desu ka.",
+      "hangul": "빈비-루 데 요로시이 데스 카."
      },
      "me": "restaurant-order-d4-07"
     },
@@ -3839,7 +4016,9 @@
        [
         "げしてもよろしいですか。"
        ]
-      ]
+      ],
+      "romaji": "Kochira, osage shite mo yoroshii desu ka.",
+      "hangul": "코치라, 오사게 시테 모 요로시이 데스 카."
      },
      "me": "restaurant-order-d4-08"
     },
@@ -3851,7 +4030,9 @@
        [
         "デザートはいかがですか。"
        ]
-      ]
+      ],
+      "romaji": "Dezaato wa ikaga desu ka.",
+      "hangul": "데자-토 와 이카가 데스 카."
      },
      "me": "restaurant-order-d4-09"
     },
@@ -3863,7 +4044,9 @@
        [
         "こちらがデザートメニューです。"
        ]
-      ]
+      ],
+      "romaji": "Kochira ga dezaato menyuu desu.",
+      "hangul": "코치라 가 데자-토 메뉴- 데스."
      },
      "me": "restaurant-order-d4-10"
     }
@@ -3887,7 +4070,9 @@
        [
         "いします。"
        ]
-      ]
+      ],
+      "romaji": "Hai, oukagai shimasu.",
+      "hangul": "하이, 오-카가이 시마스."
      },
      "me": "restaurant-order-d5-01"
     },
@@ -3913,7 +4098,9 @@
        [
         "です。"
        ]
-      ]
+      ],
+      "romaji": "Okaikei wa yonsennihyakuen desu.",
+      "hangul": "오카이케이 와 욘센니햐쿠엔 데스."
      },
      "me": "restaurant-order-d5-02"
     },
@@ -3936,7 +4123,9 @@
        [
         "になります。"
        ]
-      ]
+      ],
+      "romaji": "Ohitorisama sen'yonhyakuen ni narimasu.",
+      "hangul": "오히토리사마 센욘햐쿠엔 니 나리마스."
      },
      "me": "restaurant-order-d5-03"
     },
@@ -3966,7 +4155,9 @@
        [
         "はできかねます。"
        ]
-      ]
+      ],
+      "romaji": "Moushiwakegozaimasen, betsubetsu no okaikei wa deki kanemasu.",
+      "hangul": "모-시와케고자이마센, 베츠베츠 노 오카이케이 와 데키 카네마스."
      },
      "me": "restaurant-order-d5-04"
     },
@@ -3992,7 +4183,9 @@
        [
         "ですか、カードですか。"
        ]
-      ]
+      ],
+      "romaji": "Oshiharai wa genkin desu ka, kaado desu ka.",
+      "hangul": "오시하라이 와 겐킨 데스 카, 카-도 데스 카."
      },
      "me": "restaurant-order-d5-05"
     },
@@ -4022,7 +4215,9 @@
        [
         "いします。"
        ]
-      ]
+      ],
+      "romaji": "Kochira ni anshou bangou o onegai shimasu.",
+      "hangul": "코치라 니 안쇼- 반고- 오 오네가이 시마스."
      },
      "me": "restaurant-order-d5-06"
     },
@@ -4048,7 +4243,9 @@
        [
         "ですか。"
        ]
-      ]
+      ],
+      "romaji": "Hai, daijoubu desu. Reshiito wa goiriyou desu ka.",
+      "hangul": "하이, 다이조-부 데스. 레시-토 와 고이리요- 데스 카."
      },
      "me": "restaurant-order-d5-07"
     },
@@ -4067,7 +4264,9 @@
        [
         "ちですか。"
        ]
-      ]
+      ],
+      "romaji": "Pointo kaado wa omochi desu ka.",
+      "hangul": "포인토 카-도 와 오모치 데스 카."
      },
      "me": "restaurant-order-d5-08"
     },
@@ -4086,7 +4285,9 @@
        [
         "しくださいませ。"
        ]
-      ]
+      ],
+      "romaji": "Arigatou gozaimashita. Mata okoshi kudasaimase.",
+      "hangul": "아리가토- 고자이마시타. 마타 오코시 쿠다사이마세."
      },
      "me": "restaurant-order-d5-09"
     },
@@ -4112,7 +4313,9 @@
        [
         "りください。"
        ]
-      ]
+      ],
+      "romaji": "Oki o tsukete okaeri kudasai.",
+      "hangul": "오키 오 츠케테 오카에리 쿠다사이."
      },
      "me": "restaurant-order-d5-10"
     }

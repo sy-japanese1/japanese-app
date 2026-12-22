@@ -118,7 +118,7 @@ function kanaUnit(h, i) {
   if (n && 'ぁぃぅぇぉ'.includes(n) && ROMA[c]) return [ROMA[c].slice(0, -1) + ROMA[n], 2];
   return [ROMA[c] !== undefined ? ROMA[c] : c, 1];
 }
-function hiraToRomaji(h) {
+function hiraToRomaji(h, longMark) {
   let out = '';
   for (let i = 0; i < h.length; ) {
     const c = h[i];
@@ -132,7 +132,7 @@ function hiraToRomaji(h) {
     }
     if (c === 'ー') {
       const v = out.match(/[aiueo](?=[^aiueo]*$)/);
-      out += v ? v[0] : '';
+      out += longMark ? '-' : v ? v[0] : '';
       i++;
       continue;
     }
@@ -153,7 +153,7 @@ function hiraToRomaji(h) {
   return out;
 }
 const COPULA = new Set(['です', 'だ', 'でしょ', 'でし', 'で']);
-function romajiOf(text) {
+function romajiOf(text, longMark) {
   let s = '';
   let prevSokuon = false;
   let prevPrefix = false;
@@ -177,13 +177,87 @@ function romajiOf(text) {
     prevSokuon = kana.endsWith('っ');
     prevPrefix = t.pos === '接頭詞';
   }
-  const r = hiraToRomaji(s.replace(/([,.?!])(?!\|)(?=.)/g, '$1|'));
+  const r = hiraToRomaji(s.replace(/([,.?!])(?!\|)(?=.)/g, '$1|'), longMark);
   return r
     .replace(/arigatougozai/gi, (m) => m.slice(0, 8) + " " + m.slice(8))
     .replace(/mousukoshi/gi, (m) => m.slice(0, 3) + ' ' + m.slice(3))
     .replace(/desuga\b/g, 'desu ga')
     .replace(/nandesuka/g, 'nan desu ka')
     .replace(/(^|[.?!] )([a-z])/g, (m, p, c) => p + c.toUpperCase());
+}
+
+// 한글 발음 (로마자에서 만든다). 예: Mizu o kudasai. → 미즈 오 쿠다사이.
+// 긴소리는 '-'로, 작은 っ 은 ㅅ 받침, ん 은 ㄴ 받침으로 적는다.
+const H_INIT = { '': 11, k: 15, g: 0, s: 9, sh: 9, z: 12, j: 12, t: 16, ch: 14, ts: 14, d: 3, n: 2, h: 18, f: 18, b: 7, p: 17, m: 6, y: 11, r: 5, w: 11, v: 7 };
+const H_V = { a: 0, i: 20, u: 13, e: 5, o: 8, ya: 2, yu: 17, yo: 12, wa: 9, wo: 8 };
+function hSyl(init, vow) {
+  return String.fromCharCode(0xac00 + (H_INIT[init] * 21 + H_V[vow]) * 28);
+}
+function addBatchim(str, jong) {
+  // 'ン' 이 띄어쓰기나 긴소리 뒤에 오면 앞 글자에 붙인다 (시타인 데스, 스푼)
+  str = str.replace(/[\s-]+$/, '');
+  const c = str.charCodeAt(str.length - 1);
+  if (c < 0xac00 || c > 0xd7a3 || (c - 0xac00) % 28) return str + (jong === 4 ? 'ㄴ' : 'ㅅ');
+  return str.slice(0, -1) + String.fromCharCode(c + jong);
+}
+function hangulOf(romaji) {
+  const r = romaji.toLowerCase().replace(/n'/g, 'N');
+  let out = '';
+  let i = 0;
+  let prevVowel = '';
+  while (i < r.length) {
+    const rest = r.slice(i);
+    // 작은 っ: 같은 자음 두 번 (kk, tt, pp, ss, tch)
+    if (/^(kk|gg|ss|tt|pp|cc|tc|ff|jj|zz|dd|bb|hh|rr)/.test(rest) || /^t(?=ch)/.test(rest)) {
+      out = addBatchim(out, 19);
+      i += 1;
+      continue;
+    }
+    // ん
+    if (rest[0] === 'N' || (rest[0] === 'n' && !/^n[aiueoy]/.test(rest))) {
+      out = addBatchim(out, 4);
+      i += 1;
+      prevVowel = '';
+      continue;
+    }
+    const m = rest.match(/^(sh|ch|ts|ky|gy|ny|hy|by|py|my|ry|k|g|s|z|j|t|d|n|h|f|b|p|m|y|r|w|v)?(a|i|u|e|o)/);
+    if (m) {
+      let init = m[1] || '';
+      let vow = m[2];
+      if (init.length === 2 && init[1] === 'y') {
+        vow = { a: 'ya', u: 'yu', o: 'yo', e: 'e', i: 'i' }[vow];
+        init = init[0];
+      } else if (init === 'y') {
+        init = '';
+        vow = { a: 'ya', u: 'yu', o: 'yo', e: 'e', i: 'i' }[m[2]];
+      } else if (init === 'w') {
+        init = '';
+        vow = m[2] === 'a' ? 'wa' : m[2];
+      } else if (init === 'sh' && m[2] !== 'i') {
+        // しゃ 샤, しゅ 슈, しょ 쇼 (ちゃ 차, じゃ 자 처럼 ㅊ·ㅈ 은 그대로)
+        vow = { a: 'ya', u: 'yu', o: 'yo', e: 'e' }[m[2]];
+      }
+      // 긴소리: aa, uu, ee, oo, ou → '-' (ii 는 읽기 쉽게 '이이'로 둔다)
+      if (!m[1] && prevVowel && m[2] !== 'i' && (m[2] === prevVowel || (prevVowel === 'o' && m[2] === 'u'))) {
+        out += '-';
+        prevVowel = '';
+        i += 1;
+        continue;
+      }
+      let syl = hSyl(init, vow);
+      if (m[1] === 's' && m[2] === 'u') syl = '스';
+      if (m[1] === 'ts' && m[2] === 'u') syl = '츠';
+      if (m[1] === 'z' && m[2] === 'u') syl = '즈';
+      out += syl;
+      prevVowel = m[2];
+      i += m[0].length;
+      continue;
+    }
+    out += rest[0];
+    prevVowel = '';
+    i += 1;
+  }
+  return out.replace(/-+/g, '-');
 }
 
 function sentence(src, id, kind, extra) {
@@ -200,6 +274,7 @@ function sentence(src, id, kind, extra) {
       altsJa: src.alts || [],
       mistakes: (src.mistakes || []).map((m) => ({ ja: m.ja, kana: kanaOf(m.ja), ko: m.ko })),
       note: src.note || '',
+      hangul: hangulOf(romajiOf(src.ja, true)),
     },
     extra || {}
   );
@@ -211,9 +286,15 @@ function build(file) {
   src.core.forEach((s, i) => sentences.push(sentence(s, `${src.id}-c${String(i + 1).padStart(2, '0')}`, 'core')));
   const dialogs = src.dialogs.map((d, di) => {
     const turns = d.turns.map((t, ti) => {
+      const app = { ja: t.app.ja, ko: t.app.ko, ruby: rubyOf(t.app.ja), romaji: romajiOf(t.app.ja) };
+      app.hangul = hangulOf(romajiOf(t.app.ja, true));
+      // 앞에 나온 문장과 같으면 그 문장을 다시 쓴다 (쉬운 단계에서는 같은 말을 여러 번 연습)
+      const same = sentences.find((x) => x.ja === t.me.ja);
+      if (same) return { app, me: same.id };
+      if (!t.me.ko) throw new Error('앞에 없는 문장인데 뜻이 없음: ' + t.me.ja);
       const id = `${src.id}-d${di + 1}-${String(ti + 1).padStart(2, '0')}`;
       sentences.push(sentence(t.me, id, 'dialog'));
-      return { app: { ja: t.app.ja, ko: t.app.ko, ruby: rubyOf(t.app.ja) }, me: id };
+      return { app, me: id };
     });
     return { title: d.title, turns };
   });
@@ -241,9 +322,11 @@ function build(file) {
     seen.set(s.kana, s.id);
   }
 
-  const out = { id: src.id, topic: src.topic, title: src.title, titleJa: src.titleJa, count: sentences.length, sentences, dialogs };
+  const lines = dialogs.reduce((n, d) => n + d.turns.length, 0) + sentences.filter((x) => x.kind !== 'dialog').length;
+  const meta = { id: src.id, level: src.level || '', order: src.order || 99, topic: src.topic, title: src.title, titleJa: src.titleJa, count: sentences.length, lines };
+  const out = Object.assign({}, meta, { sentences, dialogs });
   fs.writeFileSync(path.join(OUT, `${src.id}.json`), JSON.stringify(out, null, 1) + '\n');
-  return { id: src.id, topic: src.topic, title: src.title, titleJa: src.titleJa, count: sentences.length, file: `data/${src.id}.json` };
+  return Object.assign(meta, { file: `data/${src.id}.json` });
 }
 
 kuromoji.builder({ dicPath: DIC }).build(async (err, t) => {
@@ -254,7 +337,8 @@ kuromoji.builder({ dicPath: DIC }).build(async (err, t) => {
     .readdirSync(SRC)
     .filter((f) => f.endsWith('.json'))
     .sort()
-    .map(build);
+    .map(build)
+    .sort((a, b) => a.order - b.order);
   fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify({ situations: index }, null, 1) + '\n');
   for (const s of index) console.log(`${s.title}: ${s.count}문장`);
 });

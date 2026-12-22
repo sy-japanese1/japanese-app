@@ -25,7 +25,7 @@
   };
 
   const settings = Object.assign(
-    { rate: 0.9, pitch: 1.1, showFurigana: true, showRomaji: true, hideJapanese: false },
+    { rate: 0.9, pitch: 1.1, showFurigana: true, showRomaji: false, showHangul: true, hideJapanese: false },
     store.get('settings', {})
   );
 
@@ -55,14 +55,17 @@
   const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
   // ---------- 데이터 ----------
-  let situation = null; // 지금은 식당 주문 하나
+  // 상황마다 쉬움(하)·어려움(상) 단계가 있다. 처음에는 쉬움부터.
+  let situations = [];
+  let situation = null;
   let byId = new Map();
 
   async function loadData() {
-    const index = await (await fetch('data/index.json')).json();
-    const first = index.situations[0];
-    situation = await (await fetch(first.file)).json();
-    byId = new Map(situation.sentences.map((s) => [s.id, s]));
+    const index = await (await fetch('data/index.json?v=9')).json();
+    situations = await Promise.all(index.situations.map(async (m) => (await fetch(m.file + '?v=9')).json()));
+    for (const st of situations) for (const x of st.sentences) byId.set(x.id, x);
+    const saved = store.get('situation', null);
+    situation = situations.find((x) => x.id === saved) || situations[0];
   }
 
   // ---------- 채점 사전 (kuromoji) ----------
@@ -151,6 +154,25 @@
     app.append(statusBox);
     refreshStatus();
 
+    // 단계 고르기
+    if (situations.length > 1) {
+      const tabs = el('div', { class: 'row levels' });
+      for (const st of situations) {
+        tabs.append(
+          el('button', {
+            class: 'btn' + (st === situation ? ' primary' : ''),
+            text: st.level === '하' ? '쉬움 (하)' : st.level === '상' ? '어려움 (상)' : st.level || st.title,
+            onclick: () => {
+              situation = st;
+              store.set('situation', st.id);
+              showHome();
+            },
+          })
+        );
+      }
+      app.append(tabs);
+    }
+
     const s = situation;
     const core = s.sentences.filter((x) => x.kind === 'core');
     const vars = s.sentences.filter((x) => x.kind === 'variation');
@@ -169,7 +191,7 @@
       el('button', { class: 'btn', onclick: () => startList('variation') }, '바꿔 말하기', el('span', { class: 'count', text: `${doneCount(vars.map((x) => x.id))}/${vars.length}` }))
     );
 
-    app.append(el('div', { class: 'card' }, el('h2', { text: `${s.title} · ${s.titleJa}` }), el('p', { class: 'muted', text: `${s.count}문장 · 대화 5개, 핵심 문장 30개, 바꿔 말하기 20개` }), menu));
+    app.append(el('div', { class: 'card' }, el('h2', { text: `${s.title} · ${s.titleJa}` }), el('p', { class: 'muted', text: `대화 ${s.dialogs.length}개, 핵심 문장 ${core.length}개, 바꿔 말하기 ${vars.length}개` }), menu));
 
     // 이상해요 목록
     const flags = store.get('flags', []);
@@ -252,6 +274,7 @@
           { class: 'bubble' },
           el('div', { class: 'who', text: '店員 (점원)' }),
           settings.showFurigana ? rubyNode(item.app.ruby) : el('span', { class: 'ja', lang: 'ja', text: item.app.ja }),
+          settings.showHangul && item.app.hangul ? el('div', { class: 'hangul', text: item.app.hangul }) : null,
           el('div', { class: 'ko muted', text: item.app.ko }),
           el('button', { class: 'btn small', text: '🔊 다시 듣기', onclick: () => say(item.app.ja) })
         )
@@ -266,6 +289,7 @@
       { class: cls.join(' ') },
       el('div', { class: 'label', text: practice.detour ? '말하려던 문장으로 연습' : '내가 말할 문장' }),
       rubyNode(target.ruby),
+      settings.showHangul && target.hangul ? el('div', { class: 'hangul', text: target.hangul }) : null,
       settings.showRomaji ? el('div', { class: 'romaji', text: target.romaji }) : null,
       el('div', { class: 'ko', text: target.ko }),
       target.note ? el('div', { class: 'note', text: '💡 ' + target.note }) : null,
@@ -383,7 +407,7 @@
   // 인식 후보 여러 개 중: 첫 후보로 판정하되, 첫 후보가 '다시'나 '되묻기'이고 다른 후보가 맞으면 그것을 쓴다
   async function handleHeard(texts) {
     const target = currentTarget();
-    const others = situation.sentences;
+    const others = (situations.find((st) => st.sentences.includes(target)) || situation).sentences;
     if (dictState === 'loading') resultBox.replaceChildren(el('p', { class: 'mic-hint', text: '채점 사전을 준비하는 중이에요. 잠시만요…' }));
     const kanas = await toKanaAll(texts);
     if (currentTarget() !== target) return;
@@ -535,6 +559,7 @@
     bind('pitch', 'pitch');
     bind('show-furigana', 'showFurigana', true);
     bind('show-romaji', 'showRomaji', true);
+    bind('show-hangul', 'showHangul', true);
     bind('hide-japanese', 'hideJapanese', true);
     $('#test-voice').addEventListener('click', () => say('いらっしゃいませ。何名様ですか。'));
     $('#open-settings').addEventListener('click', () => dlg.showModal());

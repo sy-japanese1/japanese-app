@@ -82,7 +82,17 @@ Kana.init(DIC).then(() => {
       }
     }
   }
-  console.log(selfFails ? `  실패 ${selfFails}개` : '  ✓ 모두 통과');
+  const easy = require('../data/restaurant-order-easy.json');
+  for (const t of easy.sentences) {
+    for (const said of [t.ja].concat(t.altsJa || [])) {
+      const r = Scoring.judge(Kana.toKana(said), t, easy.sentences);
+      if (r.verdict !== 'correct') {
+        selfFails++;
+        console.log(`  ✗ ${t.id} ${said} → ${r.verdict}`);
+      }
+    }
+  }
+  console.log(selfFails ? `  실패 ${selfFails}개` : '  ✓ 모두 통과 (쉬움·어려움)');
   fails += selfFails;
 
   console.log('\n■ 일부러 틀린 말 20개');

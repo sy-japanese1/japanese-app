@@ -1,0 +1,2749 @@
+{
+ "id": "restaurant-order-easy",
+ "level": "하",
+ "order": 1,
+ "topic": "식사·쇼핑",
+ "title": "식당 주문",
+ "titleJa": "レストランで注文",
+ "count": 77,
+ "lines": 100,
+ "sentences": [
+  {
+   "id": "restaurant-order-easy-c01",
+   "kind": "core",
+   "ja": "すみません。",
+   "ruby": [
+    [
+     "すみません。"
+    ]
+   ],
+   "romaji": "Sumimasen.",
+   "ko": "저기요.",
+   "kana": "すみません",
+   "alts": [
+    "すいません"
+   ],
+   "altsJa": [
+    "すいません。"
+   ],
+   "mistakes": [],
+   "note": "가게 사람을 부를 때도, 고마울 때도 써요.",
+   "hangul": "스미마센."
+  },
+  {
+   "id": "restaurant-order-easy-c02",
+   "kind": "core",
+   "ja": "二人です。",
+   "ruby": [
+    [
+     "二人",
+     "ふたり"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Futari desu.",
+   "ko": "두 명이에요.",
+   "kana": "ふたりです",
+   "alts": [
+    "にめいです"
+   ],
+   "altsJa": [
+    "二名です。"
+   ],
+   "mistakes": [
+    {
+     "ja": "ににんです。",
+     "kana": "ににんです",
+     "ko": "두 명은 「ふたり」예요."
+    }
+   ],
+   "note": "",
+   "hangul": "후타리 데스."
+  },
+  {
+   "id": "restaurant-order-easy-c03",
+   "kind": "core",
+   "ja": "これください。",
+   "ruby": [
+    [
+     "これください。"
+    ]
+   ],
+   "romaji": "Kore kudasai.",
+   "ko": "이거 주세요.",
+   "kana": "これください",
+   "alts": [
+    "これをください",
+    "これおねがいします",
+    "これをおねがいします"
+   ],
+   "altsJa": [
+    "これをください。",
+    "これお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c04",
+   "kind": "core",
+   "ja": "お水ください。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "水",
+     "みず"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Omizu kudasai.",
+   "ko": "물 주세요.",
+   "kana": "おみずください",
+   "alts": [
+    "みずください",
+    "おみずをください",
+    "おみずをおねがいします"
+   ],
+   "altsJa": [
+    "水ください。",
+    "お水をください。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오미즈 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c05",
+   "kind": "core",
+   "ja": "メニューください。",
+   "ruby": [
+    [
+     "メニューください。"
+    ]
+   ],
+   "romaji": "Menyuu kudasai.",
+   "ko": "메뉴판 주세요.",
+   "kana": "めにゅーください",
+   "alts": [
+    "めにゅーをください",
+    "めにゅーをおねがいします"
+   ],
+   "altsJa": [
+    "メニューをください。"
+   ],
+   "mistakes": [
+    {
+     "ja": "メニュください。",
+     "kana": "めにゅください",
+     "ko": "「メニュー」는 끝을 길게 늘여요."
+    }
+   ],
+   "note": "",
+   "hangul": "메뉴- 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c06",
+   "kind": "core",
+   "ja": "これは何ですか。",
+   "ruby": [
+    [
+     "これは"
+    ],
+    [
+     "何",
+     "なん"
+    ],
+    [
+     "ですか。"
+    ]
+   ],
+   "romaji": "Kore wa nan desu ka.",
+   "ko": "이건 뭐예요?",
+   "kana": "これはなんですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [
+    {
+     "ja": "これはなにですか。",
+     "kana": "これはなにですか",
+     "ko": "「何ですか」의 何는 「なん」으로 읽어요."
+    }
+   ],
+   "note": "",
+   "hangul": "코레 와 난 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-c07",
+   "kind": "core",
+   "ja": "おすすめは何ですか。",
+   "ruby": [
+    [
+     "おすすめは"
+    ],
+    [
+     "何",
+     "なん"
+    ],
+    [
+     "ですか。"
+    ]
+   ],
+   "romaji": "Osusume wa nan desu ka.",
+   "ko": "추천 메뉴는 뭐예요?",
+   "kana": "おすすめはなんですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오스스메 와 난 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-c08",
+   "kind": "core",
+   "ja": "これにします。",
+   "ruby": [
+    [
+     "これにします。"
+    ]
+   ],
+   "romaji": "Kore ni shimasu.",
+   "ko": "이걸로 할게요.",
+   "kana": "これにします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 니 시마스."
+  },
+  {
+   "id": "restaurant-order-easy-c09",
+   "kind": "core",
+   "ja": "ビールください。",
+   "ruby": [
+    [
+     "ビールください。"
+    ]
+   ],
+   "romaji": "Biiru kudasai.",
+   "ko": "맥주 주세요.",
+   "kana": "びーるください",
+   "alts": [
+    "びーるをください",
+    "びーるをおねがいします"
+   ],
+   "altsJa": [
+    "ビールをください。"
+   ],
+   "mistakes": [
+    {
+     "ja": "ビルください。",
+     "kana": "びるください",
+     "ko": "「ビール」는 'ビー'를 길게. 「ビル」는 빌딩이에요."
+    }
+   ],
+   "note": "",
+   "hangul": "비-루 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c10",
+   "kind": "core",
+   "ja": "お茶ください。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "茶",
+     "ちゃ"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Ocha kudasai.",
+   "ko": "차 주세요.",
+   "kana": "おちゃください",
+   "alts": [
+    "おちゃをください",
+    "おちゃをおねがいします"
+   ],
+   "altsJa": [
+    "お茶をください。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오차 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c11",
+   "kind": "core",
+   "ja": "コーヒーください。",
+   "ruby": [
+    [
+     "コーヒーください。"
+    ]
+   ],
+   "romaji": "Koohii kudasai.",
+   "ko": "커피 주세요.",
+   "kana": "こーひーください",
+   "alts": [
+    "こーひーをください",
+    "こーひーをおねがいします"
+   ],
+   "altsJa": [
+    "コーヒーをください。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코-히- 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c12",
+   "kind": "core",
+   "ja": "一つください。",
+   "ruby": [
+    [
+     "一",
+     "ひと"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Hitotsu kudasai.",
+   "ko": "하나 주세요.",
+   "kana": "ひとつください",
+   "alts": [
+    "ひとつおねがいします"
+   ],
+   "altsJa": [
+    "一つお願いします。"
+   ],
+   "mistakes": [
+    {
+     "ja": "いちつください。",
+     "kana": "いちつください",
+     "ko": "하나는 「ひとつ」예요."
+    }
+   ],
+   "note": "",
+   "hangul": "히토츠 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c13",
+   "kind": "core",
+   "ja": "二つください。",
+   "ruby": [
+    [
+     "二",
+     "ふた"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Futatsu kudasai.",
+   "ko": "두 개 주세요.",
+   "kana": "ふたつください",
+   "alts": [
+    "ふたつおねがいします"
+   ],
+   "altsJa": [
+    "二つお願いします。"
+   ],
+   "mistakes": [
+    {
+     "ja": "につください。",
+     "kana": "につください",
+     "ko": "두 개는 「ふたつ」예요."
+    }
+   ],
+   "note": "잔도 「ひとつ・ふたつ」로 셀 수 있어요.",
+   "hangul": "후타츠 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c14",
+   "kind": "core",
+   "ja": "お願いします。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Onegai shimasu.",
+   "ko": "부탁해요.",
+   "kana": "おねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오네가이 시마스."
+  },
+  {
+   "id": "restaurant-order-easy-c15",
+   "kind": "core",
+   "ja": "ちょっと待ってください。",
+   "ruby": [
+    [
+     "ちょっと"
+    ],
+    [
+     "待",
+     "ま"
+    ],
+    [
+     "ってください。"
+    ]
+   ],
+   "romaji": "Chotto matte kudasai.",
+   "ko": "잠깐만 기다려 주세요.",
+   "kana": "ちょっとまってください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [
+    {
+     "ja": "ちょっと待てください。",
+     "kana": "ちょっとまてください",
+     "ko": "「待って」, 작은 っ에서 한 박자 쉬어요."
+    }
+   ],
+   "note": "",
+   "hangul": "촛토 맛테 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c16",
+   "kind": "core",
+   "ja": "大丈夫です。",
+   "ruby": [
+    [
+     "大丈夫",
+     "だいじょうぶ"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Daijoubu desu.",
+   "ko": "괜찮아요.",
+   "kana": "だいじょうぶです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "다이조-부 데스."
+  },
+  {
+   "id": "restaurant-order-easy-c17",
+   "kind": "core",
+   "ja": "おいしいです。",
+   "ruby": [
+    [
+     "おいしいです。"
+    ]
+   ],
+   "romaji": "Oishii desu.",
+   "ko": "맛있어요.",
+   "kana": "おいしいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오이시이 데스."
+  },
+  {
+   "id": "restaurant-order-easy-c18",
+   "kind": "core",
+   "ja": "からいです。",
+   "ruby": [
+    [
+     "からいです。"
+    ]
+   ],
+   "romaji": "Karai desu.",
+   "ko": "매워요.",
+   "kana": "からいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "'맵다'는 「からい」예요.",
+   "hangul": "카라이 데스."
+  },
+  {
+   "id": "restaurant-order-easy-c19",
+   "kind": "core",
+   "ja": "トイレはどこですか。",
+   "ruby": [
+    [
+     "トイレはどこですか。"
+    ]
+   ],
+   "romaji": "Toire wa doko desu ka.",
+   "ko": "화장실은 어디예요?",
+   "kana": "といれはどこですか",
+   "alts": [
+    "おてあらいはどこですか"
+   ],
+   "altsJa": [
+    "お手洗いはどこですか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "토이레 와 도코 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-c20",
+   "kind": "core",
+   "ja": "いくらですか。",
+   "ruby": [
+    [
+     "いくらですか。"
+    ]
+   ],
+   "romaji": "Ikura desu ka.",
+   "ko": "얼마예요?",
+   "kana": "いくらですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이쿠라 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-c21",
+   "kind": "core",
+   "ja": "カードでいいですか。",
+   "ruby": [
+    [
+     "カードでいいですか。"
+    ]
+   ],
+   "romaji": "Kaado de ii desu ka.",
+   "ko": "카드로 돼요?",
+   "kana": "かーどでいいですか",
+   "alts": [
+    "かーどはつかえますか",
+    "かーどつかえますか",
+    "かーどだいじょうぶですか"
+   ],
+   "altsJa": [
+    "カードは使えますか。",
+    "カード使えますか。",
+    "カード、大丈夫ですか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카-도 데 이이 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-c22",
+   "kind": "core",
+   "ja": "お会計お願いします。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "会計",
+     "かいけい"
+    ],
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Okaikei onegai shimasu.",
+   "ko": "계산해 주세요.",
+   "kana": "おかいけいおねがいします",
+   "alts": [
+    "おかいけいをおねがいします",
+    "おかいけいをください"
+   ],
+   "altsJa": [
+    "お会計をお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오카이케이 오네가이 시마스."
+  },
+  {
+   "id": "restaurant-order-easy-c23",
+   "kind": "core",
+   "ja": "ありがとうございます。",
+   "ruby": [
+    [
+     "ありがとうございます。"
+    ]
+   ],
+   "romaji": "Arigatou gozaimasu.",
+   "ko": "감사합니다.",
+   "kana": "ありがとうございます",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "아리가토- 고자이마스."
+  },
+  {
+   "id": "restaurant-order-easy-c24",
+   "kind": "core",
+   "ja": "ごちそうさまでした。",
+   "ruby": [
+    [
+     "ごちそうさまでした。"
+    ]
+   ],
+   "romaji": "Gochisousama deshita.",
+   "ko": "잘 먹었습니다.",
+   "kana": "ごちそうさまでした",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [
+    {
+     "ja": "ごちそさまでした。",
+     "kana": "ごちそさまでした",
+     "ko": "「ごちそう」, 'そう'를 길게 말해요."
+    }
+   ],
+   "note": "",
+   "hangul": "고치소-사마 데시타."
+  },
+  {
+   "id": "restaurant-order-easy-c25",
+   "kind": "core",
+   "ja": "いただきます。",
+   "ruby": [
+    [
+     "いただきます。"
+    ]
+   ],
+   "romaji": "Itadakimasu.",
+   "ko": "잘 먹겠습니다.",
+   "kana": "いただきます",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이타다키마스."
+  },
+  {
+   "id": "restaurant-order-easy-c26",
+   "kind": "core",
+   "ja": "もう一つください。",
+   "ruby": [
+    [
+     "もう"
+    ],
+    [
+     "一",
+     "ひと"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Mou hitotsu kudasai.",
+   "ko": "하나 더 주세요.",
+   "kana": "もうひとつください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "모- 히토츠 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-c27",
+   "kind": "core",
+   "ja": "わかりました。",
+   "ruby": [
+    [
+     "わかりました。"
+    ]
+   ],
+   "romaji": "Wakarimashita.",
+   "ko": "알겠어요.",
+   "kana": "わかりました",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와카리마시타."
+  },
+  {
+   "id": "restaurant-order-easy-c28",
+   "kind": "core",
+   "ja": "わかりません。",
+   "ruby": [
+    [
+     "わかりません。"
+    ]
+   ],
+   "romaji": "Wakarimasen.",
+   "ko": "모르겠어요.",
+   "kana": "わかりません",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와카리마센."
+  },
+  {
+   "id": "restaurant-order-easy-c29",
+   "kind": "core",
+   "ja": "もう一度お願いします。",
+   "ruby": [
+    [
+     "もう"
+    ],
+    [
+     "一度",
+     "いちど"
+    ],
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Mouichido onegai shimasu.",
+   "ko": "한 번 더 말해 주세요.",
+   "kana": "もういちどおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "잘 못 들었을 때 쓰는 말이에요. (직역: 한 번 더 부탁해요)",
+   "hangul": "모-이치도 오네가이 시마스."
+  },
+  {
+   "id": "restaurant-order-easy-c30",
+   "kind": "core",
+   "ja": "ゆっくりお願いします。",
+   "ruby": [
+    [
+     "ゆっくりお"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Yukkuri onegai shimasu.",
+   "ko": "천천히 말해 주세요.",
+   "kana": "ゆっくりおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "말이 빠를 때 쓰는 말이에요. (직역: 천천히 부탁해요)",
+   "hangul": "윳쿠리 오네가이 시마스."
+  },
+  {
+   "id": "restaurant-order-easy-d1-01",
+   "kind": "dialog",
+   "ja": "三人です。",
+   "ruby": [
+    [
+     "三人",
+     "さんにん"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Sannin desu.",
+   "ko": "세 명이에요.",
+   "kana": "さんにんです",
+   "alts": [
+    "さんめいです"
+   ],
+   "altsJa": [
+    "三名です。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "산닌 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d1-02",
+   "kind": "dialog",
+   "ja": "はい、わかりました。",
+   "ruby": [
+    [
+     "はい、わかりました。"
+    ]
+   ],
+   "romaji": "Hai, wakarimashita.",
+   "ko": "네, 알겠어요.",
+   "kana": "はいわかりました",
+   "alts": [
+    "はい"
+   ],
+   "altsJa": [
+    "はい。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 와카리마시타."
+  },
+  {
+   "id": "restaurant-order-easy-d1-03",
+   "kind": "dialog",
+   "ja": "はい、いいです。",
+   "ruby": [
+    [
+     "はい、いいです。"
+    ]
+   ],
+   "romaji": "Hai, ii desu.",
+   "ko": "네, 좋아요.",
+   "kana": "はいいいです",
+   "alts": [
+    "はいだいじょうぶです"
+   ],
+   "altsJa": [
+    "はい、大丈夫です。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 이이 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d1-06",
+   "kind": "dialog",
+   "ja": "まだです。",
+   "ruby": [
+    [
+     "まだです。"
+    ]
+   ],
+   "romaji": "Mada desu.",
+   "ko": "아직이에요.",
+   "kana": "まだです",
+   "alts": [
+    "まだですすみません",
+    "ちょっとまってください"
+   ],
+   "altsJa": [
+    "まだです。すみません。",
+    "ちょっと待ってください。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "마다 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d1-08",
+   "kind": "dialog",
+   "ja": "からいですか。",
+   "ruby": [
+    [
+     "からいですか。"
+    ]
+   ],
+   "romaji": "Karai desu ka.",
+   "ko": "매워요?",
+   "kana": "からいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카라이 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-d1-09",
+   "kind": "dialog",
+   "ja": "じゃあ、これください。",
+   "ruby": [
+    [
+     "じゃあ、これください。"
+    ]
+   ],
+   "romaji": "Jaa, kore kudasai.",
+   "ko": "그럼 이거 주세요.",
+   "kana": "じゃあこれください",
+   "alts": [
+    "じゃあこれにします",
+    "これおねがいします"
+   ],
+   "altsJa": [
+    "じゃあ、これにします。",
+    "これお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "자-, 코레 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-d1-10",
+   "kind": "dialog",
+   "ja": "はい、お願いします。",
+   "ruby": [
+    [
+     "はい、お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Hai, onegai shimasu.",
+   "ko": "네, 부탁해요.",
+   "kana": "はいおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 오네가이 시마스."
+  },
+  {
+   "id": "restaurant-order-easy-d2-02",
+   "kind": "dialog",
+   "ja": "はい、生ビールです。",
+   "ruby": [
+    [
+     "はい、"
+    ],
+    [
+     "生",
+     "なま"
+    ],
+    [
+     "ビールです。"
+    ]
+   ],
+   "romaji": "Hai, namabiiru desu.",
+   "ko": "네, 생맥주요.",
+   "kana": "はいなまびーるです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 나마비-루 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d2-04",
+   "kind": "dialog",
+   "ja": "はい、そうです。",
+   "ruby": [
+    [
+     "はい、そうです。"
+    ]
+   ],
+   "romaji": "Hai, sou desu.",
+   "ko": "네, 맞아요.",
+   "kana": "はいそうです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 소- 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d2-05",
+   "kind": "dialog",
+   "ja": "オレンジジュースください。",
+   "ruby": [
+    [
+     "オレンジジュースください。"
+    ]
+   ],
+   "romaji": "Orenji juusu kudasai.",
+   "ko": "오렌지 주스 주세요.",
+   "kana": "おれんじじゅーすください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오렌지 주-스 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-d2-06",
+   "kind": "dialog",
+   "ja": "はい、一つです。",
+   "ruby": [
+    [
+     "はい、"
+    ],
+    [
+     "一",
+     "ひと"
+    ],
+    [
+     "つです。"
+    ]
+   ],
+   "romaji": "Hai, hitotsu desu.",
+   "ko": "네, 하나요.",
+   "kana": "はいひとつです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 히토츠 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d2-07",
+   "kind": "dialog",
+   "ja": "いいえ、大丈夫です。",
+   "ruby": [
+    [
+     "いいえ、"
+    ],
+    [
+     "大丈夫",
+     "だいじょうぶ"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Iie, daijoubu desu.",
+   "ko": "아뇨, 괜찮아요.",
+   "kana": "いいえだいじょうぶです",
+   "alts": [
+    "いいえいりません"
+   ],
+   "altsJa": [
+    "いいえ、いりません。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이이에, 다이조-부 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d2-08",
+   "kind": "dialog",
+   "ja": "お水もください。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "水",
+     "みず"
+    ],
+    [
+     "もください。"
+    ]
+   ],
+   "romaji": "Omizu mo kudasai.",
+   "ko": "물도 주세요.",
+   "kana": "おみずもください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오미즈 모 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-d3-01",
+   "kind": "dialog",
+   "ja": "はい、ラーメンください。",
+   "ruby": [
+    [
+     "はい、ラーメンください。"
+    ]
+   ],
+   "romaji": "Hai, raamen kudasai.",
+   "ko": "네, 라멘 주세요.",
+   "kana": "はいらーめんください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 라-멘 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-d3-02",
+   "kind": "dialog",
+   "ja": "それと、餃子ください。",
+   "ruby": [
+    [
+     "それと、"
+    ],
+    [
+     "餃子",
+     "ぎょうざ"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Soreto, gyouza kudasai.",
+   "ko": "그리고 교자 주세요.",
+   "kana": "それとぎょうざください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "소레토, 교-자 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-d3-05",
+   "kind": "dialog",
+   "ja": "からくないですか。",
+   "ruby": [
+    [
+     "からくないですか。"
+    ]
+   ],
+   "romaji": "Karakunai desu ka.",
+   "ko": "안 매워요?",
+   "kana": "からくないですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카라쿠나이 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-d3-06",
+   "kind": "dialog",
+   "ja": "よかったです。",
+   "ruby": [
+    [
+     "よかったです。"
+    ]
+   ],
+   "romaji": "Yokatta desu.",
+   "ko": "다행이에요.",
+   "kana": "よかったです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "요캇타 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d3-07",
+   "kind": "dialog",
+   "ja": "以上です。",
+   "ruby": [
+    [
+     "以上",
+     "いじょう"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Ijou desu.",
+   "ko": "이게 다예요.",
+   "kana": "いじょうです",
+   "alts": [
+    "だいじょうぶです"
+   ],
+   "altsJa": [
+    "大丈夫です。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이조- 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d3-10",
+   "kind": "dialog",
+   "ja": "わあ、おいしそうです。",
+   "ruby": [
+    [
+     "わあ、おいしそうです。"
+    ]
+   ],
+   "romaji": "Waa, oishisou desu.",
+   "ko": "와, 맛있겠어요.",
+   "kana": "わあおいしそうです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와-, 오이시소- 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d4-02",
+   "kind": "dialog",
+   "ja": "すみません、お水ください。",
+   "ruby": [
+    [
+     "すみません、お"
+    ],
+    [
+     "水",
+     "みず"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Sumimasen, omizu kudasai.",
+   "ko": "저기요, 물 주세요.",
+   "kana": "すみませんおみずください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스미마센, 오미즈 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-d4-04",
+   "kind": "dialog",
+   "ja": "小さいお皿ください。",
+   "ruby": [
+    [
+     "小",
+     "ちい"
+    ],
+    [
+     "さいお"
+    ],
+    [
+     "皿",
+     "さら"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Chiisai osara kudasai.",
+   "ko": "작은 접시 주세요.",
+   "kana": "ちいさいおさらください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "치이사이 오사라 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-d4-05",
+   "kind": "dialog",
+   "ja": "ビールをもう一つください。",
+   "ruby": [
+    [
+     "ビールをもう"
+    ],
+    [
+     "一",
+     "ひと"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Biiru o mou hitotsu kudasai.",
+   "ko": "맥주 한 잔 더 주세요.",
+   "kana": "びーるをもうひとつください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "비-루 오 모- 히토츠 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-d4-07",
+   "kind": "dialog",
+   "ja": "はい、どうぞ。",
+   "ruby": [
+    [
+     "はい、どうぞ。"
+    ]
+   ],
+   "romaji": "Hai, douzo.",
+   "ko": "네, 그러세요.",
+   "kana": "はいどうぞ",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 도-조."
+  },
+  {
+   "id": "restaurant-order-easy-d5-02",
+   "kind": "dialog",
+   "ja": "はい、一緒です。",
+   "ruby": [
+    [
+     "はい、"
+    ],
+    [
+     "一緒",
+     "いっしょ"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Hai, issho desu.",
+   "ko": "네, 같이요.",
+   "kana": "はいいっしょです",
+   "alts": [
+    "いっしょでおねがいします"
+   ],
+   "altsJa": [
+    "一緒でお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 잇쇼 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d5-05",
+   "kind": "dialog",
+   "ja": "はい、三千円です。",
+   "ruby": [
+    [
+     "はい、"
+    ],
+    [
+     "三千円",
+     "さんぜんえん"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Hai, sanzen'en desu.",
+   "ko": "네, 3천 엔이요.",
+   "kana": "はいさんぜんえんです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 산젠엔 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d5-09",
+   "kind": "dialog",
+   "ja": "おいしかったです。",
+   "ruby": [
+    [
+     "おいしかったです。"
+    ]
+   ],
+   "romaji": "Oishikatta desu.",
+   "ko": "맛있었어요.",
+   "kana": "おいしかったです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [
+    {
+     "ja": "おいしいでした。",
+     "kana": "おいしいでした",
+     "ko": "'맛있었어요'는 「おいしかったです」예요."
+    }
+   ],
+   "note": "",
+   "hangul": "오이시캇타 데스."
+  },
+  {
+   "id": "restaurant-order-easy-d5-10",
+   "kind": "dialog",
+   "ja": "また来ます。",
+   "ruby": [
+    [
+     "また"
+    ],
+    [
+     "来",
+     "き"
+    ],
+    [
+     "ます。"
+    ]
+   ],
+   "romaji": "Mata kimasu.",
+   "ko": "또 올게요.",
+   "kana": "またきます",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "마타 키마스."
+  },
+  {
+   "id": "restaurant-order-easy-v01",
+   "kind": "variation",
+   "ja": "ラーメンください。",
+   "ruby": [
+    [
+     "ラーメンください。"
+    ]
+   ],
+   "romaji": "Raamen kudasai.",
+   "ko": "라멘 주세요.",
+   "kana": "らーめんください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "라-멘 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v02",
+   "kind": "variation",
+   "ja": "カレーください。",
+   "ruby": [
+    [
+     "カレーください。"
+    ]
+   ],
+   "romaji": "Karee kudasai.",
+   "ko": "카레 주세요.",
+   "kana": "かれーください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카레- 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v03",
+   "kind": "variation",
+   "ja": "コーラください。",
+   "ruby": [
+    [
+     "コーラください。"
+    ]
+   ],
+   "romaji": "Koora kudasai.",
+   "ko": "콜라 주세요.",
+   "kana": "こーらください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코-라 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v04",
+   "kind": "variation",
+   "ja": "ジュースください。",
+   "ruby": [
+    [
+     "ジュースください。"
+    ]
+   ],
+   "romaji": "Juusu kudasai.",
+   "ko": "주스 주세요.",
+   "kana": "じゅーすください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "주-스 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v05",
+   "kind": "variation",
+   "ja": "アイスください。",
+   "ruby": [
+    [
+     "アイスください。"
+    ]
+   ],
+   "romaji": "Aisu kudasai.",
+   "ko": "아이스크림 주세요.",
+   "kana": "あいすください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "카페에서는 아이스커피로 알아들을 수도 있어요. 아이스크림은 「アイスクリーム」.",
+   "hangul": "아이스 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v06",
+   "kind": "variation",
+   "ja": "フォークください。",
+   "ruby": [
+    [
+     "フォークください。"
+    ]
+   ],
+   "romaji": "Fooku kudasai.",
+   "ko": "포크 주세요.",
+   "kana": "ふぉーくください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "호-쿠 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v07",
+   "kind": "variation",
+   "ja": "スプーンください。",
+   "ruby": [
+    [
+     "スプーンください。"
+    ]
+   ],
+   "romaji": "Supuun kudasai.",
+   "ko": "숟가락 주세요.",
+   "kana": "すぷーんください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스푼 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v08",
+   "kind": "variation",
+   "ja": "おはしください。",
+   "ruby": [
+    [
+     "おはしください。"
+    ]
+   ],
+   "romaji": "Ohashi kudasai.",
+   "ko": "젓가락 주세요.",
+   "kana": "おはしください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오하시 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v09",
+   "kind": "variation",
+   "ja": "三つください。",
+   "ruby": [
+    [
+     "三",
+     "みっ"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Mittsu kudasai.",
+   "ko": "세 개 주세요.",
+   "kana": "みっつください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "밋츠 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v10",
+   "kind": "variation",
+   "ja": "四つください。",
+   "ruby": [
+    [
+     "四",
+     "よっ"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Yottsu kudasai.",
+   "ko": "네 개 주세요.",
+   "kana": "よっつください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "욧츠 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v11",
+   "kind": "variation",
+   "ja": "一人です。",
+   "ruby": [
+    [
+     "一人",
+     "ひとり"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Hitori desu.",
+   "ko": "한 명이에요.",
+   "kana": "ひとりです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [
+    {
+     "ja": "いちにんです。",
+     "kana": "いちにんです",
+     "ko": "한 명은 「ひとり」예요."
+    }
+   ],
+   "note": "",
+   "hangul": "히토리 데스."
+  },
+  {
+   "id": "restaurant-order-easy-v12",
+   "kind": "variation",
+   "ja": "四人です。",
+   "ruby": [
+    [
+     "四人",
+     "よにん"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Yonin desu.",
+   "ko": "네 명이에요.",
+   "kana": "よにんです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [
+    {
+     "ja": "しにんです。",
+     "kana": "しにんです",
+     "ko": "네 명은 「よにん」이에요."
+    }
+   ],
+   "note": "",
+   "hangul": "요닌 데스."
+  },
+  {
+   "id": "restaurant-order-easy-v13",
+   "kind": "variation",
+   "ja": "これはあまいですか。",
+   "ruby": [
+    [
+     "これはあまいですか。"
+    ]
+   ],
+   "romaji": "Kore wa amai desu ka.",
+   "ko": "이건 달아요?",
+   "kana": "これはあまいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 와 아마이 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-v14",
+   "kind": "variation",
+   "ja": "これはからいですか。",
+   "ruby": [
+    [
+     "これはからいですか。"
+    ]
+   ],
+   "romaji": "Kore wa karai desu ka.",
+   "ko": "이건 매워요?",
+   "kana": "これはからいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 와 카라이 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-v15",
+   "kind": "variation",
+   "ja": "あついです。",
+   "ruby": [
+    [
+     "あついです。"
+    ]
+   ],
+   "romaji": "Atsui desu.",
+   "ko": "뜨거워요.",
+   "kana": "あついです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "아츠이 데스."
+  },
+  {
+   "id": "restaurant-order-easy-v16",
+   "kind": "variation",
+   "ja": "つめたいです。",
+   "ruby": [
+    [
+     "つめたいです。"
+    ]
+   ],
+   "romaji": "Tsumetai desu.",
+   "ko": "차가워요.",
+   "kana": "つめたいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "츠메타이 데스."
+  },
+  {
+   "id": "restaurant-order-easy-v17",
+   "kind": "variation",
+   "ja": "とてもおいしいです。",
+   "ruby": [
+    [
+     "とてもおいしいです。"
+    ]
+   ],
+   "romaji": "Totemo oishii desu.",
+   "ko": "정말 맛있어요.",
+   "kana": "とてもおいしいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "토테모 오이시이 데스."
+  },
+  {
+   "id": "restaurant-order-easy-v18",
+   "kind": "variation",
+   "ja": "お茶をもう一つください。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "茶",
+     "ちゃ"
+    ],
+    [
+     "をもう"
+    ],
+    [
+     "一",
+     "ひと"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Ocha o mou hitotsu kudasai.",
+   "ko": "차 한 잔 더 주세요.",
+   "kana": "おちゃをもうひとつください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오차 오 모- 히토츠 쿠다사이."
+  },
+  {
+   "id": "restaurant-order-easy-v19",
+   "kind": "variation",
+   "ja": "現金でいいですか。",
+   "ruby": [
+    [
+     "現金",
+     "げんきん"
+    ],
+    [
+     "でいいですか。"
+    ]
+   ],
+   "romaji": "Genkin de ii desu ka.",
+   "ko": "현금으로 돼요?",
+   "kana": "げんきんでいいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "겐킨 데 이이 데스 카."
+  },
+  {
+   "id": "restaurant-order-easy-v20",
+   "kind": "variation",
+   "ja": "メニュー、もう一度お願いします。",
+   "ruby": [
+    [
+     "メニュー、もう"
+    ],
+    [
+     "一度",
+     "いちど"
+    ],
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Menyuu, mouichido onegai shimasu.",
+   "ko": "메뉴판 한 번 더 부탁해요.",
+   "kana": "めにゅーもういちどおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "메뉴-, 모-이치도 오네가이 시마스."
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "가게에 들어가기",
+   "turns": [
+    {
+     "app": {
+      "ja": "いらっしゃいませ。何名様ですか。",
+      "ko": "어서 오세요. 몇 분이세요?",
+      "ruby": [
+       [
+        "いらっしゃいませ。"
+       ],
+       [
+        "何名様",
+        "なんめいさま"
+       ],
+       [
+        "ですか。"
+       ]
+      ],
+      "romaji": "Irasshaimase. Nanmeisama desu ka.",
+      "hangul": "이랏샤이마세. 난메이사마 데스 카."
+     },
+     "me": "restaurant-order-easy-d1-01"
+    },
+    {
+     "app": {
+      "ja": "こちらへどうぞ。",
+      "ko": "이쪽으로 오세요.",
+      "ruby": [
+       [
+        "こちらへどうぞ。"
+       ]
+      ],
+      "romaji": "Kochira e douzo.",
+      "hangul": "코치라 에 도-조."
+     },
+     "me": "restaurant-order-easy-d1-02"
+    },
+    {
+     "app": {
+      "ja": "このお席でいいですか。",
+      "ko": "이 자리 괜찮으세요?",
+      "ruby": [
+       [
+        "このお"
+       ],
+       [
+        "席",
+        "せき"
+       ],
+       [
+        "でいいですか。"
+       ]
+      ],
+      "romaji": "Kono oseki de ii desu ka.",
+      "hangul": "코노 오세키 데 이이 데스 카."
+     },
+     "me": "restaurant-order-easy-d1-03"
+    },
+    {
+     "app": {
+      "ja": "メニューです。どうぞ。",
+      "ko": "메뉴판이에요. 여기요.",
+      "ruby": [
+       [
+        "メニューです。どうぞ。"
+       ]
+      ],
+      "romaji": "Menyuu desu. Douzo.",
+      "hangul": "메뉴- 데스. 도-조."
+     },
+     "me": "restaurant-order-easy-c23"
+    },
+    {
+     "app": {
+      "ja": "お水です。",
+      "ko": "물이에요.",
+      "ruby": [
+       [
+        "お"
+       ],
+       [
+        "水",
+        "みず"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Omizu desu.",
+      "hangul": "오미즈 데스."
+     },
+     "me": "restaurant-order-easy-c23"
+    },
+    {
+     "app": {
+      "ja": "ご注文は？",
+      "ko": "주문은요?",
+      "ruby": [
+       [
+        "ご"
+       ],
+       [
+        "注文",
+        "ちゅうもん"
+       ],
+       [
+        "は？"
+       ]
+      ],
+      "romaji": "Gochuumon wa?",
+      "hangul": "고추-몬 와?"
+     },
+     "me": "restaurant-order-easy-d1-06"
+    },
+    {
+     "app": {
+      "ja": "はい、ゆっくりどうぞ。",
+      "ko": "네, 천천히 보세요.",
+      "ruby": [
+       [
+        "はい、ゆっくりどうぞ。"
+       ]
+      ],
+      "romaji": "Hai, yukkuri douzo.",
+      "hangul": "하이, 윳쿠리 도-조."
+     },
+     "me": "restaurant-order-easy-c06"
+    },
+    {
+     "app": {
+      "ja": "それはカレーです。",
+      "ko": "그건 카레예요.",
+      "ruby": [
+       [
+        "それはカレーです。"
+       ]
+      ],
+      "romaji": "Sore wa karee desu.",
+      "hangul": "소레 와 카레- 데스."
+     },
+     "me": "restaurant-order-easy-d1-08"
+    },
+    {
+     "app": {
+      "ja": "少しからいです。",
+      "ko": "조금 매워요.",
+      "ruby": [
+       [
+        "少",
+        "すこ"
+       ],
+       [
+        "しからいです。"
+       ]
+      ],
+      "romaji": "Sukoshi karai desu.",
+      "hangul": "스코시 카라이 데스."
+     },
+     "me": "restaurant-order-easy-d1-09"
+    },
+    {
+     "app": {
+      "ja": "はい、カレーですね。",
+      "ko": "네, 카레요.",
+      "ruby": [
+       [
+        "はい、カレーですね。"
+       ]
+      ],
+      "romaji": "Hai, karee desu ne.",
+      "hangul": "하이, 카레- 데스 네."
+     },
+     "me": "restaurant-order-easy-d1-10"
+    }
+   ]
+  },
+  {
+   "title": "음료 주문하기",
+   "turns": [
+    {
+     "app": {
+      "ja": "お飲み物は？",
+      "ko": "음료는요?",
+      "ruby": [
+       [
+        "お"
+       ],
+       [
+        "飲み物",
+        "のみもの"
+       ],
+       [
+        "は？"
+       ]
+      ],
+      "romaji": "Onomimono wa?",
+      "hangul": "오노미모노 와?"
+     },
+     "me": "restaurant-order-easy-c09"
+    },
+    {
+     "app": {
+      "ja": "生ビールですか。",
+      "ko": "생맥주요?",
+      "ruby": [
+       [
+        "生",
+        "なま"
+       ],
+       [
+        "ビールですか。"
+       ]
+      ],
+      "romaji": "Namabiiru desu ka.",
+      "hangul": "나마비-루 데스 카."
+     },
+     "me": "restaurant-order-easy-d2-02"
+    },
+    {
+     "app": {
+      "ja": "いくつですか。",
+      "ko": "몇 잔이요?",
+      "ruby": [
+       [
+        "いくつですか。"
+       ]
+      ],
+      "romaji": "Ikutsu desu ka.",
+      "hangul": "이쿠츠 데스 카."
+     },
+     "me": "restaurant-order-easy-c13"
+    },
+    {
+     "app": {
+      "ja": "生ビール二つですね。",
+      "ko": "생맥주 두 잔이요.",
+      "ruby": [
+       [
+        "生",
+        "なま"
+       ],
+       [
+        "ビール"
+       ],
+       [
+        "二",
+        "ふた"
+       ],
+       [
+        "つですね。"
+       ]
+      ],
+      "romaji": "Namabiiru futatsu desu ne.",
+      "hangul": "나마비-루 후타츠 데스 네."
+     },
+     "me": "restaurant-order-easy-d2-04"
+    },
+    {
+     "app": {
+      "ja": "ほかには？",
+      "ko": "다른 건요?",
+      "ruby": [
+       [
+        "ほかには？"
+       ]
+      ],
+      "romaji": "Hoka ni wa?",
+      "hangul": "호카 니 와?"
+     },
+     "me": "restaurant-order-easy-d2-05"
+    },
+    {
+     "app": {
+      "ja": "オレンジジュース一つですね。",
+      "ko": "오렌지 주스 하나요.",
+      "ruby": [
+       [
+        "オレンジジュース"
+       ],
+       [
+        "一",
+        "ひと"
+       ],
+       [
+        "つですね。"
+       ]
+      ],
+      "romaji": "Orenji juusu hitotsu desu ne.",
+      "hangul": "오렌지 주-스 히토츠 데스 네."
+     },
+     "me": "restaurant-order-easy-d2-06"
+    },
+    {
+     "app": {
+      "ja": "氷は要りますか。",
+      "ko": "얼음 필요해요?",
+      "ruby": [
+       [
+        "氷",
+        "こおり"
+       ],
+       [
+        "は"
+       ],
+       [
+        "要",
+        "い"
+       ],
+       [
+        "りますか。"
+       ]
+      ],
+      "romaji": "Koori wa irimasu ka.",
+      "hangul": "코-리 와 이리마스 카."
+     },
+     "me": "restaurant-order-easy-d2-07"
+    },
+    {
+     "app": {
+      "ja": "わかりました。",
+      "ko": "알겠습니다.",
+      "ruby": [
+       [
+        "わかりました。"
+       ]
+      ],
+      "romaji": "Wakarimashita.",
+      "hangul": "와카리마시타."
+     },
+     "me": "restaurant-order-easy-d2-08"
+    },
+    {
+     "app": {
+      "ja": "はい。少々お待ちください。",
+      "ko": "네. 잠시만 기다려 주세요.",
+      "ruby": [
+       [
+        "はい。"
+       ],
+       [
+        "少々",
+        "しょうしょう"
+       ],
+       [
+        "お"
+       ],
+       [
+        "待",
+        "ま"
+       ],
+       [
+        "ちください。"
+       ]
+      ],
+      "romaji": "Hai. Shoushou omachi kudasai.",
+      "hangul": "하이. 쇼-쇼- 오마치 쿠다사이."
+     },
+     "me": "restaurant-order-easy-c23"
+    },
+    {
+     "app": {
+      "ja": "お待たせしました。",
+      "ko": "오래 기다리셨습니다.",
+      "ruby": [
+       [
+        "お"
+       ],
+       [
+        "待",
+        "ま"
+       ],
+       [
+        "たせしました。"
+       ]
+      ],
+      "romaji": "Omatase shimashita.",
+      "hangul": "오마타세 시마시타."
+     },
+     "me": "restaurant-order-easy-c25"
+    }
+   ]
+  },
+  {
+   "title": "음식 주문하기",
+   "turns": [
+    {
+     "app": {
+      "ja": "ご注文は決まりましたか。",
+      "ko": "주문 정했어요?",
+      "ruby": [
+       [
+        "ご"
+       ],
+       [
+        "注文",
+        "ちゅうもん"
+       ],
+       [
+        "は"
+       ],
+       [
+        "決",
+        "き"
+       ],
+       [
+        "まりましたか。"
+       ]
+      ],
+      "romaji": "Gochuumon wa kimarimashita ka.",
+      "hangul": "고추-몬 와 키마리마시타 카."
+     },
+     "me": "restaurant-order-easy-d3-01"
+    },
+    {
+     "app": {
+      "ja": "ラーメンですね。",
+      "ko": "라멘이요.",
+      "ruby": [
+       [
+        "ラーメンですね。"
+       ]
+      ],
+      "romaji": "Raamen desu ne.",
+      "hangul": "라-멘 데스 네."
+     },
+     "me": "restaurant-order-easy-d3-02"
+    },
+    {
+     "app": {
+      "ja": "餃子は一つですか。",
+      "ko": "교자는 한 접시요?",
+      "ruby": [
+       [
+        "餃子",
+        "ぎょうざ"
+       ],
+       [
+        "は"
+       ],
+       [
+        "一",
+        "ひと"
+       ],
+       [
+        "つですか。"
+       ]
+      ],
+      "romaji": "Gyouza wa hitotsu desu ka.",
+      "hangul": "교-자 와 히토츠 데스 카."
+     },
+     "me": "restaurant-order-easy-d2-06"
+    },
+    {
+     "app": {
+      "ja": "ご飯もいりますか。",
+      "ko": "밥도 필요해요?",
+      "ruby": [
+       [
+        "ご"
+       ],
+       [
+        "飯",
+        "はん"
+       ],
+       [
+        "もいりますか。"
+       ]
+      ],
+      "romaji": "Gohan mo irimasu ka.",
+      "hangul": "고한 모 이리마스 카."
+     },
+     "me": "restaurant-order-easy-d2-07"
+    },
+    {
+     "app": {
+      "ja": "わかりました。",
+      "ko": "알겠습니다.",
+      "ruby": [
+       [
+        "わかりました。"
+       ]
+      ],
+      "romaji": "Wakarimashita.",
+      "hangul": "와카리마시타."
+     },
+     "me": "restaurant-order-easy-d3-05"
+    },
+    {
+     "app": {
+      "ja": "からくないですよ。",
+      "ko": "안 매워요.",
+      "ruby": [
+       [
+        "からくないですよ。"
+       ]
+      ],
+      "romaji": "Karakunai desu yo.",
+      "hangul": "카라쿠나이 데스 요."
+     },
+     "me": "restaurant-order-easy-d3-06"
+    },
+    {
+     "app": {
+      "ja": "ほかには？",
+      "ko": "다른 건요?",
+      "ruby": [
+       [
+        "ほかには？"
+       ]
+      ],
+      "romaji": "Hoka ni wa?",
+      "hangul": "호카 니 와?"
+     },
+     "me": "restaurant-order-easy-d3-07"
+    },
+    {
+     "app": {
+      "ja": "ラーメンと餃子ですね。",
+      "ko": "라멘이랑 교자요.",
+      "ruby": [
+       [
+        "ラーメンと"
+       ],
+       [
+        "餃子",
+        "ぎょうざ"
+       ],
+       [
+        "ですね。"
+       ]
+      ],
+      "romaji": "Raamen to gyouza desu ne.",
+      "hangul": "라-멘 토 교-자 데스 네."
+     },
+     "me": "restaurant-order-easy-d2-04"
+    },
+    {
+     "app": {
+      "ja": "少々お待ちください。",
+      "ko": "잠시만 기다려 주세요.",
+      "ruby": [
+       [
+        "少々",
+        "しょうしょう"
+       ],
+       [
+        "お"
+       ],
+       [
+        "待",
+        "ま"
+       ],
+       [
+        "ちください。"
+       ]
+      ],
+      "romaji": "Shoushou omachi kudasai.",
+      "hangul": "쇼-쇼- 오마치 쿠다사이."
+     },
+     "me": "restaurant-order-easy-d1-10"
+    },
+    {
+     "app": {
+      "ja": "お待たせしました。ラーメンです。",
+      "ko": "오래 기다리셨습니다. 라멘이에요.",
+      "ruby": [
+       [
+        "お"
+       ],
+       [
+        "待",
+        "ま"
+       ],
+       [
+        "たせしました。ラーメンです。"
+       ]
+      ],
+      "romaji": "Omatase shimashita. Raamen desu.",
+      "hangul": "오마타세 시마시타. 라-멘 데스."
+     },
+     "me": "restaurant-order-easy-d3-10"
+    }
+   ]
+  },
+  {
+   "title": "먹는 중에 부탁하기",
+   "turns": [
+    {
+     "app": {
+      "ja": "お味はどうですか。",
+      "ko": "맛은 어때요?",
+      "ruby": [
+       [
+        "お"
+       ],
+       [
+        "味",
+        "あじ"
+       ],
+       [
+        "はどうですか。"
+       ]
+      ],
+      "romaji": "Oaji wa dou desu ka.",
+      "hangul": "오아지 와 도- 데스 카."
+     },
+     "me": "restaurant-order-easy-c17"
+    },
+    {
+     "app": {
+      "ja": "よかったです。",
+      "ko": "다행이에요.",
+      "ruby": [
+       [
+        "よかったです。"
+       ]
+      ],
+      "romaji": "Yokatta desu.",
+      "hangul": "요캇타 데스."
+     },
+     "me": "restaurant-order-easy-d4-02"
+    },
+    {
+     "app": {
+      "ja": "はい、どうぞ。",
+      "ko": "네, 여기요.",
+      "ruby": [
+       [
+        "はい、どうぞ。"
+       ]
+      ],
+      "romaji": "Hai, douzo.",
+      "hangul": "하이, 도-조."
+     },
+     "me": "restaurant-order-easy-c23"
+    },
+    {
+     "app": {
+      "ja": "ほかに何かいりますか。",
+      "ko": "다른 거 필요해요?",
+      "ruby": [
+       [
+        "ほかに"
+       ],
+       [
+        "何",
+        "なに"
+       ],
+       [
+        "かいりますか。"
+       ]
+      ],
+      "romaji": "Hoka ni nani ka irimasu ka.",
+      "hangul": "호카 니 나니 카 이리마스 카."
+     },
+     "me": "restaurant-order-easy-d4-04"
+    },
+    {
+     "app": {
+      "ja": "はい、どうぞ。",
+      "ko": "네, 여기요.",
+      "ruby": [
+       [
+        "はい、どうぞ。"
+       ]
+      ],
+      "romaji": "Hai, douzo.",
+      "hangul": "하이, 도-조."
+     },
+     "me": "restaurant-order-easy-d4-05"
+    },
+    {
+     "app": {
+      "ja": "生ビールですね。",
+      "ko": "생맥주요.",
+      "ruby": [
+       [
+        "生",
+        "なま"
+       ],
+       [
+        "ビールですね。"
+       ]
+      ],
+      "romaji": "Namabiiru desu ne.",
+      "hangul": "나마비-루 데스 네."
+     },
+     "me": "restaurant-order-easy-d2-04"
+    },
+    {
+     "app": {
+      "ja": "お皿、さげてもいいですか。",
+      "ko": "접시 치워도 될까요?",
+      "ruby": [
+       [
+        "お"
+       ],
+       [
+        "皿",
+        "さら"
+       ],
+       [
+        "、さげてもいいですか。"
+       ]
+      ],
+      "romaji": "Osara, sagete mo ii desu ka.",
+      "hangul": "오사라, 사게테 모 이이 데스 카."
+     },
+     "me": "restaurant-order-easy-d4-07"
+    },
+    {
+     "app": {
+      "ja": "デザートはいかがですか。",
+      "ko": "디저트는 어때요?",
+      "ruby": [
+       [
+        "デザートはいかがですか。"
+       ]
+      ],
+      "romaji": "Dezaato wa ikaga desu ka.",
+      "hangul": "데자-토 와 이카가 데스 카."
+     },
+     "me": "restaurant-order-easy-d2-07"
+    },
+    {
+     "app": {
+      "ja": "わかりました。",
+      "ko": "알겠습니다.",
+      "ruby": [
+       [
+        "わかりました。"
+       ]
+      ],
+      "romaji": "Wakarimashita.",
+      "hangul": "와카리마시타."
+     },
+     "me": "restaurant-order-easy-c19"
+    },
+    {
+     "app": {
+      "ja": "あちらです。",
+      "ko": "저쪽이에요.",
+      "ruby": [
+       [
+        "あちらです。"
+       ]
+      ],
+      "romaji": "Achira desu.",
+      "hangul": "아치라 데스."
+     },
+     "me": "restaurant-order-easy-c23"
+    }
+   ]
+  },
+  {
+   "title": "계산하기",
+   "turns": [
+    {
+     "app": {
+      "ja": "はい、ただいま。",
+      "ko": "네, 지금 갈게요.",
+      "ruby": [
+       [
+        "はい、ただいま。"
+       ]
+      ],
+      "romaji": "Hai, tadaima.",
+      "hangul": "하이, 타다이마."
+     },
+     "me": "restaurant-order-easy-c22"
+    },
+    {
+     "app": {
+      "ja": "ご一緒ですか。",
+      "ko": "같이 계산하세요?",
+      "ruby": [
+       [
+        "ご"
+       ],
+       [
+        "一緒",
+        "いっしょ"
+       ],
+       [
+        "ですか。"
+       ]
+      ],
+      "romaji": "Goissho desu ka.",
+      "hangul": "고잇쇼 데스 카."
+     },
+     "me": "restaurant-order-easy-d5-02"
+    },
+    {
+     "app": {
+      "ja": "三千円です。",
+      "ko": "3천 엔이에요.",
+      "ruby": [
+       [
+        "三千円",
+        "さんぜんえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Sanzen'en desu.",
+      "hangul": "산젠엔 데스."
+     },
+     "me": "restaurant-order-easy-c21"
+    },
+    {
+     "app": {
+      "ja": "すみません、現金だけです。",
+      "ko": "죄송해요, 현금만 돼요.",
+      "ruby": [
+       [
+        "すみません、"
+       ],
+       [
+        "現金",
+        "げんきん"
+       ],
+       [
+        "だけです。"
+       ]
+      ],
+      "romaji": "Sumimasen, genkin dake desu.",
+      "hangul": "스미마센, 겐킨 다케 데스."
+     },
+     "me": "restaurant-order-easy-c27"
+    },
+    {
+     "app": {
+      "ja": "では、三千円です。",
+      "ko": "그럼 3천 엔이에요.",
+      "ruby": [
+       [
+        "では、"
+       ],
+       [
+        "三千円",
+        "さんぜんえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Deha, sanzen'en desu.",
+      "hangul": "데하, 산젠엔 데스."
+     },
+     "me": "restaurant-order-easy-d5-05"
+    },
+    {
+     "app": {
+      "ja": "三千円ちょうどですね。",
+      "ko": "3천 엔 딱 맞네요.",
+      "ruby": [
+       [
+        "三千円",
+        "さんぜんえん"
+       ],
+       [
+        "ちょうどですね。"
+       ]
+      ],
+      "romaji": "Sanzen'en choudo desu ne.",
+      "hangul": "산젠엔 초-도 데스 네."
+     },
+     "me": "restaurant-order-easy-d2-04"
+    },
+    {
+     "app": {
+      "ja": "レシートは要りますか。",
+      "ko": "영수증 필요해요?",
+      "ruby": [
+       [
+        "レシートは"
+       ],
+       [
+        "要",
+        "い"
+       ],
+       [
+        "りますか。"
+       ]
+      ],
+      "romaji": "Reshiito wa irimasu ka.",
+      "hangul": "레시-토 와 이리마스 카."
+     },
+     "me": "restaurant-order-easy-d2-07"
+    },
+    {
+     "app": {
+      "ja": "ありがとうございました。",
+      "ko": "감사합니다.",
+      "ruby": [
+       [
+        "ありがとうございました。"
+       ]
+      ],
+      "romaji": "Arigatou gozaimashita.",
+      "hangul": "아리가토- 고자이마시타."
+     },
+     "me": "restaurant-order-easy-c24"
+    },
+    {
+     "app": {
+      "ja": "またどうぞ。",
+      "ko": "또 오세요.",
+      "ruby": [
+       [
+        "またどうぞ。"
+       ]
+      ],
+      "romaji": "Mata douzo.",
+      "hangul": "마타 도-조."
+     },
+     "me": "restaurant-order-easy-d5-09"
+    },
+    {
+     "app": {
+      "ja": "ありがとうございます。",
+      "ko": "감사합니다.",
+      "ruby": [
+       [
+        "ありがとうございます。"
+       ]
+      ],
+      "romaji": "Arigatou gozaimasu.",
+      "hangul": "아리가토- 고자이마스."
+     },
+     "me": "restaurant-order-easy-d5-10"
+    }
+   ]
+  }
+ ]
+}

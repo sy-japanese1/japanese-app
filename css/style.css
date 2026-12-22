@@ -107,3 +107,6 @@ dialog .check { display: flex; gap: 8px; align-items: center; }
 
 pre.flags { white-space: pre-wrap; font-size: 0.8rem; background: #f4f4f4; padding: 8px; border-radius: 8px; max-height: 240px; overflow: auto; }
 .note { font-size: 0.9rem; color: #5a4a1a; background: #fff8e1; border-radius: 8px; padding: 6px 10px; margin-top: 6px; }
+.hangul { font-size: 1.05rem; color: #1a4f8a; }
+.levels { margin-bottom: 4px; }
+.hidden-ja .hangul { filter: blur(7px); }
