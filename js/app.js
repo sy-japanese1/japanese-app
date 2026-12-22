@@ -546,8 +546,24 @@
     });
   }
 
+  // ---------- 화면 크기 ----------
+  // 크롬의 '데스크톱 사이트' 모드로 열리면 휴대폰에서도 화면을 약 980px 너비로 그려서 글자가 아주 작아진다.
+  // 터치 화면인데 그려지는 너비가 실제 화면보다 훨씬 넓으면, 그 비율만큼 키워서 화면을 꽉 채운다.
+  function fitPhoneScreen() {
+    const root = document.documentElement;
+    root.style.zoom = '';
+    const screenW = Math.min(screen.width, screen.height);
+    const touch = navigator.maxTouchPoints > 0;
+    if (touch && screenW && screenW < 700 && window.innerWidth > screenW * 1.4) {
+      root.style.zoom = String(window.innerWidth / screenW);
+    }
+  }
+
   // ---------- 시작 ----------
   async function start() {
+    fitPhoneScreen();
+    window.addEventListener('resize', fitPhoneScreen);
+    window.addEventListener('orientationchange', fitPhoneScreen);
     initSettings();
     loadDictionary();
     try {
