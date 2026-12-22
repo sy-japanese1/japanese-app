@@ -182,6 +182,7 @@ function romajiOf(text) {
     .replace(/arigatougozai/gi, (m) => m.slice(0, 8) + " " + m.slice(8))
     .replace(/mousukoshi/gi, (m) => m.slice(0, 3) + ' ' + m.slice(3))
     .replace(/desuga\b/g, 'desu ga')
+    .replace(/nandesuka/g, 'nan desu ka')
     .replace(/(^|[.?!] )([a-z])/g, (m, p, c) => p + c.toUpperCase());
 }
 
@@ -198,6 +199,7 @@ function sentence(src, id, kind, extra) {
       alts: (src.alts || []).map(kanaOf),
       altsJa: src.alts || [],
       mistakes: (src.mistakes || []).map((m) => ({ ja: m.ja, kana: kanaOf(m.ja), ko: m.ko })),
+      note: src.note || '',
     },
     extra || {}
   );
@@ -216,6 +218,21 @@ function build(file) {
     return { title: d.title, turns };
   });
   src.variations.forEach((s, i) => sentences.push(sentence(s, `${src.id}-v${String(i + 1).padStart(2, '0')}`, 'variation')));
+
+  // 「〜をください」와 「〜をお願いします」는 주문할 때 똑같이 자연스러워서 서로 정답으로 인정한다.
+  // (다른 문장과 겹치면 넣지 않는다)
+  const mains = new Set(sentences.map((s) => s.kana));
+  for (const s of sentences) {
+    const extra = [];
+    for (const ja of [s.ja].concat(s.altsJa)) {
+      if (/をください。$/.test(ja)) extra.push(ja.replace(/をください。$/, 'をお願いします。'));
+      if (/をお願いします。$/.test(ja)) extra.push(ja.replace(/をお願いします。$/, 'をください。'));
+    }
+    for (const ja of extra) {
+      const k = kanaOf(ja);
+      if (!mains.has(k) && !s.alts.includes(k)) s.alts.push(k);
+    }
+  }
 
   // 같은 문장이 두 번 들어가지 않았는지 확인
   const seen = new Map();

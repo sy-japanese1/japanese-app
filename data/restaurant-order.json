@@ -29,7 +29,8 @@
      "kana": "すまません",
      "ko": "「すみません」이에요. 가운데 'み'를 분명히 말해요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c02",
@@ -59,7 +60,8 @@
      "kana": "ににんです",
      "ko": "두 명은 「ににん」이 아니라 「ふたり」예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c03",
@@ -88,8 +90,13 @@
    "romaji": "Kin'en seki o onegai shimasu.",
    "ko": "금연석으로 부탁해요.",
    "kana": "きんえんせきをおねがいします",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "きんえんせきでおねがいします",
+    "きんえんせきをください"
+   ],
+   "altsJa": [
+    "禁煙席でお願いします。"
+   ],
    "mistakes": [
     {
      "ja": "記念席をお願いします。",
@@ -101,7 +108,8 @@
      "kana": "きんえんせきがおねがいします",
      "ko": "「〜をお願いします」나 「〜でお願いします」라고 해요. が는 어색해요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c04",
@@ -115,7 +123,9 @@
    "romaji": "Menyuu o kudasai.",
    "ko": "메뉴판 주세요.",
    "kana": "めにゅーをください",
-   "alts": [],
+   "alts": [
+    "めにゅーをおねがいします"
+   ],
    "altsJa": [],
    "mistakes": [
     {
@@ -128,7 +138,8 @@
      "kana": "めにゅーがください",
      "ko": "「〜をください」, 조사는 を예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c05",
@@ -153,15 +164,21 @@
    "romaji": "Chuumon o onegai shimasu.",
    "ko": "주문할게요.",
    "kana": "ちゅうもんをおねがいします",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "ちゅうもんおねがいします",
+    "ちゅうもんをください"
+   ],
+   "altsJa": [
+    "注文お願いします。"
+   ],
    "mistakes": [
     {
      "ja": "ちゅもんをお願いします。",
      "kana": "ちゅもんをおねがいします",
      "ko": "「ちゅうもん」, 'ちゅう'를 길게 말해요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c06",
@@ -176,7 +193,8 @@
    "ko": "이거 주세요.",
    "kana": "これをください",
    "alts": [
-    "これください"
+    "これください",
+    "これをおねがいします"
    ],
    "altsJa": [
     "これください。"
@@ -187,7 +205,8 @@
      "kana": "これがください",
      "ko": "「〜をください」, 조사는 を예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c07",
@@ -205,7 +224,7 @@
      "ですか。"
     ]
    ],
-   "romaji": "Kore wa nandesuka.",
+   "romaji": "Kore wa nan desu ka.",
    "ko": "이건 뭐예요?",
    "kana": "これはなんですか",
    "alts": [],
@@ -219,9 +238,10 @@
     {
      "ja": "これが何ですか。",
      "kana": "これがなんですか",
-     "ko": "처음 묻는 말은 「これは」가 자연스러워요."
+     "ko": "틀린 말은 아니지만, 처음 물을 때는 「これは」가 자연스러워요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c08",
@@ -239,7 +259,7 @@
      "ですか。"
     ]
    ],
-   "romaji": "Osusume wa nandesuka.",
+   "romaji": "Osusume wa nan desu ka.",
    "ko": "추천 메뉴는 뭐예요?",
    "kana": "おすすめはなんですか",
    "alts": [],
@@ -250,7 +270,8 @@
      "kana": "おすすめがなんですか",
      "ko": "「おすすめは」, 조사는 は예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c09",
@@ -269,7 +290,9 @@
    "ko": "물 주세요.",
    "kana": "みずをください",
    "alts": [
-    "おみずをください"
+    "おみずをください",
+    "みずをおねがいします",
+    "おみずをおねがいします"
    ],
    "altsJa": [
     "お水をください。"
@@ -280,7 +303,8 @@
      "kana": "みずがください",
      "ko": "「〜をください」, 조사는 を예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c10",
@@ -308,15 +332,23 @@
    "romaji": "Omizu o mou ippai kudasai.",
    "ko": "물 한 잔 더 주세요.",
    "kana": "おみずをもういっぱいください",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "みずをもういっぱいください",
+    "おみずのおかわりをください",
+    "おみずのおかわりをおねがいします"
+   ],
+   "altsJa": [
+    "水をもう一杯ください。",
+    "お水のおかわりをください。"
+   ],
    "mistakes": [
     {
      "ja": "お水をもういぱいください。",
      "kana": "おみずをもういぱいください",
      "ko": "「いっぱい」, 작은 っ에서 한 박자 쉬어요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c11",
@@ -341,49 +373,59 @@
    "romaji": "Namabiiru o hitotsu kudasai.",
    "ko": "생맥주 하나 주세요.",
    "kana": "なまびーるをひとつください",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "なまびーるをいっぱいください"
+   ],
+   "altsJa": [
+    "生ビールを一杯ください。"
+   ],
    "mistakes": [
     {
      "ja": "生ビルを一つください。",
      "kana": "なまびるをひとつください",
      "ko": "「ビール」는 'ビー'를 길게. 「ビル」는 빌딩이에요."
     }
-   ]
+   ],
+   "note": "「一つ」 대신 잔을 세는 「一杯(いっぱい)」라고 해도 돼요."
   },
   {
    "id": "restaurant-order-c12",
    "kind": "core",
-   "ja": "コーヒーを二つください。",
+   "ja": "コーヒーを二杯ください。",
    "ruby": [
     [
      "コーヒーを"
     ],
     [
-     "二",
-     "ふた"
+     "二杯",
+     "にはい"
     ],
     [
-     "つください。"
+     "ください。"
     ]
    ],
-   "romaji": "Koohii o futatsu kudasai.",
+   "romaji": "Koohii o nihai kudasai.",
    "ko": "커피 두 잔 주세요.",
-   "kana": "こーひーをふたつください",
-   "alts": [],
-   "altsJa": [],
+   "kana": "こーひーをにはいください",
+   "alts": [
+    "こーひーをふたつください"
+   ],
+   "altsJa": [
+    "コーヒーを二つください。"
+   ],
    "mistakes": [
     {
-     "ja": "コーヒーが二つください。",
-     "kana": "こーひーがふたつください",
+     "ja": "コーヒーが二杯ください。",
+     "kana": "こーひーがにはいください",
      "ko": "「〜をください」, 조사는 を예요."
     },
     {
-     "ja": "コヒーを二つください。",
-     "kana": "こひーをふたつください",
+     "ja": "コヒーを二杯ください。",
+     "kana": "こひーをにはいください",
      "ko": "「コーヒー」는 'コー'도 길게 늘여요."
     }
-   ]
+   ],
+   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「二つ」라고 해도 똑같이 통해요."
   },
   {
    "id": "restaurant-order-c13",
@@ -409,7 +451,8 @@
      "kana": "からいしないでください",
      "ko": "「辛い」는 「辛く」로 바꿔서 「辛くしないで」라고 해요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c14",
@@ -435,7 +478,8 @@
      "kana": "おおもりをできますか",
      "ko": "「〜にできますか」(~로 할 수 있어요?), 조사는 に예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c15",
@@ -463,15 +507,20 @@
    "romaji": "Gohan o sukuname ni shite kudasai.",
    "ko": "밥을 적게 해 주세요.",
    "kana": "ごはんをすくなめにしてください",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "ごはんをすくなめでおねがいします"
+   ],
+   "altsJa": [
+    "ご飯を少なめでお願いします。"
+   ],
    "mistakes": [
     {
      "ja": "ご飯を少ないにしてください。",
      "kana": "ごはんをすくないにしてください",
      "ko": "'적게'는 「少なめ」예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c16",
@@ -489,15 +538,20 @@
    "romaji": "Tamago arerugii ga arimasu.",
    "ko": "계란 알레르기가 있어요.",
    "kana": "たまごあれるぎーがあります",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "たまごのあれるぎーがあります"
+   ],
+   "altsJa": [
+    "卵のアレルギーがあります。"
+   ],
    "mistakes": [
     {
      "ja": "卵アレルギーがいます。",
      "kana": "たまごあれるぎーがいます",
      "ko": "알레르기는 사람·동물이 아니라서 「あります」를 써요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c17",
@@ -525,15 +579,20 @@
    "romaji": "Kore ni tamago wa haitte imasu ka.",
    "ko": "여기에 계란이 들어 있나요?",
    "kana": "これにたまごははいっていますか",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "これにたまごがはいっていますか"
+   ],
+   "altsJa": [
+    "これに卵が入っていますか。"
+   ],
    "mistakes": [
     {
      "ja": "これに卵はいますか。",
      "kana": "これにたまごはいますか",
      "ko": "'들어 있다'는 「入っています」예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c18",
@@ -551,9 +610,12 @@
    "romaji": "Torizara o kudasai.",
    "ko": "앞접시 주세요.",
    "kana": "とりざらをください",
-   "alts": [],
+   "alts": [
+    "とりざらをおねがいします"
+   ],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-c19",
@@ -567,7 +629,9 @@
    "romaji": "Supuun o kudasai.",
    "ko": "숟가락 주세요.",
    "kana": "すぷーんをください",
-   "alts": [],
+   "alts": [
+    "すぷーんをおねがいします"
+   ],
    "altsJa": [],
    "mistakes": [
     {
@@ -575,7 +639,8 @@
      "kana": "すぷんをください",
      "ko": "「スプーン」은 'プー'를 길게 늘여요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c20",
@@ -589,15 +654,20 @@
    "romaji": "Toire wa doko desu ka.",
    "ko": "화장실은 어디예요?",
    "kana": "といれはどこですか",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "おてあらいはどこですか"
+   ],
+   "altsJa": [
+    "お手洗いはどこですか。"
+   ],
    "mistakes": [
     {
      "ja": "トイレがどこですか。",
      "kana": "といれがどこですか",
      "ko": "「トイレは」, 조사는 は예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c21",
@@ -630,7 +700,8 @@
      "kana": "まだきまりませんでした",
      "ko": "아직 안 정한 상태는 「決まっていません」이라고 해요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c22",
@@ -666,7 +737,8 @@
      "kana": "もうすこしまてください",
      "ko": "「待って」, 작은 っ에서 한 박자 쉬어요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c23",
@@ -692,7 +764,8 @@
      "kana": "いじょです",
      "ko": "「いじょう」, 'じょう'를 길게 말해요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c24",
@@ -721,10 +794,14 @@
    "ko": "계산해 주세요.",
    "kana": "おかいけいをおねがいします",
    "alts": [
-    "おかんじょうをおねがいします"
+    "おかんじょうをおねがいします",
+    "おかいけいおねがいします",
+    "おかいけいをください",
+    "おかんじょうをください"
    ],
    "altsJa": [
-    "お勘定をお願いします。"
+    "お勘定をお願いします。",
+    "お会計お願いします。"
    ],
    "mistakes": [
     {
@@ -732,7 +809,8 @@
      "kana": "おかいけいがおねがいします",
      "ko": "「〜をお願いします」, 조사는 を예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c25",
@@ -753,8 +831,14 @@
    "romaji": "Kaado de haraemasu ka.",
    "ko": "카드로 계산 되나요?",
    "kana": "かーどではらえますか",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "かーどはつかえますか",
+    "かーどつかえますか"
+   ],
+   "altsJa": [
+    "カードは使えますか。",
+    "カード使えますか。"
+   ],
    "mistakes": [
     {
      "ja": "カードを払えますか。",
@@ -766,7 +850,8 @@
      "kana": "かーどではらいますか",
      "ko": "'낼 수 있어요?'는 「払えますか」예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c26",
@@ -791,15 +876,20 @@
    "romaji": "Betsubetsu ni haraemasu ka.",
    "ko": "따로따로 계산 되나요?",
    "kana": "べつべつにはらえますか",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "べつべつにかいけいできますか"
+   ],
+   "altsJa": [
+    "別々に会計できますか。"
+   ],
    "mistakes": [
     {
      "ja": "別々に払いますか。",
      "kana": "べつべつにはらいますか",
      "ko": "'낼 수 있어요?'는 「払えますか」예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c27",
@@ -819,9 +909,11 @@
     ]
    ],
    "romaji": "Ryoushuusho o kudasai.",
-   "ko": "영수증 주세요.",
+   "ko": "(정식) 영수증 주세요.",
    "kana": "りょうしゅうしょをください",
-   "alts": [],
+   "alts": [
+    "りょうしゅうしょをおねがいします"
+   ],
    "altsJa": [],
    "mistakes": [
     {
@@ -829,7 +921,8 @@
      "kana": "りょうしゅしょをください",
      "ko": "「りょうしゅうしょ」, 'しゅう'를 길게 말해요."
     }
-   ]
+   ],
+   "note": "「領収書(りょうしゅうしょ)」는 회사 경비 처리용 정식 영수증이에요. 보통 영수증은 「レシート」예요."
   },
   {
    "id": "restaurant-order-c28",
@@ -848,18 +941,21 @@
    "ko": "포장 되나요?",
    "kana": "もちかえりできますか",
    "alts": [
-    "ていくあうとできますか"
+    "ていくあうとできますか",
+    "もちかえりはできますか"
    ],
    "altsJa": [
-    "テイクアウトできますか。"
+    "テイクアウトできますか。",
+    "持ち帰りはできますか。"
    ],
    "mistakes": [
     {
      "ja": "持ち帰りをできますか。",
      "kana": "もちかえりをできますか",
-     "ko": "「持ち帰りできますか」처럼 조사 없이 붙여 말해요."
+     "ko": "「持ち帰りできますか」나 「持ち帰りはできますか」라고 해요. を는 어색해요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c29",
@@ -881,7 +977,8 @@
      "kana": "とてもおいしいでした",
      "ko": "い형용사 과거는 「おいしいでした」가 아니라 「おいしかったです」예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-c30",
@@ -903,7 +1000,8 @@
      "kana": "ごちそさまでした",
      "ko": "「ごちそう」, 'そう'를 길게 말해요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-01",
@@ -927,7 +1025,8 @@
    "altsJa": [
     "三名です。"
    ],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-02",
@@ -948,9 +1047,14 @@
    "romaji": "Iie, suimasen.",
    "ko": "아뇨, 안 피워요.",
    "kana": "いいえすいません",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "いいえすわないです"
+   ],
+   "altsJa": [
+    "いいえ、吸わないです。"
+   ],
+   "mistakes": [],
+   "note": "「吸(す)いません」(안 피워요)은 「すいません」(죄송해요)과 발음이 같아요. 앞 대화로 뜻을 구분해요."
   },
   {
    "id": "restaurant-order-d1-03",
@@ -973,7 +1077,8 @@
    "kana": "はいまちます",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-04",
@@ -989,7 +1094,8 @@
    "kana": "きむです",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-05",
@@ -1005,7 +1111,8 @@
    "kana": "ありがとうございます",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-06",
@@ -1026,9 +1133,14 @@
    "romaji": "Teeburu seki ga ii desu.",
    "ko": "테이블석이 좋아요.",
    "kana": "てーぶるせきがいいです",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "てーぶるせきでおねがいします"
+   ],
+   "altsJa": [
+    "テーブル席でお願いします。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-07",
@@ -1060,9 +1172,14 @@
    "romaji": "Madogawa no seki wa aite imasu ka.",
    "ko": "창가 자리는 비어 있나요?",
    "kana": "まどがわのせきはあいていますか",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "まどぎわのせきはあいていますか"
+   ],
+   "altsJa": [
+    "窓際の席は空いていますか。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-08",
@@ -1089,7 +1206,8 @@
    "kana": "にもつはどこにおけばいいですか",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-09",
@@ -1113,7 +1231,8 @@
    "kana": "かんこくごのめにゅーはありますか",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d1-10",
@@ -1138,9 +1257,12 @@
    "romaji": "Daijoubu desu. Nihongo no menyuu o kudasai.",
    "ko": "괜찮아요. 일본어 메뉴판 주세요.",
    "kana": "だいじょうぶですにほんごのめにゅーをください",
-   "alts": [],
+   "alts": [
+    "だいじょうぶですにほんごのめにゅーをおねがいします"
+   ],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-01",
@@ -1163,7 +1285,8 @@
    "kana": "はいおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-02",
@@ -1200,7 +1323,8 @@
    "kana": "らーめんをひとつとぎょうざをひとつください",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-03",
@@ -1223,11 +1347,12 @@
     ]
    ],
    "romaji": "Miso de onegai shimasu.",
-   "ko": "된장 맛으로 부탁해요.",
+   "ko": "미소(된장) 맛으로 부탁해요.",
    "kana": "みそでおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-04",
@@ -1254,7 +1379,8 @@
    "kana": "ふつうでおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-05",
@@ -1281,7 +1407,8 @@
    "kana": "ごこでおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-06",
@@ -1302,9 +1429,12 @@
    "romaji": "Uuroncha o kudasai.",
    "ko": "우롱차 주세요.",
    "kana": "うーろんちゃをください",
-   "alts": [],
+   "alts": [
+    "うーろんちゃをおねがいします"
+   ],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-07",
@@ -1329,9 +1459,15 @@
    "romaji": "Tsumetai no o onegai shimasu.",
    "ko": "차가운 걸로 부탁해요.",
    "kana": "つめたいのをおねがいします",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "つめたいのでおねがいします",
+    "つめたいのをください"
+   ],
+   "altsJa": [
+    "冷たいのでお願いします。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-08",
@@ -1365,7 +1501,8 @@
    "kana": "こおりはすくなめでおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-09",
@@ -1386,9 +1523,16 @@
    "romaji": "Hai, sorede onegai shimasu.",
    "ko": "네, 그걸로 부탁해요.",
    "kana": "はいそれでおねがいします",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "はいいじょうです",
+    "はいだいじょうぶです"
+   ],
+   "altsJa": [
+    "はい、以上です。",
+    "はい、大丈夫です。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d2-10",
@@ -1402,9 +1546,14 @@
    "romaji": "Dono kurai kakarimasu ka.",
    "ko": "얼마나 걸려요?",
    "kana": "どのくらいかかりますか",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "どれくらいかかりますか"
+   ],
+   "altsJa": [
+    "どれくらいかかりますか。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-01",
@@ -1425,9 +1574,14 @@
    "romaji": "Sumimasen, chotto shitsumon shite mo ii desu ka.",
    "ko": "죄송한데, 잠깐 질문해도 될까요?",
    "kana": "すみませんちょっとしつもんしてもいいですか",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "すみませんちょっときいてもいいですか"
+   ],
+   "altsJa": [
+    "すみません、ちょっと聞いてもいいですか。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-02",
@@ -1464,7 +1618,8 @@
    "kana": "このりょうりにはなにがはいっていますか",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-03",
@@ -1498,7 +1653,8 @@
    "kana": "わたしはぶたにくがたべられません",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-04",
@@ -1528,7 +1684,8 @@
    "kana": "じゃあとりにくにかえてください",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-05",
@@ -1548,7 +1705,8 @@
    "altsJa": [
     "えびアレルギーがあります。"
    ],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-06",
@@ -1567,11 +1725,12 @@
     ]
    ],
    "romaji": "Arigatou gozaimasu. Tasukarimasu.",
-   "ko": "감사합니다. 덕분에 살았어요.",
+   "ko": "감사합니다. 정말 도움이 돼요.",
    "kana": "ありがとうございますたすかります",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-07",
@@ -1596,9 +1755,14 @@
    "romaji": "Sukoshi dake karaku shite kudasai.",
    "ko": "조금만 맵게 해 주세요.",
    "kana": "すこしだけからくしてください",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "すこしからめでおねがいします"
+   ],
+   "altsJa": [
+    "少し辛めでお願いします。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-08",
@@ -1623,9 +1787,14 @@
    "romaji": "Futsuu de daijoubu desu.",
    "ko": "보통으로 괜찮아요.",
    "kana": "ふつうでだいじょうぶです",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "ふつうでいいです"
+   ],
+   "altsJa": [
+    "普通でいいです。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-09",
@@ -1641,7 +1810,8 @@
    "kana": "じゃあせっとにします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d3-10",
@@ -1664,7 +1834,8 @@
    "kana": "ごまでおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d4-01",
@@ -1685,9 +1856,16 @@
    "romaji": "Ano, kore wa chuumon shite imasen.",
    "ko": "저기, 이건 주문 안 했어요.",
    "kana": "あのこれはちゅうもんしていません",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "あのこれはたのんでいません",
+    "あのこれはたのんでいないんですが"
+   ],
+   "altsJa": [
+    "あの、これは頼んでいません。",
+    "あの、これは頼んでいないんですが。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d4-02",
@@ -1720,11 +1898,12 @@
     ]
    ],
    "romaji": "Hai, onegai shimasu. Watashi wa miso raamen desu.",
-   "ko": "네, 부탁해요. 저는 미소 라멘이에요.",
+   "ko": "네, 부탁해요. 저는 미소(된장) 라멘이에요.",
    "kana": "はいおねがいしますわたしはみそらーめんです",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d4-03",
@@ -1751,7 +1930,8 @@
    "kana": "ぎょうざがまだきていません",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d4-04",
@@ -1778,7 +1958,8 @@
    "kana": "いそいでいないのでだいじょうぶです",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d4-05",
@@ -1808,26 +1989,35 @@
     ]
    ],
    "romaji": "Chiisai osara o nimai kudasai.",
-   "ko": "작은 접시 두 개 주세요.",
+   "ko": "작은 접시 두 장 주세요.",
    "kana": "ちいさいおさらをにまいください",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "ちいさいおさらをふたつください",
+    "とりざらをにまいください",
+    "こざらをにまいください"
+   ],
+   "altsJa": [
+    "小さいお皿を二つください。",
+    "取り皿を二枚ください。",
+    "小皿を二枚ください。"
+   ],
+   "mistakes": [],
+   "note": "접시처럼 납작한 것은 「〜枚(まい)」로 세요. 한국어로는 '두 개'라고도 해요."
   },
   {
    "id": "restaurant-order-d4-06",
    "kind": "dialog",
-   "ja": "すみません、ビールをもう一本お願いします。",
+   "ja": "すみません、ビールをもう一つお願いします。",
    "ruby": [
     [
      "すみません、ビールをもう"
     ],
     [
-     "一本",
-     "いっぽん"
+     "一",
+     "ひと"
     ],
     [
-     "お"
+     "つお"
     ],
     [
      "願",
@@ -1837,12 +2027,17 @@
      "いします。"
     ]
    ],
-   "romaji": "Sumimasen, biiru o mou ippon onegai shimasu.",
-   "ko": "저기요, 맥주 한 병 더 부탁해요.",
-   "kana": "すみませんびーるをもういっぽんおねがいします",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "romaji": "Sumimasen, biiru o mou hitotsu onegai shimasu.",
+   "ko": "저기요, 맥주 하나 더 부탁해요.",
+   "kana": "すみませんびーるをもうひとつおねがいします",
+   "alts": [
+    "すみませんびーるをもういっぱいおねがいします"
+   ],
+   "altsJa": [
+    "すみません、ビールをもう一杯お願いします。"
+   ],
+   "mistakes": [],
+   "note": "「一杯(いっぱい)」는 잔, 「一本(いっぽん)」은 병을 세는 말이에요."
   },
   {
    "id": "restaurant-order-d4-07",
@@ -1872,7 +2067,8 @@
    "kana": "いいえなまびーるでおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d4-08",
@@ -1886,9 +2082,14 @@
    "romaji": "Hai, douzo.",
    "ko": "네, 그러세요.",
    "kana": "はいどうぞ",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "はいおねがいします"
+   ],
+   "altsJa": [
+    "はい、お願いします。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d4-09",
@@ -1909,9 +2110,14 @@
    "romaji": "Dezaato no menyuu o misete kudasai.",
    "ko": "디저트 메뉴 보여 주세요.",
    "kana": "でざーとのめにゅーをみせてください",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "でざーとめにゅーをみせてください"
+   ],
+   "altsJa": [
+    "デザートメニューを見せてください。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d4-10",
@@ -1941,7 +2147,8 @@
    "kana": "このあいすくりーむをふたつおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-01",
@@ -1971,7 +2178,8 @@
    "kana": "おかいけいをおねがいしたいんですが",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-02",
@@ -1989,9 +2197,14 @@
    "romaji": "Hitori ikura desu ka.",
    "ko": "한 사람에 얼마예요?",
    "kana": "ひとりいくらですか",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "ひとりあたりいくらですか"
+   ],
+   "altsJa": [
+    "一人あたりいくらですか。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-03",
@@ -2018,7 +2231,8 @@
    "kana": "べつべつにおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-04",
@@ -2041,7 +2255,8 @@
    "kana": "わかりましたまとめてはらいます",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-05",
@@ -2064,7 +2279,8 @@
    "kana": "かーどでおねがいします",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-06",
@@ -2080,7 +2296,8 @@
    "kana": "さいんでもいいですか",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-07",
@@ -2096,7 +2313,8 @@
    "kana": "はいください",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-08",
@@ -2119,7 +2337,8 @@
    "kana": "いいえもっていません",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-09",
@@ -2142,7 +2361,8 @@
    "kana": "おいしかったですまたきます",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-d5-10",
@@ -2158,30 +2378,36 @@
    "kana": "ありがとうございました",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v01",
    "kind": "variation",
-   "ja": "ビールを二つください。",
+   "ja": "ビールを二杯ください。",
    "ruby": [
     [
      "ビールを"
     ],
     [
-     "二",
-     "ふた"
+     "二杯",
+     "にはい"
     ],
     [
-     "つください。"
+     "ください。"
     ]
    ],
-   "romaji": "Biiru o futatsu kudasai.",
+   "romaji": "Biiru o nihai kudasai.",
    "ko": "맥주 두 잔 주세요.",
-   "kana": "びーるをふたつください",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "kana": "びーるをにはいください",
+   "alts": [
+    "びーるをふたつください"
+   ],
+   "altsJa": [
+    "ビールを二つください。"
+   ],
+   "mistakes": [],
+   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「二つ」라고 해도 똑같이 통해요."
   },
   {
    "id": "restaurant-order-v02",
@@ -2204,12 +2430,13 @@
    "kana": "おれんじじゅーすをひとつください",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v03",
    "kind": "variation",
-   "ja": "お茶を三つください。",
+   "ja": "お茶を三杯ください。",
    "ruby": [
     [
      "お"
@@ -2222,19 +2449,24 @@
      "を"
     ],
     [
-     "三",
-     "みっ"
+     "三杯",
+     "さんばい"
     ],
     [
-     "つください。"
+     "ください。"
     ]
    ],
-   "romaji": "Ocha o mittsu kudasai.",
+   "romaji": "Ocha o sanbai kudasai.",
    "ko": "차 세 잔 주세요.",
-   "kana": "おちゃをみっつください",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "kana": "おちゃをさんばいください",
+   "alts": [
+    "おちゃをみっつください"
+   ],
+   "altsJa": [
+    "お茶を三つください。"
+   ],
+   "mistakes": [],
+   "note": "「〜杯(はい)」는 잔을 세는 말이에요. 가게에서는 개수를 세는 「三つ」라고 해도 똑같이 통해요."
   },
   {
    "id": "restaurant-order-v04",
@@ -2257,7 +2489,8 @@
    "kana": "らーめんをふたつください",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v05",
@@ -2280,7 +2513,8 @@
    "kana": "かれーらいすをひとつください",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v06",
@@ -2305,9 +2539,14 @@
    "romaji": "Karaage o hitosara kudasai.",
    "ko": "가라아게 한 접시 주세요.",
    "kana": "からあげをひとさらください",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "からあげをひとつください"
+   ],
+   "altsJa": [
+    "唐揚げを一つください。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v07",
@@ -2337,7 +2576,8 @@
      "kana": "しにんです",
      "ko": "네 명은 「しにん」이 아니라 「よにん」이에요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-v08",
@@ -2355,15 +2595,20 @@
    "romaji": "Hitori desu.",
    "ko": "한 명이에요.",
    "kana": "ひとりです",
-   "alts": [],
-   "altsJa": [],
+   "alts": [
+    "いちめいです"
+   ],
+   "altsJa": [
+    "一名です。"
+   ],
    "mistakes": [
     {
      "ja": "いちにんです。",
      "kana": "いちにんです",
      "ko": "한 명은 「いちにん」이 아니라 「ひとり」예요."
     }
-   ]
+   ],
+   "note": ""
   },
   {
    "id": "restaurant-order-v09",
@@ -2388,9 +2633,14 @@
    "romaji": "Gonin desu ga, seki wa arimasu ka.",
    "ko": "다섯 명인데, 자리 있어요?",
    "kana": "ごにんですがせきはありますか",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "ごにんですがいれますか"
+   ],
+   "altsJa": [
+    "五人ですが、入れますか。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v10",
@@ -2418,9 +2668,15 @@
    "romaji": "Kauntaa seki o onegai shimasu.",
    "ko": "카운터석으로 부탁해요.",
    "kana": "かうんたーせきをおねがいします",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "かうんたーせきでおねがいします",
+    "かうんたーせきをください"
+   ],
+   "altsJa": [
+    "カウンター席でお願いします。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v11",
@@ -2449,9 +2705,15 @@
    "romaji": "Kitsuen seki o onegai shimasu.",
    "ko": "흡연석으로 부탁해요.",
    "kana": "きつえんせきをおねがいします",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "きつえんせきでおねがいします",
+    "きつえんせきをください"
+   ],
+   "altsJa": [
+    "喫煙席でお願いします。"
+   ],
+   "mistakes": [],
+   "note": "요즘 일본 식당은 대부분 실내 금연이라 흡연석이 없는 곳이 많아요."
   },
   {
    "id": "restaurant-order-v12",
@@ -2471,7 +2733,8 @@
    "kana": "ぎゅうにゅうあれるぎーがあります",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v13",
@@ -2487,7 +2750,8 @@
    "kana": "そばあれるぎーがあります",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v14",
@@ -2506,11 +2770,16 @@
     ]
    ],
    "romaji": "Negi o nuite kudasai.",
-   "ko": "파는 빼 주세요.",
+   "ko": "파를 빼 주세요.",
    "kana": "ねぎをぬいてください",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "ねぎぬきでおねがいします"
+   ],
+   "altsJa": [
+    "ネギ抜きでお願いします。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v15",
@@ -2529,11 +2798,16 @@
     ]
    ],
    "romaji": "Wasabi o nuite kudasai.",
-   "ko": "와사비는 빼 주세요.",
+   "ko": "와사비를 빼 주세요.",
    "kana": "わさびをぬいてください",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "わさびぬきでおねがいします"
+   ],
+   "altsJa": [
+    "わさび抜きでお願いします。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v16",
@@ -2547,9 +2821,12 @@
    "romaji": "Fooku o kudasai.",
    "ko": "포크 주세요.",
    "kana": "ふぉーくをください",
-   "alts": [],
+   "alts": [
+    "ふぉーくをおねがいします"
+   ],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v17",
@@ -2563,9 +2840,12 @@
    "romaji": "Oshibori o kudasai.",
    "ko": "물수건 주세요.",
    "kana": "おしぼりをください",
-   "alts": [],
+   "alts": [
+    "おしぼりをおねがいします"
+   ],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v18",
@@ -2583,9 +2863,12 @@
    "romaji": "Shouyu o kudasai.",
    "ko": "간장 주세요.",
    "kana": "しょうゆをください",
-   "alts": [],
+   "alts": [
+    "しょうゆをおねがいします"
+   ],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v19",
@@ -2610,9 +2893,14 @@
    "romaji": "Genkin de haraemasu ka.",
    "ko": "현금으로 계산 되나요?",
    "kana": "げんきんではらえますか",
-   "alts": [],
-   "altsJa": [],
-   "mistakes": []
+   "alts": [
+    "げんきんでもいいですか"
+   ],
+   "altsJa": [
+    "現金でもいいですか。"
+   ],
+   "mistakes": [],
+   "note": ""
   },
   {
    "id": "restaurant-order-v20",
@@ -2639,7 +2927,8 @@
    "kana": "でんしまねーではらえますか",
    "alts": [],
    "altsJa": [],
-   "mistakes": []
+   "mistakes": [],
+   "note": ""
   }
  ],
  "dialogs": [
@@ -2720,7 +3009,7 @@
     {
      "app": {
       "ja": "こちらにお名前をお願いします。",
-      "ko": "여기에 성함을 부탁드려요.",
+      "ko": "여기에 성함을 적어 주세요.",
       "ruby": [
        [
         "こちらにお"
@@ -2850,7 +3139,7 @@
     {
      "app": {
       "ja": "椅子の下のかごをお使いください。",
-      "ko": "의자 밑 바구니를 쓰세요.",
+      "ko": "의자 밑 바구니를 이용해 주세요.",
       "ruby": [
        [
         "椅子",
@@ -2952,8 +3241,8 @@
     },
     {
      "app": {
-      "ja": "ラーメンは醤油と味噌がございますが。",
-      "ko": "라멘은 간장 맛과 된장 맛이 있는데요.",
+      "ja": "ラーメンは醤油と味噌がございますが、どちらになさいますか。",
+      "ko": "라멘은 간장 맛과 미소(된장) 맛이 있는데, 어느 걸로 하시겠어요?",
       "ruby": [
        [
         "ラーメンは"
@@ -2970,7 +3259,7 @@
         "みそ"
        ],
        [
-        "がございますが。"
+        "がございますが、どちらになさいますか。"
        ]
       ]
      },
@@ -3154,7 +3443,7 @@
     {
      "app": {
       "ja": "ご注文はお決まりでしょうか。",
-      "ko": "주문 정하셨을까요?",
+      "ko": "주문 정하셨나요?",
       "ruby": [
        [
         "ご"

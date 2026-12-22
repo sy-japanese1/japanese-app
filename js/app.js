@@ -268,6 +268,7 @@
       rubyNode(target.ruby),
       settings.showRomaji ? el('div', { class: 'romaji', text: target.romaji }) : null,
       el('div', { class: 'ko', text: target.ko }),
+      target.note ? el('div', { class: 'note', text: '💡 ' + target.note }) : null,
       el(
         'div',
         { class: 'row' },
