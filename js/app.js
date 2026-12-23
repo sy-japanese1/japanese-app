@@ -432,6 +432,54 @@
     store.set('review', review);
   }
 
+  // ---------- 칭찬 말풍선 ----------
+  const PRAISES = [
+    { ja: 'すごい！', ko: '와~우, 대단해요!' },
+    { ja: '上手ですね！', ko: '정말 잘하시는데요!' },
+    { ja: '完璧です！', ko: '완벽해요!' },
+    { ja: 'いいですね！', ko: '아주 좋아요!' },
+    { ja: 'その調子！', ko: '바로 그거예요!' },
+    { ja: 'ばっちりです！', ko: '딱 맞았어요!' },
+    { ja: '素晴らしい！', ko: '훌륭해요!' },
+    { ja: '発音がきれいですね！', ko: '발음이 정말 좋아요!' },
+    { ja: 'お見事！', ko: '멋져요, 최고예요!' },
+    { ja: '天才ですね！', ko: '혹시 천재세요?' },
+  ];
+  let lastPraise = -1;
+  function pickPraise() {
+    let i;
+    do i = Math.floor(Math.random() * PRAISES.length);
+    while (i === lastPraise && PRAISES.length > 1);
+    lastPraise = i;
+    return PRAISES[i];
+  }
+
+  function showPraiseBubble(praise, streak) {
+    document.querySelectorAll('.praise-pop').forEach((n) => n.remove());
+    const pop = el('div', { class: 'praise-pop', 'aria-live': 'polite' });
+    const bubble = el(
+      'div',
+      { class: 'praise-bubble' },
+      el('div', { class: 'praise-ja', lang: 'ja', text: praise.ja }),
+      el('div', { class: 'praise-ko', text: praise.ko }),
+      streak >= 3 ? el('div', { class: 'praise-streak', text: `🔥 ${streak}연속 정답!` }) : null
+    );
+    pop.append(bubble);
+    // 반짝이 조각들이 사방으로 튀어나간다
+    const bits = ['⭐', '✨', '🎉', '💮', '🌸', '👏'];
+    for (let k = 0; k < 16; k++) {
+      const a = (Math.PI * 2 * k) / 16 + Math.random() * 0.3;
+      const dist = 110 + Math.random() * 90;
+      const b = el('span', { class: 'praise-bit', text: bits[k % bits.length] });
+      b.style.setProperty('--dx', Math.cos(a) * dist + 'px');
+      b.style.setProperty('--dy', Math.sin(a) * dist + 'px');
+      b.style.setProperty('--rot', Math.round(Math.random() * 720 - 360) + 'deg');
+      pop.append(b);
+    }
+    document.body.append(pop);
+    setTimeout(() => pop.remove(), 2300);
+  }
+
   async function handleJudged(r, heardText) {
     const target = currentTarget();
     lastHeard = heardText;
@@ -441,11 +489,14 @@
 
     if (r.verdict === 'correct') {
       practice.retryCount = 0;
+      practice.streak = (practice.streak || 0) + 1;
       markDone(target.id);
+      const praise = pickPraise();
       resultBox.replaceChildren(
-        el('div', { class: 'result correct' }, el('div', { class: 'head', text: '上手ですね！ 잘했어요!' }), heard, el('button', { class: 'btn primary', text: '다음 ›', onclick: () => move(1) }))
+        el('div', { class: 'result correct' }, el('div', { class: 'head', text: `${praise.ja} ${praise.ko}` }), heard, el('button', { class: 'btn primary', text: '다음 ›', onclick: () => move(1) }))
       );
-      await say('上手ですね！');
+      showPraiseBubble(praise, practice.streak);
+      await say(praise.ja);
       if (practice.detour) {
         // 되묻기로 들어간 문장을 맞히면 원래 문장으로 돌아간다
         await wait(500);
@@ -454,6 +505,8 @@
       }
       return;
     }
+
+    if (r.verdict !== 'correct') practice.streak = 0;
 
     if (r.verdict === 'fix') {
       practice.retryCount = 0;

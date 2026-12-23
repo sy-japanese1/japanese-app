@@ -110,3 +110,39 @@ pre.flags { white-space: pre-wrap; font-size: 0.8rem; background: #f4f4f4; paddi
 .hangul { font-size: 1.05rem; color: #1a4f8a; }
 .levels { margin-bottom: 4px; }
 .hidden-ja .hangul { filter: blur(7px); }
+
+/* 칭찬 말풍선: 화면 앞으로 튀어나오는 입체 느낌 */
+.praise-pop { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; z-index: 50; perspective: 700px; }
+.praise-bubble {
+  position: relative; max-width: 82vw; padding: 20px 26px 18px; border-radius: 28px; text-align: center; color: #fff;
+  background: linear-gradient(145deg, #ff7a59, #e8364f 55%, #b8125b);
+  box-shadow: 0 18px 40px rgba(184, 18, 91, 0.45), 0 6px 0 #8f0d47, inset 0 2px 0 rgba(255, 255, 255, 0.35);
+  transform-style: preserve-3d;
+  animation: praise-in 2.2s cubic-bezier(.2, 1.4, .4, 1) forwards;
+}
+.praise-bubble::after {
+  content: ''; position: absolute; left: 50%; bottom: -16px; margin-left: -14px;
+  border: 14px solid transparent; border-top-color: #c41e57; border-bottom: 0;
+}
+.praise-ja { font-size: 2rem; font-weight: 800; text-shadow: 0 3px 0 rgba(0, 0, 0, 0.18); }
+.praise-ko { font-size: 1.25rem; font-weight: 700; margin-top: 2px; }
+.praise-streak { margin-top: 8px; font-size: 1rem; background: rgba(255, 255, 255, 0.22); border-radius: 999px; padding: 3px 12px; display: inline-block; }
+@keyframes praise-in {
+  0% { opacity: 0; transform: translateZ(-400px) rotateX(70deg) scale(0.3); }
+  25% { opacity: 1; transform: translateZ(80px) rotateX(-12deg) rotateY(6deg) scale(1.12); }
+  40% { transform: translateZ(40px) rotateX(6deg) rotateY(-4deg) scale(1); }
+  55% { transform: translateZ(50px) rotateX(-3deg) rotateY(2deg) scale(1.03); }
+  80% { opacity: 1; transform: translateZ(40px) translateY(-8px) scale(1); }
+  100% { opacity: 0; transform: translateZ(120px) translateY(-60px) scale(0.9); }
+}
+.praise-bit { position: absolute; left: 50%; top: 50%; font-size: 1.6rem; animation: praise-bit 1.4s ease-out forwards; }
+@keyframes praise-bit {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.2); }
+  20% { opacity: 1; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) rotate(var(--rot)) scale(1.1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .praise-bubble { animation: praise-fade 2.2s forwards; }
+  .praise-bit { display: none; }
+  @keyframes praise-fade { 0%, 80% { opacity: 1; } 100% { opacity: 0; } }
+}
