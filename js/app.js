@@ -63,11 +63,11 @@
   let course = [];
   async function loadData() {
     const [index, c] = await Promise.all([
-      fetch('data/index.json?v=11').then((r) => r.json()),
-      fetch('data/course.json?v=11').then((r) => r.json()),
+      fetch('data/index.json?v=12').then((r) => r.json()),
+      fetch('data/course.json?v=12').then((r) => r.json()),
     ]);
     course = c.course;
-    situations = await Promise.all(index.situations.map(async (m) => (await fetch(m.file + '?v=11')).json()));
+    situations = await Promise.all(index.situations.map(async (m) => (await fetch(m.file + '?v=12')).json()));
     for (const st of situations) for (const x of st.sentences) byId.set(x.id, x);
     const saved = store.get('situation', null);
     situation = situations.find((x) => x.id === saved) || situations[0];
@@ -295,6 +295,14 @@
   }
 
   let resultBox = null;
+  let revealBox = null;
+  let hintBtn = null;
+  const SCENES = { airport: 'img/airport.svg', restaurant: 'img/restaurant.svg', sightseeing: 'img/sightseeing.svg' };
+  function reveal() {
+    practice.revealedIndex = practice.index;
+    if (revealBox) revealBox.classList.remove('covered');
+    if (hintBtn) hintBtn.remove();
+  }
   let micBtn = null;
   let lastHeard = '';
   let lastVerdict = '';
@@ -310,7 +318,16 @@
     setHeader(practice.title, true);
     app.replaceChildren();
 
-    app.append(el('div', { class: 'progress', text: `${practice.index + 1} / ${practice.items.length}` }));
+    // 위쪽: 진행 정도와 그 상황의 그림
+    const pic = SCENES[(situations.find((st) => st.sentences.includes(target)) || situation).situation];
+    app.append(
+      el(
+        'div',
+        { class: 'top-row' },
+        el('div', { class: 'progress', text: `${practice.index + 1} / ${practice.items.length}` }),
+        pic ? el('img', { class: 'scene', src: pic, alt: '' }) : null
+      )
+    );
 
     if (item.app && !practice.detour) {
       app.append(
@@ -334,10 +351,18 @@
       { class: cls.join(' ') },
       el('div', { class: 'label', text: practice.detour ? '말하려던 문장으로 연습' : '내가 말할 문장' }),
       rubyNode(target.ruby),
-      settings.showHangul && target.hangul ? el('div', { class: 'hangul', text: target.hangul }) : null,
-      settings.showRomaji ? el('div', { class: 'romaji', text: target.romaji }) : null,
-      el('div', { class: 'ko', text: target.ko }),
-      target.note ? el('div', { class: 'note', text: '💡 ' + target.note }) : null,
+      // 처음에는 일본어만 보여 주고, 마이크를 한 번 누르면 한글 발음과 뜻이 나타난다 (먼저 떠올려 보기)
+      (revealBox = el(
+        'div',
+        { class: 'reveal' + (practice.revealedIndex === practice.index ? '' : ' covered') },
+        settings.showHangul && target.hangul ? el('div', { class: 'hangul', text: target.hangul }) : null,
+        settings.showRomaji ? el('div', { class: 'romaji', text: target.romaji }) : null,
+        el('div', { class: 'ko', text: target.ko }),
+        target.note ? el('div', { class: 'note', text: '💡 ' + target.note }) : null
+      )),
+      (hintBtn = practice.revealedIndex === practice.index
+        ? null
+        : el('button', { class: 'btn small hint', text: '🤔 먼저 떠올려 보세요 · 힌트 보기', onclick: reveal })),
       el(
         'div',
         { class: 'row' },
@@ -384,11 +409,12 @@
 
     if (autoplay) {
       // 계획서 흐름: 점원 대사 → 내가 말할 문장을 먼저 들려준다
-      if (item.app && !practice.detour) {
+      if (item.app && practice && !practice.detour) {
         await say(item.app.ja);
         await wait(400);
       }
-      if (currentTarget() === target) await say(target.ja);
+      // 듣는 사이에 다른 화면으로 나갔으면 더 읽지 않는다
+      if (practice && currentTarget() === target) await say(target.ja);
     }
   }
 
@@ -427,6 +453,7 @@
   }
 
   async function onMic() {
+    reveal();
     if (micBtn.classList.contains('listening')) {
       Speech.stopListening();
       return;
@@ -662,7 +689,9 @@
     $('#test-voice').addEventListener('click', () => say('いらっしゃいませ。何名様ですか。'));
     $('#open-settings').addEventListener('click', () => dlg.showModal());
     dlg.addEventListener('close', () => {
-      if (practice && $('#back').hidden === false) showItem(false);
+      if (practice && $('#back').hidden === false) {
+        showItem(false);
+      }
     });
     // 뒤로: 연습 중이면 그 상황 화면으로, 상황 화면이면 여행 코스로
     $('#back').addEventListener('click', () => {

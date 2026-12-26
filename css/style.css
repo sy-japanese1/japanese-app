@@ -153,3 +153,10 @@ pre.flags { white-space: pre-wrap; font-size: 0.8rem; background: #f4f4f4; paddi
 .course-desc { grid-column: 2 / 4; font-size: 0.82rem; color: var(--muted); }
 .course-item .count { float: none; }
 .course-item.soon { opacity: 0.55; cursor: default; }
+
+.top-row { display: flex; align-items: flex-start; justify-content: space-between; min-height: 0; }
+.scene { width: 96px; height: 72px; margin: -4px 0 6px; border-radius: 14px; box-shadow: 0 3px 10px rgba(0,0,0,0.08); animation: scene-bob 4s ease-in-out infinite; }
+@keyframes scene-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-3px); } }
+.reveal.covered { display: none; }
+.hint { margin: 6px 0 2px; }
+@media (prefers-reduced-motion: reduce) { .scene { animation: none; } }
