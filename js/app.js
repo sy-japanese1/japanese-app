@@ -60,13 +60,22 @@
   let situation = null;
   let byId = new Map();
 
+  let course = [];
   async function loadData() {
-    const index = await (await fetch('data/index.json?v=9')).json();
-    situations = await Promise.all(index.situations.map(async (m) => (await fetch(m.file + '?v=9')).json()));
+    const [index, c] = await Promise.all([
+      fetch('data/index.json?v=11').then((r) => r.json()),
+      fetch('data/course.json?v=11').then((r) => r.json()),
+    ]);
+    course = c.course;
+    situations = await Promise.all(index.situations.map(async (m) => (await fetch(m.file + '?v=11')).json()));
     for (const st of situations) for (const x of st.sentences) byId.set(x.id, x);
     const saved = store.get('situation', null);
     situation = situations.find((x) => x.id === saved) || situations[0];
   }
+
+  // 같은 상황(예: 식당)의 단계들 (쉬움 먼저)
+  const levelsOf = (key) => situations.filter((st) => st.situation === key).sort((a, b) => a.order - b.order);
+  const levelName = (st) => (st.level === '하' ? '쉬움 (하)' : st.level === '상' ? '어려움 (상)' : st.level || st.title);
 
   // ---------- 채점 사전 (kuromoji) ----------
   // 사전을 풀고 준비하는 일이 무거워서, 화면이 멈추지 않게 Web Worker 에서 돌린다.
@@ -154,44 +163,29 @@
     app.append(statusBox);
     refreshStatus();
 
-    // 단계 고르기
-    if (situations.length > 1) {
-      const tabs = el('div', { class: 'row levels' });
-      for (const st of situations) {
-        tabs.append(
-          el('button', {
-            class: 'btn' + (st === situation ? ' primary' : ''),
-            text: st.level === '하' ? '쉬움 (하)' : st.level === '상' ? '어려움 (상)' : st.level || st.title,
-            onclick: () => {
-              situation = st;
-              store.set('situation', st.id);
-              showHome();
-            },
-          })
-        );
-      }
-      app.append(tabs);
-    }
-
-    const s = situation;
-    const core = s.sentences.filter((x) => x.kind === 'core');
-    const vars = s.sentences.filter((x) => x.kind === 'variation');
+    // 여행 코스: 1 공항 → 2 식당 → 3 관광지 …
     const done = store.get('done', {});
-    const doneCount = (ids) => ids.filter((id) => done[id]).length;
-
-    const menu = el('div', { class: 'menu' });
-    s.dialogs.forEach((d, i) => {
-      const ids = d.turns.map((t) => t.me);
-      menu.append(
-        el('button', { class: 'btn', onclick: () => startDialog(i) }, `대화 ${i + 1}. ${d.title}`, el('span', { class: 'count', text: `${doneCount(ids)}/${ids.length}` }))
+    const list = el('div', { class: 'menu course' });
+    for (const c of course) {
+      const levels = c.situation ? levelsOf(c.situation) : [];
+      if (c.soon || !levels.length) {
+        list.append(el('div', { class: 'btn course-item soon' }, el('span', { class: 'course-icon', text: c.icon }), el('span', { class: 'course-title', text: `${c.num}. ${c.title}` }), el('span', { class: 'count', text: '준비 중' })));
+        continue;
+      }
+      const ids = levels.flatMap((st) => st.sentences.map((x) => x.id));
+      const pct = Math.round((ids.filter((id) => done[id]).length / ids.length) * 100);
+      list.append(
+        el(
+          'button',
+          { class: 'btn course-item', onclick: () => showSituation(c.situation) },
+          el('span', { class: 'course-icon', text: c.icon }),
+          el('span', { class: 'course-title', text: `${c.num}. ${c.title}` }),
+          el('span', { class: 'count', text: `${pct}%` }),
+          c.desc ? el('div', { class: 'course-desc', text: c.desc }) : null
+        )
       );
-    });
-    menu.append(
-      el('button', { class: 'btn', onclick: () => startList('core') }, '핵심 문장', el('span', { class: 'count', text: `${doneCount(core.map((x) => x.id))}/${core.length}` })),
-      el('button', { class: 'btn', onclick: () => startList('variation') }, '바꿔 말하기', el('span', { class: 'count', text: `${doneCount(vars.map((x) => x.id))}/${vars.length}` }))
-    );
-
-    app.append(el('div', { class: 'card' }, el('h2', { text: `${s.title} · ${s.titleJa}` }), el('p', { class: 'muted', text: `대화 ${s.dialogs.length}개, 핵심 문장 ${core.length}개, 바꿔 말하기 ${vars.length}개` }), menu));
+    }
+    app.append(el('div', { class: 'card' }, el('h2', { text: '✈️ 일본 여행 코스' }), el('p', { class: 'muted', text: '여행 순서대로 연습해요. 어느 것부터 해도 괜찮아요.' }), list));
 
     // 이상해요 목록
     const flags = store.get('flags', []);
@@ -229,9 +223,60 @@
     app.append(extra);
   }
 
+  function showSituation(key) {
+    Speech.stopSpeaking();
+    currentKey = key;
+    practice = null;
+    const c = course.find((x) => x.situation === key) || {};
+    setHeader(`${c.num ? c.num + '. ' : ''}${c.title || ''}`, true);
+    app.replaceChildren();
+    // 단계 고르기
+    const levels = levelsOf(key);
+    if (!levels.includes(situation)) situation = levels[0];
+    if (levels.length > 1) {
+      const tabs = el('div', { class: 'row levels' });
+      for (const st of levels) {
+        tabs.append(
+          el('button', {
+            class: 'btn' + (st === situation ? ' primary' : ''),
+            text: levelName(st),
+            onclick: () => {
+              situation = st;
+              store.set('situation', st.id);
+              showSituation(key);
+            },
+          })
+        );
+      }
+      app.append(tabs);
+    }
+
+    const s = situation;
+    const core = s.sentences.filter((x) => x.kind === 'core');
+    const vars = s.sentences.filter((x) => x.kind === 'variation');
+    const done = store.get('done', {});
+    const doneCount = (ids) => ids.filter((id) => done[id]).length;
+
+    const menu = el('div', { class: 'menu' });
+    s.dialogs.forEach((d, i) => {
+      const ids = d.turns.map((t) => t.me);
+      menu.append(
+        el('button', { class: 'btn', onclick: () => startDialog(i) }, `대화 ${i + 1}. ${d.title}`, el('span', { class: 'count', text: `${doneCount(ids)}/${ids.length}` }))
+      );
+    });
+    menu.append(
+      el('button', { class: 'btn', onclick: () => startList('core') }, '핵심 문장', el('span', { class: 'count', text: `${doneCount(core.map((x) => x.id))}/${core.length}` })),
+      el('button', { class: 'btn', onclick: () => startList('variation') }, '바꿔 말하기', el('span', { class: 'count', text: `${doneCount(vars.map((x) => x.id))}/${vars.length}` }))
+    );
+
+    app.append(el('div', { class: 'card' }, el('h2', { text: `${s.title} · ${s.titleJa}` }), el('p', { class: 'muted', text: `대화 ${s.dialogs.length}개, 핵심 문장 ${core.length}개, 바꿔 말하기 ${vars.length}개` }), menu));
+
+  }
+
   // ---------- 연습 ----------
   // practice = { title, items: [{ app?, id }], index, failCount, retryCount, detour? }
   let practice = null;
+  let currentKey = null; // 지금 보고 있는 상황 (뒤로 가기용)
 
   function startDialog(i) {
     const d = situation.dialogs[i];
@@ -367,7 +412,7 @@
         { class: 'card' },
         el('h2', { text: '끝까지 했어요! お疲れさまでした。' }),
         el('p', { class: 'muted', text: practice.title }),
-        el('button', { class: 'btn primary', text: '처음 화면으로', onclick: showHome })
+        el('button', { class: 'btn primary', text: '목록으로', onclick: () => showSituation(currentKey) })
       )
     );
     say('お疲れさまでした。');
@@ -619,9 +664,10 @@
     dlg.addEventListener('close', () => {
       if (practice && $('#back').hidden === false) showItem(false);
     });
+    // 뒤로: 연습 중이면 그 상황 화면으로, 상황 화면이면 여행 코스로
     $('#back').addEventListener('click', () => {
-      practice = null;
-      showHome();
+      if (practice && currentKey) showSituation(currentKey);
+      else showHome();
     });
   }
 

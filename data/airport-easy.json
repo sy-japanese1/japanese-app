@@ -1,0 +1,2886 @@
+{
+ "id": "airport-easy",
+ "situation": "airport",
+ "num": 1,
+ "icon": "✈️",
+ "level": "하",
+ "order": 1,
+ "topic": "여행·교통",
+ "title": "공항",
+ "titleJa": "空港で",
+ "count": 79,
+ "lines": 100,
+ "sentences": [
+  {
+   "id": "airport-easy-c01",
+   "kind": "core",
+   "ja": "パスポートです。",
+   "ruby": [
+    [
+     "パスポートです。"
+    ]
+   ],
+   "romaji": "Pasupooto desu.",
+   "ko": "여권이에요.",
+   "kana": "ぱすぽーとです",
+   "alts": [
+    "はいどうぞ"
+   ],
+   "altsJa": [
+    "はい、どうぞ。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "파스포-토 데스."
+  },
+  {
+   "id": "airport-easy-c02",
+   "kind": "core",
+   "ja": "観光です。",
+   "ruby": [
+    [
+     "観光",
+     "かんこう"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Kankou desu.",
+   "ko": "관광이에요.",
+   "kana": "かんこうです",
+   "alts": [
+    "りょこうです"
+   ],
+   "altsJa": [
+    "旅行です。"
+   ],
+   "mistakes": [],
+   "note": "입국심사에서 방문 목적을 물으면 이렇게 답해요.",
+   "hangul": "칸코- 데스."
+  },
+  {
+   "id": "airport-easy-c03",
+   "kind": "core",
+   "ja": "一週間です。",
+   "ruby": [
+    [
+     "一週間",
+     "いっしゅうかん"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Isshuukan desu.",
+   "ko": "일주일이에요.",
+   "kana": "いっしゅうかんです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "잇슈-칸 데스."
+  },
+  {
+   "id": "airport-easy-c04",
+   "kind": "core",
+   "ja": "三日です。",
+   "ruby": [
+    [
+     "三日",
+     "みっか"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Mikka desu.",
+   "ko": "3일이에요.",
+   "kana": "みっかです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "밋카 데스."
+  },
+  {
+   "id": "airport-easy-c05",
+   "kind": "core",
+   "ja": "東京のホテルです。",
+   "ruby": [
+    [
+     "東京",
+     "とうきょう"
+    ],
+    [
+     "のホテルです。"
+    ]
+   ],
+   "romaji": "Toukyou no hoteru desu.",
+   "ko": "도쿄의 호텔이에요.",
+   "kana": "とうきょうのほてるです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "토-쿄- 노 호테루 데스."
+  },
+  {
+   "id": "airport-easy-c06",
+   "kind": "core",
+   "ja": "はい、そうです。",
+   "ruby": [
+    [
+     "はい、そうです。"
+    ]
+   ],
+   "romaji": "Hai, sou desu.",
+   "ko": "네, 맞아요.",
+   "kana": "はいそうです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 소- 데스."
+  },
+  {
+   "id": "airport-easy-c07",
+   "kind": "core",
+   "ja": "いいえ、ありません。",
+   "ruby": [
+    [
+     "いいえ、ありません。"
+    ]
+   ],
+   "romaji": "Iie, arimasen.",
+   "ko": "아뇨, 없어요.",
+   "kana": "いいえありません",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이이에, 아리마센."
+  },
+  {
+   "id": "airport-easy-c08",
+   "kind": "core",
+   "ja": "荷物はどこですか。",
+   "ruby": [
+    [
+     "荷物",
+     "にもつ"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Nimotsu wa doko desu ka.",
+   "ko": "짐은 어디예요?",
+   "kana": "にもつはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "니모츠 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-c09",
+   "kind": "core",
+   "ja": "私の荷物がありません。",
+   "ruby": [
+    [
+     "私",
+     "わたし"
+    ],
+    [
+     "の"
+    ],
+    [
+     "荷物",
+     "にもつ"
+    ],
+    [
+     "がありません。"
+    ]
+   ],
+   "romaji": "Watashi no nimotsu ga arimasen.",
+   "ko": "제 짐이 없어요.",
+   "kana": "わたしのにもつがありません",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와타시 노 니모츠 가 아리마센."
+  },
+  {
+   "id": "airport-easy-c10",
+   "kind": "core",
+   "ja": "これは私のです。",
+   "ruby": [
+    [
+     "これは"
+    ],
+    [
+     "私",
+     "わたし"
+    ],
+    [
+     "のです。"
+    ]
+   ],
+   "romaji": "Kore wa watashi no desu.",
+   "ko": "이건 제 거예요.",
+   "kana": "これはわたしのです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 와 와타시 노 데스."
+  },
+  {
+   "id": "airport-easy-c11",
+   "kind": "core",
+   "ja": "トイレはどこですか。",
+   "ruby": [
+    [
+     "トイレはどこですか。"
+    ]
+   ],
+   "romaji": "Toire wa doko desu ka.",
+   "ko": "화장실은 어디예요?",
+   "kana": "といれはどこですか",
+   "alts": [
+    "おてあらいはどこですか"
+   ],
+   "altsJa": [
+    "お手洗いはどこですか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "토이레 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-c12",
+   "kind": "core",
+   "ja": "両替はどこですか。",
+   "ruby": [
+    [
+     "両替",
+     "りょうがえ"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Ryougae wa doko desu ka.",
+   "ko": "환전은 어디서 해요?",
+   "kana": "りょうがえはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "료-가에 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-c13",
+   "kind": "core",
+   "ja": "両替お願いします。",
+   "ruby": [
+    [
+     "両替",
+     "りょうがえ"
+    ],
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Ryougae onegai shimasu.",
+   "ko": "환전해 주세요.",
+   "kana": "りょうがえおねがいします",
+   "alts": [
+    "りょうがえをおねがいします",
+    "りょうがえをください"
+   ],
+   "altsJa": [
+    "両替をお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "료-가에 오네가이 시마스."
+  },
+  {
+   "id": "airport-easy-c14",
+   "kind": "core",
+   "ja": "これを円にしてください。",
+   "ruby": [
+    [
+     "これを"
+    ],
+    [
+     "円",
+     "えん"
+    ],
+    [
+     "にしてください。"
+    ]
+   ],
+   "romaji": "Kore o en ni shite kudasai.",
+   "ko": "이걸 엔으로 바꿔 주세요.",
+   "kana": "これをえんにしてください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 오 엔 니 시테 쿠다사이."
+  },
+  {
+   "id": "airport-easy-c15",
+   "kind": "core",
+   "ja": "ワイファイはありますか。",
+   "ruby": [
+    [
+     "ワイファイはありますか。"
+    ]
+   ],
+   "romaji": "Waifai wa arimasu ka.",
+   "ko": "와이파이 있어요?",
+   "kana": "わいふぁいはありますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와이화이 와 아리마스 카."
+  },
+  {
+   "id": "airport-easy-c16",
+   "kind": "core",
+   "ja": "電車はどこですか。",
+   "ruby": [
+    [
+     "電車",
+     "でんしゃ"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Densha wa doko desu ka.",
+   "ko": "전철은 어디예요?",
+   "kana": "でんしゃはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "덴샤 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-c17",
+   "kind": "core",
+   "ja": "バスはどこですか。",
+   "ruby": [
+    [
+     "バスはどこですか。"
+    ]
+   ],
+   "romaji": "Basu wa doko desu ka.",
+   "ko": "버스는 어디예요?",
+   "kana": "ばすはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "바스 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-c18",
+   "kind": "core",
+   "ja": "タクシー乗り場はどこですか。",
+   "ruby": [
+    [
+     "タクシー"
+    ],
+    [
+     "乗り場",
+     "のりば"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Takushii noriba wa doko desu ka.",
+   "ko": "택시 타는 곳은 어디예요?",
+   "kana": "たくしーのりばはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "타쿠시- 노리바 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-c19",
+   "kind": "core",
+   "ja": "東京駅まで行きたいです。",
+   "ruby": [
+    [
+     "東京",
+     "とうきょう"
+    ],
+    [
+     "駅",
+     "えき"
+    ],
+    [
+     "まで"
+    ],
+    [
+     "行",
+     "い"
+    ],
+    [
+     "きたいです。"
+    ]
+   ],
+   "romaji": "Toukyoueki made ikitai desu.",
+   "ko": "도쿄역까지 가고 싶어요.",
+   "kana": "とうきょうえきまでいきたいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "토-쿄-에키 마데 이키타이 데스."
+  },
+  {
+   "id": "airport-easy-c20",
+   "kind": "core",
+   "ja": "切符はどこで買いますか。",
+   "ruby": [
+    [
+     "切符",
+     "きっぷ"
+    ],
+    [
+     "はどこで"
+    ],
+    [
+     "買",
+     "か"
+    ],
+    [
+     "いますか。"
+    ]
+   ],
+   "romaji": "Kippu wa doko de kaimasu ka.",
+   "ko": "표는 어디서 사요?",
+   "kana": "きっぷはどこでかいますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "킷푸 와 도코 데 카이마스 카."
+  },
+  {
+   "id": "airport-easy-c21",
+   "kind": "core",
+   "ja": "いくらですか。",
+   "ruby": [
+    [
+     "いくらですか。"
+    ]
+   ],
+   "romaji": "Ikura desu ka.",
+   "ko": "얼마예요?",
+   "kana": "いくらですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이쿠라 데스 카."
+  },
+  {
+   "id": "airport-easy-c22",
+   "kind": "core",
+   "ja": "何番ですか。",
+   "ruby": [
+    [
+     "何",
+     "なん"
+    ],
+    [
+     "番",
+     "ばん"
+    ],
+    [
+     "ですか。"
+    ]
+   ],
+   "romaji": "Nanban desu ka.",
+   "ko": "몇 번이에요?",
+   "kana": "なんばんですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "난반 데스 카."
+  },
+  {
+   "id": "airport-easy-c23",
+   "kind": "core",
+   "ja": "カートはどこですか。",
+   "ruby": [
+    [
+     "カートはどこですか。"
+    ]
+   ],
+   "romaji": "Kaato wa doko desu ka.",
+   "ko": "카트는 어디예요?",
+   "kana": "かーとはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카-토 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-c24",
+   "kind": "core",
+   "ja": "すみません、手伝ってください。",
+   "ruby": [
+    [
+     "すみません、"
+    ],
+    [
+     "手伝",
+     "てつだ"
+    ],
+    [
+     "ってください。"
+    ]
+   ],
+   "romaji": "Sumimasen, tetsudatte kudasai.",
+   "ko": "저기요, 도와주세요.",
+   "kana": "すみませんてつだってください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스미마센, 테츠닷테 쿠다사이."
+  },
+  {
+   "id": "airport-easy-c25",
+   "kind": "core",
+   "ja": "日本語がわかりません。",
+   "ruby": [
+    [
+     "日本語",
+     "にほんご"
+    ],
+    [
+     "がわかりません。"
+    ]
+   ],
+   "romaji": "Nihongo ga wakarimasen.",
+   "ko": "일본어를 몰라요.",
+   "kana": "にほんごがわかりません",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "니혼고 가 와카리마센."
+  },
+  {
+   "id": "airport-easy-c26",
+   "kind": "core",
+   "ja": "英語は大丈夫ですか。",
+   "ruby": [
+    [
+     "英語",
+     "えいご"
+    ],
+    [
+     "は"
+    ],
+    [
+     "大丈夫",
+     "だいじょうぶ"
+    ],
+    [
+     "ですか。"
+    ]
+   ],
+   "romaji": "Eigo wa daijoubu desu ka.",
+   "ko": "영어 돼요?",
+   "kana": "えいごはだいじょうぶですか",
+   "alts": [
+    "えいごははなせますか"
+   ],
+   "altsJa": [
+    "英語は話せますか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "에이고 와 다이조-부 데스 카."
+  },
+  {
+   "id": "airport-easy-c27",
+   "kind": "core",
+   "ja": "韓国から来ました。",
+   "ruby": [
+    [
+     "韓国",
+     "かんこく"
+    ],
+    [
+     "から"
+    ],
+    [
+     "来",
+     "き"
+    ],
+    [
+     "ました。"
+    ]
+   ],
+   "romaji": "Kankoku kara kimashita.",
+   "ko": "한국에서 왔어요.",
+   "kana": "かんこくからきました",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "칸코쿠 카라 키마시타."
+  },
+  {
+   "id": "airport-easy-c28",
+   "kind": "core",
+   "ja": "はじめて来ました。",
+   "ruby": [
+    [
+     "はじめて"
+    ],
+    [
+     "来",
+     "き"
+    ],
+    [
+     "ました。"
+    ]
+   ],
+   "romaji": "Hajimete kimashita.",
+   "ko": "처음 왔어요.",
+   "kana": "はじめてきました",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하지메테 키마시타."
+  },
+  {
+   "id": "airport-easy-c29",
+   "kind": "core",
+   "ja": "ありがとうございます。",
+   "ruby": [
+    [
+     "ありがとうございます。"
+    ]
+   ],
+   "romaji": "Arigatou gozaimasu.",
+   "ko": "감사합니다.",
+   "kana": "ありがとうございます",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "아리가토- 고자이마스."
+  },
+  {
+   "id": "airport-easy-c30",
+   "kind": "core",
+   "ja": "すみません。",
+   "ruby": [
+    [
+     "すみません。"
+    ]
+   ],
+   "romaji": "Sumimasen.",
+   "ko": "저기요. / 죄송해요.",
+   "kana": "すみません",
+   "alts": [
+    "すいません"
+   ],
+   "altsJa": [
+    "すいません。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스미마센."
+  },
+  {
+   "id": "airport-easy-d1-01",
+   "kind": "dialog",
+   "ja": "こんにちは。",
+   "ruby": [
+    [
+     "こんにちは。"
+    ]
+   ],
+   "romaji": "Konnichiwa.",
+   "ko": "안녕하세요.",
+   "kana": "こんにちは",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "콘니치와."
+  },
+  {
+   "id": "airport-easy-d1-06",
+   "kind": "dialog",
+   "ja": "はい、一人です。",
+   "ruby": [
+    [
+     "はい、"
+    ],
+    [
+     "一人",
+     "ひとり"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Hai, hitori desu.",
+   "ko": "네, 혼자예요.",
+   "kana": "はいひとりです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 히토리 데스."
+  },
+  {
+   "id": "airport-easy-d1-07",
+   "kind": "dialog",
+   "ja": "はい、はじめてです。",
+   "ruby": [
+    [
+     "はい、はじめてです。"
+    ]
+   ],
+   "romaji": "Hai, hajimete desu.",
+   "ko": "네, 처음이에요.",
+   "kana": "はいはじめてです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 하지메테 데스."
+  },
+  {
+   "id": "airport-easy-d1-08",
+   "kind": "dialog",
+   "ja": "はい、わかりました。",
+   "ruby": [
+    [
+     "はい、わかりました。"
+    ]
+   ],
+   "romaji": "Hai, wakarimashita.",
+   "ko": "네, 알겠어요.",
+   "kana": "はいわかりました",
+   "alts": [
+    "はい",
+    "わかりました"
+   ],
+   "altsJa": [
+    "はい。",
+    "わかりました。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 와카리마시타."
+  },
+  {
+   "id": "airport-easy-d1-09",
+   "kind": "dialog",
+   "ja": "これでいいですか。",
+   "ruby": [
+    [
+     "これでいいですか。"
+    ]
+   ],
+   "romaji": "Kore de ii desu ka.",
+   "ko": "이러면 돼요?",
+   "kana": "これでいいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 데 이이 데스 카."
+  },
+  {
+   "id": "airport-easy-d2-01",
+   "kind": "dialog",
+   "ja": "すみません、荷物はどこですか。",
+   "ruby": [
+    [
+     "すみません、"
+    ],
+    [
+     "荷物",
+     "にもつ"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Sumimasen, nimotsu wa doko desu ka.",
+   "ko": "저기요, 짐은 어디예요?",
+   "kana": "すみませんにもつはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스미마센, 니모츠 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-d2-02",
+   "kind": "dialog",
+   "ja": "ソウルからです。",
+   "ruby": [
+    [
+     "ソウルからです。"
+    ]
+   ],
+   "romaji": "Souru kara desu.",
+   "ko": "서울에서요.",
+   "kana": "そうるからです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "소-루 카라 데스."
+  },
+  {
+   "id": "airport-easy-d2-03",
+   "kind": "dialog",
+   "ja": "三番ですね。",
+   "ruby": [
+    [
+     "三",
+     "さん"
+    ],
+    [
+     "番",
+     "ばん"
+    ],
+    [
+     "ですね。"
+    ]
+   ],
+   "romaji": "Sanban desu ne.",
+   "ko": "3번이요.",
+   "kana": "さんばんですね",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "산반 데스 네."
+  },
+  {
+   "id": "airport-easy-d2-05",
+   "kind": "dialog",
+   "ja": "はい、これです。",
+   "ruby": [
+    [
+     "はい、これです。"
+    ]
+   ],
+   "romaji": "Hai, kore desu.",
+   "ko": "네, 이거예요.",
+   "kana": "はいこれです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 코레 데스."
+  },
+  {
+   "id": "airport-easy-d2-06",
+   "kind": "dialog",
+   "ja": "黒いスーツケースです。",
+   "ruby": [
+    [
+     "黒",
+     "くろ"
+    ],
+    [
+     "いスーツケースです。"
+    ]
+   ],
+   "romaji": "Kuroi suutsukeesu desu.",
+   "ko": "검은 캐리어예요.",
+   "kana": "くろいすーつけーすです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "쿠로이 스-츠케-스 데스."
+  },
+  {
+   "id": "airport-easy-d2-07",
+   "kind": "dialog",
+   "ja": "はい、大きいです。",
+   "ruby": [
+    [
+     "はい、"
+    ],
+    [
+     "大",
+     "おお"
+    ],
+    [
+     "きいです。"
+    ]
+   ],
+   "romaji": "Hai, ookii desu.",
+   "ko": "네, 커요.",
+   "kana": "はいおおきいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 오-키이 데스."
+  },
+  {
+   "id": "airport-easy-d2-08",
+   "kind": "dialog",
+   "ja": "はい、お願いします。",
+   "ruby": [
+    [
+     "はい、お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Hai, onegai shimasu.",
+   "ko": "네, 부탁해요.",
+   "kana": "はいおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 오네가이 시마스."
+  },
+  {
+   "id": "airport-easy-d2-10",
+   "kind": "dialog",
+   "ja": "よろしくお願いします。",
+   "ruby": [
+    [
+     "よろしくお"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Yoroshiku onegai shimasu.",
+   "ko": "잘 부탁해요.",
+   "kana": "よろしくおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "요로시쿠 오네가이 시마스."
+  },
+  {
+   "id": "airport-easy-d3-01",
+   "kind": "dialog",
+   "ja": "はい、どうぞ。",
+   "ruby": [
+    [
+     "はい、どうぞ。"
+    ]
+   ],
+   "romaji": "Hai, douzo.",
+   "ko": "네, 여기요.",
+   "kana": "はいどうぞ",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 도-조."
+  },
+  {
+   "id": "airport-easy-d3-03",
+   "kind": "dialog",
+   "ja": "お菓子です。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "菓子",
+     "かし"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Okashi desu.",
+   "ko": "과자예요.",
+   "kana": "おかしです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오카시 데스."
+  },
+  {
+   "id": "airport-easy-d3-04",
+   "kind": "dialog",
+   "ja": "韓国のおみやげです。",
+   "ruby": [
+    [
+     "韓国",
+     "かんこく"
+    ],
+    [
+     "のおみやげです。"
+    ]
+   ],
+   "romaji": "Kankoku no omiyage desu.",
+   "ko": "한국 선물이에요.",
+   "kana": "かんこくのおみやげです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "칸코쿠 노 오미야게 데스."
+  },
+  {
+   "id": "airport-easy-d3-05",
+   "kind": "dialog",
+   "ja": "はい、一本あります。",
+   "ruby": [
+    [
+     "はい、"
+    ],
+    [
+     "一本",
+     "いっぽん"
+    ],
+    [
+     "あります。"
+    ]
+   ],
+   "romaji": "Hai, ippon arimasu.",
+   "ko": "네, 한 병 있어요.",
+   "kana": "はいいっぽんあります",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "술은 3병까지는 신고하지 않아도 돼요.",
+   "hangul": "하이, 잇폰 아리마스."
+  },
+  {
+   "id": "airport-easy-d3-06",
+   "kind": "dialog",
+   "ja": "たばこはありません。",
+   "ruby": [
+    [
+     "たばこはありません。"
+    ]
+   ],
+   "romaji": "Tabako wa arimasen.",
+   "ko": "담배는 없어요.",
+   "kana": "たばこはありません",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "타바코 와 아리마센."
+  },
+  {
+   "id": "airport-easy-d3-08",
+   "kind": "dialog",
+   "ja": "はい、私のです。",
+   "ruby": [
+    [
+     "はい、"
+    ],
+    [
+     "私",
+     "わたし"
+    ],
+    [
+     "のです。"
+    ]
+   ],
+   "romaji": "Hai, watashi no desu.",
+   "ko": "네, 제 거예요.",
+   "kana": "はいわたしのです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 와타시 노 데스."
+  },
+  {
+   "id": "airport-easy-d3-10",
+   "kind": "dialog",
+   "ja": "ありがとうございました。",
+   "ruby": [
+    [
+     "ありがとうございました。"
+    ]
+   ],
+   "romaji": "Arigatou gozaimashita.",
+   "ko": "감사했습니다.",
+   "kana": "ありがとうございました",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "아리가토- 고자이마시타."
+  },
+  {
+   "id": "airport-easy-d4-02",
+   "kind": "dialog",
+   "ja": "韓国のウォンです。",
+   "ruby": [
+    [
+     "韓国",
+     "かんこく"
+    ],
+    [
+     "のウォンです。"
+    ]
+   ],
+   "romaji": "Kankoku no won desu.",
+   "ko": "한국 원이에요.",
+   "kana": "かんこくのうぉんです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "칸코쿠 노 원 데스."
+  },
+  {
+   "id": "airport-easy-d4-03",
+   "kind": "dialog",
+   "ja": "十万ウォンお願いします。",
+   "ruby": [
+    [
+     "十万",
+     "じゅうまん"
+    ],
+    [
+     "ウォンお"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Juuman won onegai shimasu.",
+   "ko": "10만 원 부탁해요.",
+   "kana": "じゅうまんうぉんおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "주-만 원 오네가이 시마스."
+  },
+  {
+   "id": "airport-easy-d4-07",
+   "kind": "dialog",
+   "ja": "ワイファイを借りたいです。",
+   "ruby": [
+    [
+     "ワイファイを"
+    ],
+    [
+     "借",
+     "か"
+    ],
+    [
+     "りたいです。"
+    ]
+   ],
+   "romaji": "Waifai o karitai desu.",
+   "ko": "와이파이를 빌리고 싶어요.",
+   "kana": "わいふぁいをかりたいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와이화이 오 카리타이 데스."
+  },
+  {
+   "id": "airport-easy-d4-09",
+   "kind": "dialog",
+   "ja": "カードでいいですか。",
+   "ruby": [
+    [
+     "カードでいいですか。"
+    ]
+   ],
+   "romaji": "Kaado de ii desu ka.",
+   "ko": "카드로 돼요?",
+   "kana": "かーどでいいですか",
+   "alts": [
+    "かーどはつかえますか"
+   ],
+   "altsJa": [
+    "カードは使えますか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카-도 데 이이 데스 카."
+  },
+  {
+   "id": "airport-easy-d4-10",
+   "kind": "dialog",
+   "ja": "よかったです。",
+   "ruby": [
+    [
+     "よかったです。"
+    ]
+   ],
+   "romaji": "Yokatta desu.",
+   "ko": "다행이에요.",
+   "kana": "よかったです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "요캇타 데스."
+  },
+  {
+   "id": "airport-easy-d5-05",
+   "kind": "dialog",
+   "ja": "何分かかりますか。",
+   "ruby": [
+    [
+     "何分",
+     "なんぷん"
+    ],
+    [
+     "かかりますか。"
+    ]
+   ],
+   "romaji": "Nanpun kakarimasu ka.",
+   "ko": "몇 분 걸려요?",
+   "kana": "なんぷんかかりますか",
+   "alts": [
+    "どのくらいかかりますか",
+    "どれくらいかかりますか"
+   ],
+   "altsJa": [
+    "どのくらいかかりますか。",
+    "どれくらいかかりますか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "난푼 카카리마스 카."
+  },
+  {
+   "id": "airport-easy-d5-06",
+   "kind": "dialog",
+   "ja": "何番線ですか。",
+   "ruby": [
+    [
+     "何",
+     "なん"
+    ],
+    [
+     "番線",
+     "ばんせん"
+    ],
+    [
+     "ですか。"
+    ]
+   ],
+   "romaji": "Nanbansen desu ka.",
+   "ko": "몇 번 승강장이에요?",
+   "kana": "なんばんせんですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "난반센 데스 카."
+  },
+  {
+   "id": "airport-easy-d5-07",
+   "kind": "dialog",
+   "ja": "わかりました。",
+   "ruby": [
+    [
+     "わかりました。"
+    ]
+   ],
+   "romaji": "Wakarimashita.",
+   "ko": "알겠어요.",
+   "kana": "わかりました",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와카리마시타."
+  },
+  {
+   "id": "airport-easy-d5-08",
+   "kind": "dialog",
+   "ja": "はい、ちょっと重いです。",
+   "ruby": [
+    [
+     "はい、ちょっと"
+    ],
+    [
+     "重",
+     "おも"
+    ],
+    [
+     "いです。"
+    ]
+   ],
+   "romaji": "Hai, chotto omoi desu.",
+   "ko": "네, 좀 무거워요.",
+   "kana": "はいちょっとおもいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 촛토 오모이 데스."
+  },
+  {
+   "id": "airport-easy-v01",
+   "kind": "variation",
+   "ja": "大阪のホテルです。",
+   "ruby": [
+    [
+     "大阪",
+     "おおさか"
+    ],
+    [
+     "のホテルです。"
+    ]
+   ],
+   "romaji": "Oosaka no hoteru desu.",
+   "ko": "오사카의 호텔이에요.",
+   "kana": "おおさかのほてるです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오-사카 노 호테루 데스."
+  },
+  {
+   "id": "airport-easy-v02",
+   "kind": "variation",
+   "ja": "五日です。",
+   "ruby": [
+    [
+     "五日",
+     "いつか"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Itsuka desu.",
+   "ko": "5일이에요.",
+   "kana": "いつかです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이츠카 데스."
+  },
+  {
+   "id": "airport-easy-v03",
+   "kind": "variation",
+   "ja": "二週間です。",
+   "ruby": [
+    [
+     "二",
+     "に"
+    ],
+    [
+     "週間",
+     "しゅうかん"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Nishuukan desu.",
+   "ko": "2주일이에요.",
+   "kana": "にしゅうかんです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "니슈-칸 데스."
+  },
+  {
+   "id": "airport-easy-v04",
+   "kind": "variation",
+   "ja": "仕事です。",
+   "ruby": [
+    [
+     "仕事",
+     "しごと"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Shigoto desu.",
+   "ko": "일 때문이에요. (출장)",
+   "kana": "しごとです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "시고토 데스."
+  },
+  {
+   "id": "airport-easy-v05",
+   "kind": "variation",
+   "ja": "友だちの家です。",
+   "ruby": [
+    [
+     "友",
+     "とも"
+    ],
+    [
+     "だちの"
+    ],
+    [
+     "家",
+     "いえ"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Tomodachi no ie desu.",
+   "ko": "친구 집이에요.",
+   "kana": "ともだちのいえです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "토모다치 노 이에 데스."
+  },
+  {
+   "id": "airport-easy-v06",
+   "kind": "variation",
+   "ja": "バス乗り場はどこですか。",
+   "ruby": [
+    [
+     "バス"
+    ],
+    [
+     "乗り場",
+     "のりば"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Basu noriba wa doko desu ka.",
+   "ko": "버스 타는 곳은 어디예요?",
+   "kana": "ばすのりばはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "바스 노리바 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-v07",
+   "kind": "variation",
+   "ja": "大阪駅まで行きたいです。",
+   "ruby": [
+    [
+     "大阪",
+     "おおさか"
+    ],
+    [
+     "駅",
+     "えき"
+    ],
+    [
+     "まで"
+    ],
+    [
+     "行",
+     "い"
+    ],
+    [
+     "きたいです。"
+    ]
+   ],
+   "romaji": "Oosakaeki made ikitai desu.",
+   "ko": "오사카역까지 가고 싶어요.",
+   "kana": "おおさかえきまでいきたいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오-사카에키 마데 이키타이 데스."
+  },
+  {
+   "id": "airport-easy-v08",
+   "kind": "variation",
+   "ja": "新宿まで行きたいです。",
+   "ruby": [
+    [
+     "新宿",
+     "しんじゅく"
+    ],
+    [
+     "まで"
+    ],
+    [
+     "行",
+     "い"
+    ],
+    [
+     "きたいです。"
+    ]
+   ],
+   "romaji": "Shinjuku made ikitai desu.",
+   "ko": "신주쿠까지 가고 싶어요.",
+   "kana": "しんじゅくまでいきたいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "신주쿠 마데 이키타이 데스."
+  },
+  {
+   "id": "airport-easy-v09",
+   "kind": "variation",
+   "ja": "赤いスーツケースです。",
+   "ruby": [
+    [
+     "赤",
+     "あか"
+    ],
+    [
+     "いスーツケースです。"
+    ]
+   ],
+   "romaji": "Akai suutsukeesu desu.",
+   "ko": "빨간 캐리어예요.",
+   "kana": "あかいすーつけーすです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "아카이 스-츠케-스 데스."
+  },
+  {
+   "id": "airport-easy-v10",
+   "kind": "variation",
+   "ja": "小さいかばんです。",
+   "ruby": [
+    [
+     "小",
+     "ちい"
+    ],
+    [
+     "さいかばんです。"
+    ]
+   ],
+   "romaji": "Chiisai kaban desu.",
+   "ko": "작은 가방이에요.",
+   "kana": "ちいさいかばんです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "치이사이 카반 데스."
+  },
+  {
+   "id": "airport-easy-v11",
+   "kind": "variation",
+   "ja": "これは薬です。",
+   "ruby": [
+    [
+     "これは"
+    ],
+    [
+     "薬",
+     "くすり"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Kore wa kusuri desu.",
+   "ko": "이건 약이에요.",
+   "kana": "これはくすりです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 와 쿠스리 데스."
+  },
+  {
+   "id": "airport-easy-v12",
+   "kind": "variation",
+   "ja": "エレベーターはどこですか。",
+   "ruby": [
+    [
+     "エレベーターはどこですか。"
+    ]
+   ],
+   "romaji": "Erebeetaa wa doko desu ka.",
+   "ko": "엘리베이터는 어디예요?",
+   "kana": "えれべーたーはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "에레베-타- 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-v13",
+   "kind": "variation",
+   "ja": "コンビニはどこですか。",
+   "ruby": [
+    [
+     "コンビニはどこですか。"
+    ]
+   ],
+   "romaji": "Konbini wa doko desu ka.",
+   "ko": "편의점은 어디예요?",
+   "kana": "こんびにはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "콘비니 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-v14",
+   "kind": "variation",
+   "ja": "案内所はどこですか。",
+   "ruby": [
+    [
+     "案内所",
+     "あんないじょ"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Annaijo wa doko desu ka.",
+   "ko": "안내소는 어디예요?",
+   "kana": "あんないじょはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "안나이조 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-v15",
+   "kind": "variation",
+   "ja": "地図はありますか。",
+   "ruby": [
+    [
+     "地図",
+     "ちず"
+    ],
+    [
+     "はありますか。"
+    ]
+   ],
+   "romaji": "Chizu wa arimasu ka.",
+   "ko": "지도 있어요?",
+   "kana": "ちずはありますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "치즈 와 아리마스 카."
+  },
+  {
+   "id": "airport-easy-v16",
+   "kind": "variation",
+   "ja": "ドルを円にしてください。",
+   "ruby": [
+    [
+     "ドルを"
+    ],
+    [
+     "円",
+     "えん"
+    ],
+    [
+     "にしてください。"
+    ]
+   ],
+   "romaji": "Doru o en ni shite kudasai.",
+   "ko": "달러를 엔으로 바꿔 주세요.",
+   "kana": "どるをえんにしてください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "도루 오 엔 니 시테 쿠다사이."
+  },
+  {
+   "id": "airport-easy-v17",
+   "kind": "variation",
+   "ja": "五万ウォンお願いします。",
+   "ruby": [
+    [
+     "五万",
+     "ごまん"
+    ],
+    [
+     "ウォンお"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Goman won onegai shimasu.",
+   "ko": "5만 원 부탁해요.",
+   "kana": "ごまんうぉんおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "고만 원 오네가이 시마스."
+  },
+  {
+   "id": "airport-easy-v18",
+   "kind": "variation",
+   "ja": "空港バスはどこですか。",
+   "ruby": [
+    [
+     "空港",
+     "くうこう"
+    ],
+    [
+     "バスはどこですか。"
+    ]
+   ],
+   "romaji": "Kuukou basu wa doko desu ka.",
+   "ko": "공항버스는 어디예요?",
+   "kana": "くうこうばすはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "쿠-코- 바스 와 도코 데스 카."
+  },
+  {
+   "id": "airport-easy-v19",
+   "kind": "variation",
+   "ja": "二人です。",
+   "ruby": [
+    [
+     "二人",
+     "ふたり"
+    ],
+    [
+     "です。"
+    ]
+   ],
+   "romaji": "Futari desu.",
+   "ko": "두 명이에요.",
+   "kana": "ふたりです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "후타리 데스."
+  },
+  {
+   "id": "airport-easy-v20",
+   "kind": "variation",
+   "ja": "家族と来ました。",
+   "ruby": [
+    [
+     "家族",
+     "かぞく"
+    ],
+    [
+     "と"
+    ],
+    [
+     "来",
+     "き"
+    ],
+    [
+     "ました。"
+    ]
+   ],
+   "romaji": "Kazoku to kimashita.",
+   "ko": "가족이랑 왔어요.",
+   "kana": "かぞくときました",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카조쿠 토 키마시타."
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "입국심사",
+   "turns": [
+    {
+     "app": {
+      "ja": "次の方、どうぞ。",
+      "ko": "다음 분, 오세요.",
+      "ruby": [
+       [
+        "次の方",
+        "つぎのかた"
+       ],
+       [
+        "、どうぞ。"
+       ]
+      ],
+      "romaji": "Tsuginokata, douzo.",
+      "hangul": "츠기노카타, 도-조."
+     },
+     "me": "airport-easy-d1-01"
+    },
+    {
+     "app": {
+      "ja": "パスポートをお願いします。",
+      "ko": "여권 주세요.",
+      "ruby": [
+       [
+        "パスポートをお"
+       ],
+       [
+        "願",
+        "ねが"
+       ],
+       [
+        "いします。"
+       ]
+      ],
+      "romaji": "Pasupooto o onegai shimasu.",
+      "hangul": "파스포-토 오 오네가이 시마스."
+     },
+     "me": "airport-easy-c01"
+    },
+    {
+     "app": {
+      "ja": "旅行の目的は何ですか。",
+      "ko": "여행 목적은 뭐예요?",
+      "ruby": [
+       [
+        "旅行",
+        "りょこう"
+       ],
+       [
+        "の"
+       ],
+       [
+        "目的",
+        "もくてき"
+       ],
+       [
+        "は"
+       ],
+       [
+        "何",
+        "なん"
+       ],
+       [
+        "ですか。"
+       ]
+      ],
+      "romaji": "Ryokou no mokuteki wa nan desu ka.",
+      "hangul": "료코- 노 모쿠테키 와 난 데스 카."
+     },
+     "me": "airport-easy-c02"
+    },
+    {
+     "app": {
+      "ja": "何日いますか。",
+      "ko": "며칠 있어요?",
+      "ruby": [
+       [
+        "何日",
+        "なんにち"
+       ],
+       [
+        "いますか。"
+       ]
+      ],
+      "romaji": "Nannichi imasu ka.",
+      "hangul": "난니치 이마스 카."
+     },
+     "me": "airport-easy-c03"
+    },
+    {
+     "app": {
+      "ja": "どこに泊まりますか。",
+      "ko": "어디에 묵어요?",
+      "ruby": [
+       [
+        "どこに"
+       ],
+       [
+        "泊",
+        "と"
+       ],
+       [
+        "まりますか。"
+       ]
+      ],
+      "romaji": "Doko ni tomarimasu ka.",
+      "hangul": "도코 니 토마리마스 카."
+     },
+     "me": "airport-easy-c05"
+    },
+    {
+     "app": {
+      "ja": "一人ですか。",
+      "ko": "혼자예요?",
+      "ruby": [
+       [
+        "一人",
+        "ひとり"
+       ],
+       [
+        "ですか。"
+       ]
+      ],
+      "romaji": "Hitori desu ka.",
+      "hangul": "히토리 데스 카."
+     },
+     "me": "airport-easy-d1-06"
+    },
+    {
+     "app": {
+      "ja": "日本ははじめてですか。",
+      "ko": "일본은 처음이에요?",
+      "ruby": [
+       [
+        "日本",
+        "にほん"
+       ],
+       [
+        "ははじめてですか。"
+       ]
+      ],
+      "romaji": "Nihon wa hajimete desu ka.",
+      "hangul": "니혼 와 하지메테 데스 카."
+     },
+     "me": "airport-easy-d1-07"
+    },
+    {
+     "app": {
+      "ja": "指をここに置いてください。",
+      "ko": "손가락을 여기에 올려 주세요.",
+      "ruby": [
+       [
+        "指",
+        "ゆび"
+       ],
+       [
+        "をここに"
+       ],
+       [
+        "置",
+        "お"
+       ],
+       [
+        "いてください。"
+       ]
+      ],
+      "romaji": "Yubi o koko ni oite kudasai.",
+      "hangul": "유비 오 코코 니 오이테 쿠다사이."
+     },
+     "me": "airport-easy-d1-08"
+    },
+    {
+     "app": {
+      "ja": "カメラを見てください。",
+      "ko": "카메라를 봐 주세요.",
+      "ruby": [
+       [
+        "カメラを"
+       ],
+       [
+        "見",
+        "み"
+       ],
+       [
+        "てください。"
+       ]
+      ],
+      "romaji": "Kamera o mite kudasai.",
+      "hangul": "카메라 오 미테 쿠다사이."
+     },
+     "me": "airport-easy-d1-09"
+    },
+    {
+     "app": {
+      "ja": "はい、大丈夫です。どうぞ。",
+      "ko": "네, 됐어요. 가세요.",
+      "ruby": [
+       [
+        "はい、"
+       ],
+       [
+        "大丈夫",
+        "だいじょうぶ"
+       ],
+       [
+        "です。どうぞ。"
+       ]
+      ],
+      "romaji": "Hai, daijoubu desu. Douzo.",
+      "hangul": "하이, 다이조-부 데스. 도-조."
+     },
+     "me": "airport-easy-c29"
+    }
+   ]
+  },
+  {
+   "title": "짐 찾기",
+   "turns": [
+    {
+     "app": {
+      "ja": "はい、どうしましたか。",
+      "ko": "네, 무슨 일이세요?",
+      "ruby": [
+       [
+        "はい、どうしましたか。"
+       ]
+      ],
+      "romaji": "Hai, dou shimashita ka.",
+      "hangul": "하이, 도- 시마시타 카."
+     },
+     "me": "airport-easy-d2-01"
+    },
+    {
+     "app": {
+      "ja": "どこから来ましたか。",
+      "ko": "어디에서 왔어요?",
+      "ruby": [
+       [
+        "どこから"
+       ],
+       [
+        "来",
+        "き"
+       ],
+       [
+        "ましたか。"
+       ]
+      ],
+      "romaji": "Doko kara kimashita ka.",
+      "hangul": "도코 카라 키마시타 카."
+     },
+     "me": "airport-easy-d2-02"
+    },
+    {
+     "app": {
+      "ja": "三番です。",
+      "ko": "3번이에요.",
+      "ruby": [
+       [
+        "三",
+        "さん"
+       ],
+       [
+        "番",
+        "ばん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Sanban desu.",
+      "hangul": "산반 데스."
+     },
+     "me": "airport-easy-d2-03"
+    },
+    {
+     "app": {
+      "ja": "どうしましたか。",
+      "ko": "무슨 일이세요?",
+      "ruby": [
+       [
+        "どうしましたか。"
+       ]
+      ],
+      "romaji": "Dou shimashita ka.",
+      "hangul": "도- 시마시타 카."
+     },
+     "me": "airport-easy-c09"
+    },
+    {
+     "app": {
+      "ja": "荷物のタグはありますか。",
+      "ko": "짐표 있어요?",
+      "ruby": [
+       [
+        "荷物",
+        "にもつ"
+       ],
+       [
+        "のタグはありますか。"
+       ]
+      ],
+      "romaji": "Nimotsu no tagu wa arimasu ka.",
+      "hangul": "니모츠 노 타구 와 아리마스 카."
+     },
+     "me": "airport-easy-d2-05"
+    },
+    {
+     "app": {
+      "ja": "どんなかばんですか。",
+      "ko": "어떤 가방이에요?",
+      "ruby": [
+       [
+        "どんなかばんですか。"
+       ]
+      ],
+      "romaji": "Donna kaban desu ka.",
+      "hangul": "돈나 카반 데스 카."
+     },
+     "me": "airport-easy-d2-06"
+    },
+    {
+     "app": {
+      "ja": "大きいですか。",
+      "ko": "커요?",
+      "ruby": [
+       [
+        "大",
+        "おお"
+       ],
+       [
+        "きいですか。"
+       ]
+      ],
+      "romaji": "Ookii desu ka.",
+      "hangul": "오-키이 데스 카."
+     },
+     "me": "airport-easy-d2-07"
+    },
+    {
+     "app": {
+      "ja": "見つかったら、ホテルに送りますね。",
+      "ko": "찾으면 호텔로 보내 드릴게요.",
+      "ruby": [
+       [
+        "見",
+        "み"
+       ],
+       [
+        "つかったら、ホテルに"
+       ],
+       [
+        "送",
+        "おく"
+       ],
+       [
+        "りますね。"
+       ]
+      ],
+      "romaji": "Mitsukattara, hoteru ni okurimasu ne.",
+      "hangul": "미츠캇타라, 호테루 니 오쿠리마스 네."
+     },
+     "me": "airport-easy-d2-08"
+    },
+    {
+     "app": {
+      "ja": "ここに名前を書いてください。",
+      "ko": "여기에 이름을 써 주세요.",
+      "ruby": [
+       [
+        "ここに"
+       ],
+       [
+        "名前",
+        "なまえ"
+       ],
+       [
+        "を"
+       ],
+       [
+        "書",
+        "か"
+       ],
+       [
+        "いてください。"
+       ]
+      ],
+      "romaji": "Koko ni namae o kaite kudasai.",
+      "hangul": "코코 니 나마에 오 카이테 쿠다사이."
+     },
+     "me": "airport-easy-d1-08"
+    },
+    {
+     "app": {
+      "ja": "ありがとうございました。",
+      "ko": "감사합니다.",
+      "ruby": [
+       [
+        "ありがとうございました。"
+       ]
+      ],
+      "romaji": "Arigatou gozaimashita.",
+      "hangul": "아리가토- 고자이마시타."
+     },
+     "me": "airport-easy-d2-10"
+    }
+   ]
+  },
+  {
+   "title": "세관",
+   "turns": [
+    {
+     "app": {
+      "ja": "パスポートと申告書をお願いします。",
+      "ko": "여권이랑 신고서 주세요.",
+      "ruby": [
+       [
+        "パスポートと"
+       ],
+       [
+        "申告",
+        "しんこく"
+       ],
+       [
+        "書",
+        "しょ"
+       ],
+       [
+        "をお"
+       ],
+       [
+        "願",
+        "ねが"
+       ],
+       [
+        "いします。"
+       ]
+      ],
+      "romaji": "Pasupooto to shinkokusho o onegai shimasu.",
+      "hangul": "파스포-토 토 신코쿠쇼 오 오네가이 시마스."
+     },
+     "me": "airport-easy-d3-01"
+    },
+    {
+     "app": {
+      "ja": "申告するものはありますか。",
+      "ko": "신고할 물건 있어요?",
+      "ruby": [
+       [
+        "申告",
+        "しんこく"
+       ],
+       [
+        "するものはありますか。"
+       ]
+      ],
+      "romaji": "Shinkoku suru mono wa arimasu ka.",
+      "hangul": "신코쿠 스루 모노 와 아리마스 카."
+     },
+     "me": "airport-easy-c07"
+    },
+    {
+     "app": {
+      "ja": "これは何ですか。",
+      "ko": "이건 뭐예요?",
+      "ruby": [
+       [
+        "これは"
+       ],
+       [
+        "何",
+        "なん"
+       ],
+       [
+        "ですか。"
+       ]
+      ],
+      "romaji": "Kore wa nan desu ka.",
+      "hangul": "코레 와 난 데스 카."
+     },
+     "me": "airport-easy-d3-03"
+    },
+    {
+     "app": {
+      "ja": "これは？",
+      "ko": "이건요?",
+      "ruby": [
+       [
+        "これは？"
+       ]
+      ],
+      "romaji": "Kore wa?",
+      "hangul": "코레 와?"
+     },
+     "me": "airport-easy-d3-04"
+    },
+    {
+     "app": {
+      "ja": "お酒はありますか。",
+      "ko": "술 있어요?",
+      "ruby": [
+       [
+        "お"
+       ],
+       [
+        "酒",
+        "さけ"
+       ],
+       [
+        "はありますか。"
+       ]
+      ],
+      "romaji": "Osake wa arimasu ka.",
+      "hangul": "오사케 와 아리마스 카."
+     },
+     "me": "airport-easy-d3-05"
+    },
+    {
+     "app": {
+      "ja": "たばこは？",
+      "ko": "담배는요?",
+      "ruby": [
+       [
+        "たばこは？"
+       ]
+      ],
+      "romaji": "Tabako wa?",
+      "hangul": "타바코 와?"
+     },
+     "me": "airport-easy-d3-06"
+    },
+    {
+     "app": {
+      "ja": "かばんを開けてください。",
+      "ko": "가방을 열어 주세요.",
+      "ruby": [
+       [
+        "かばんを"
+       ],
+       [
+        "開",
+        "あ"
+       ],
+       [
+        "けてください。"
+       ]
+      ],
+      "romaji": "Kaban o akete kudasai.",
+      "hangul": "카반 오 아케테 쿠다사이."
+     },
+     "me": "airport-easy-d3-01"
+    },
+    {
+     "app": {
+      "ja": "これはあなたのですか。",
+      "ko": "이거 당신 거예요?",
+      "ruby": [
+       [
+        "これはあなたのですか。"
+       ]
+      ],
+      "romaji": "Kore wa anata no desu ka.",
+      "hangul": "코레 와 아나타 노 데스 카."
+     },
+     "me": "airport-easy-d3-08"
+    },
+    {
+     "app": {
+      "ja": "はい、大丈夫です。",
+      "ko": "네, 됐어요.",
+      "ruby": [
+       [
+        "はい、"
+       ],
+       [
+        "大丈夫",
+        "だいじょうぶ"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Hai, daijoubu desu.",
+      "hangul": "하이, 다이조-부 데스."
+     },
+     "me": "airport-easy-c29"
+    },
+    {
+     "app": {
+      "ja": "よい旅を。",
+      "ko": "좋은 여행 되세요.",
+      "ruby": [
+       [
+        "よい"
+       ],
+       [
+        "旅",
+        "たび"
+       ],
+       [
+        "を。"
+       ]
+      ],
+      "romaji": "Yoi tabi o.",
+      "hangul": "요이 타비 오."
+     },
+     "me": "airport-easy-d3-10"
+    }
+   ]
+  },
+  {
+   "title": "환전하고 와이파이 빌리기",
+   "turns": [
+    {
+     "app": {
+      "ja": "いらっしゃいませ。",
+      "ko": "어서 오세요.",
+      "ruby": [
+       [
+        "いらっしゃいませ。"
+       ]
+      ],
+      "romaji": "Irasshaimase.",
+      "hangul": "이랏샤이마세."
+     },
+     "me": "airport-easy-c13"
+    },
+    {
+     "app": {
+      "ja": "どちらのお金ですか。",
+      "ko": "어느 나라 돈이에요?",
+      "ruby": [
+       [
+        "どちらのお"
+       ],
+       [
+        "金",
+        "かね"
+       ],
+       [
+        "ですか。"
+       ]
+      ],
+      "romaji": "Dochira no okane desu ka.",
+      "hangul": "도치라 노 오카네 데스 카."
+     },
+     "me": "airport-easy-d4-02"
+    },
+    {
+     "app": {
+      "ja": "いくら両替しますか。",
+      "ko": "얼마 환전하세요?",
+      "ruby": [
+       [
+        "いくら"
+       ],
+       [
+        "両替",
+        "りょうがえ"
+       ],
+       [
+        "しますか。"
+       ]
+      ],
+      "romaji": "Ikura ryougae shimasu ka.",
+      "hangul": "이쿠라 료-가에 시마스 카."
+     },
+     "me": "airport-easy-d4-03"
+    },
+    {
+     "app": {
+      "ja": "パスポートをお願いします。",
+      "ko": "여권 주세요.",
+      "ruby": [
+       [
+        "パスポートをお"
+       ],
+       [
+        "願",
+        "ねが"
+       ],
+       [
+        "いします。"
+       ]
+      ],
+      "romaji": "Pasupooto o onegai shimasu.",
+      "hangul": "파스포-토 오 오네가이 시마스."
+     },
+     "me": "airport-easy-d3-01"
+    },
+    {
+     "app": {
+      "ja": "こちらが日本円です。",
+      "ko": "여기 일본 엔이에요.",
+      "ruby": [
+       [
+        "こちらが"
+       ],
+       [
+        "日本円",
+        "にほんえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Kochira ga nihon'en desu.",
+      "hangul": "코치라 가 니혼엔 데스."
+     },
+     "me": "airport-easy-c29"
+    },
+    {
+     "app": {
+      "ja": "ほかに何かありますか。",
+      "ko": "다른 거 있으세요?",
+      "ruby": [
+       [
+        "ほかに"
+       ],
+       [
+        "何",
+        "なに"
+       ],
+       [
+        "かありますか。"
+       ]
+      ],
+      "romaji": "Hoka ni nani ka arimasu ka.",
+      "hangul": "호카 니 나니 카 아리마스 카."
+     },
+     "me": "airport-easy-c15"
+    },
+    {
+     "app": {
+      "ja": "ワイファイはあちらで借りられます。",
+      "ko": "와이파이는 저쪽에서 빌릴 수 있어요.",
+      "ruby": [
+       [
+        "ワイファイはあちらで"
+       ],
+       [
+        "借",
+        "か"
+       ],
+       [
+        "りられます。"
+       ]
+      ],
+      "romaji": "Waifai wa achira de kariraremasu.",
+      "hangul": "와이화이 와 아치라 데 카리라레마스."
+     },
+     "me": "airport-easy-d4-07"
+    },
+    {
+     "app": {
+      "ja": "何日ですか。",
+      "ko": "며칠이요?",
+      "ruby": [
+       [
+        "何日",
+        "なんにち"
+       ],
+       [
+        "ですか。"
+       ]
+      ],
+      "romaji": "Nannichi desu ka.",
+      "hangul": "난니치 데스 카."
+     },
+     "me": "airport-easy-c03"
+    },
+    {
+     "app": {
+      "ja": "三千円です。",
+      "ko": "3천 엔이에요.",
+      "ruby": [
+       [
+        "三千円",
+        "さんぜんえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Sanzen'en desu.",
+      "hangul": "산젠엔 데스."
+     },
+     "me": "airport-easy-d4-09"
+    },
+    {
+     "app": {
+      "ja": "はい、大丈夫です。",
+      "ko": "네, 돼요.",
+      "ruby": [
+       [
+        "はい、"
+       ],
+       [
+        "大丈夫",
+        "だいじょうぶ"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Hai, daijoubu desu.",
+      "hangul": "하이, 다이조-부 데스."
+     },
+     "me": "airport-easy-d4-10"
+    }
+   ]
+  },
+  {
+   "title": "시내로 가기",
+   "turns": [
+    {
+     "app": {
+      "ja": "どうしましたか。",
+      "ko": "무슨 일이세요?",
+      "ruby": [
+       [
+        "どうしましたか。"
+       ]
+      ],
+      "romaji": "Dou shimashita ka.",
+      "hangul": "도- 시마시타 카."
+     },
+     "me": "airport-easy-c19"
+    },
+    {
+     "app": {
+      "ja": "電車が便利ですよ。",
+      "ko": "전철이 편해요.",
+      "ruby": [
+       [
+        "電車",
+        "でんしゃ"
+       ],
+       [
+        "が"
+       ],
+       [
+        "便利",
+        "べんり"
+       ],
+       [
+        "ですよ。"
+       ]
+      ],
+      "romaji": "Densha ga benri desu yo.",
+      "hangul": "덴샤 가 벤리 데스 요."
+     },
+     "me": "airport-easy-c16"
+    },
+    {
+     "app": {
+      "ja": "地下一階です。",
+      "ko": "지하 1층이에요.",
+      "ruby": [
+       [
+        "地下",
+        "ちか"
+       ],
+       [
+        "一階",
+        "いっかい"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Chika ikkai desu.",
+      "hangul": "치카 잇카이 데스."
+     },
+     "me": "airport-easy-c20"
+    },
+    {
+     "app": {
+      "ja": "あの機械で買えます。",
+      "ko": "저 기계에서 살 수 있어요.",
+      "ruby": [
+       [
+        "あの"
+       ],
+       [
+        "機械",
+        "きかい"
+       ],
+       [
+        "で"
+       ],
+       [
+        "買",
+        "か"
+       ],
+       [
+        "えます。"
+       ]
+      ],
+      "romaji": "Ano kikai de kaemasu.",
+      "hangul": "아노 키카이 데 카에마스."
+     },
+     "me": "airport-easy-c21"
+    },
+    {
+     "app": {
+      "ja": "千三百円ぐらいです。",
+      "ko": "1,300엔쯤이에요.",
+      "ruby": [
+       [
+        "千三百円",
+        "せんさんびゃくえん"
+       ],
+       [
+        "ぐらいです。"
+       ]
+      ],
+      "romaji": "Sensanbyakuen gurai desu.",
+      "hangul": "센산뱌쿠엔 구라이 데스."
+     },
+     "me": "airport-easy-d5-05"
+    },
+    {
+     "app": {
+      "ja": "一時間ぐらいです。",
+      "ko": "한 시간쯤이에요.",
+      "ruby": [
+       [
+        "一時間",
+        "いちじかん"
+       ],
+       [
+        "ぐらいです。"
+       ]
+      ],
+      "romaji": "Ichijikan gurai desu.",
+      "hangul": "이치지칸 구라이 데스."
+     },
+     "me": "airport-easy-d5-06"
+    },
+    {
+     "app": {
+      "ja": "一番線です。",
+      "ko": "1번 승강장이에요.",
+      "ruby": [
+       [
+        "一",
+        "いち"
+       ],
+       [
+        "番線",
+        "ばんせん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Ichibansen desu.",
+      "hangul": "이치반센 데스."
+     },
+     "me": "airport-easy-d5-07"
+    },
+    {
+     "app": {
+      "ja": "荷物が多いですね。",
+      "ko": "짐이 많네요.",
+      "ruby": [
+       [
+        "荷物",
+        "にもつ"
+       ],
+       [
+        "が"
+       ],
+       [
+        "多",
+        "おお"
+       ],
+       [
+        "いですね。"
+       ]
+      ],
+      "romaji": "Nimotsu ga ooi desu ne.",
+      "hangul": "니모츠 가 오-이 데스 네."
+     },
+     "me": "airport-easy-d5-08"
+    },
+    {
+     "app": {
+      "ja": "エレベーターはあちらです。",
+      "ko": "엘리베이터는 저쪽이에요.",
+      "ruby": [
+       [
+        "エレベーターはあちらです。"
+       ]
+      ],
+      "romaji": "Erebeetaa wa achira desu.",
+      "hangul": "에레베-타- 와 아치라 데스."
+     },
+     "me": "airport-easy-c29"
+    },
+    {
+     "app": {
+      "ja": "気をつけて。",
+      "ko": "조심히 가세요.",
+      "ruby": [
+       [
+        "気",
+        "き"
+       ],
+       [
+        "をつけて。"
+       ]
+      ],
+      "romaji": "Ki o tsukete.",
+      "hangul": "키 오 츠케테."
+     },
+     "me": "airport-easy-d3-10"
+    }
+   ]
+  }
+ ]
+}

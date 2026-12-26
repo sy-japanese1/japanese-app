@@ -115,6 +115,7 @@ function kanaUnit(h, i) {
     const head = base === 'shi' ? 'sh' : base === 'chi' ? 'ch' : base === 'ji' ? 'j' : base.slice(0, -1) + 'y';
     return [head + YOON[n], 2];
   }
+  if (n && 'ぁぃぅぇぉ'.includes(n) && c === 'う') return ['w' + ROMA[n], 2]; // ウォ wo, ウィ wi
   if (n && 'ぁぃぅぇぉ'.includes(n) && ROMA[c]) return [ROMA[c].slice(0, -1) + ROMA[n], 2];
   return [ROMA[c] !== undefined ? ROMA[c] : c, 1];
 }
@@ -183,13 +184,15 @@ function romajiOf(text, longMark) {
     .replace(/mousukoshi/gi, (m) => m.slice(0, 3) + ' ' + m.slice(3))
     .replace(/desuga\b/g, 'desu ga')
     .replace(/nandesuka/g, 'nan desu ka')
+    .replace(/konnichiha/gi, (m) => m.slice(0, 8) + 'wa')
+    .replace(/omedetougozai/gi, (m) => m.slice(0, 8) + ' ' + m.slice(8))
     .replace(/(^|[.?!] )([a-z])/g, (m, p, c) => p + c.toUpperCase());
 }
 
 // 한글 발음 (로마자에서 만든다). 예: Mizu o kudasai. → 미즈 오 쿠다사이.
 // 긴소리는 '-'로, 작은 っ 은 ㅅ 받침, ん 은 ㄴ 받침으로 적는다.
 const H_INIT = { '': 11, k: 15, g: 0, s: 9, sh: 9, z: 12, j: 12, t: 16, ch: 14, ts: 14, d: 3, n: 2, h: 18, f: 18, b: 7, p: 17, m: 6, y: 11, r: 5, w: 11, v: 7 };
-const H_V = { a: 0, i: 20, u: 13, e: 5, o: 8, ya: 2, yu: 17, yo: 12, wa: 9, wo: 8 };
+const H_V = { a: 0, i: 20, u: 13, e: 5, o: 8, ya: 2, yu: 17, yo: 12, wa: 9, wo: 14, wi: 16, we: 15 };
 function hSyl(init, vow) {
   return String.fromCharCode(0xac00 + (H_INIT[init] * 21 + H_V[vow]) * 28);
 }
@@ -231,8 +234,13 @@ function hangulOf(romaji) {
         init = '';
         vow = { a: 'ya', u: 'yu', o: 'yo', e: 'e', i: 'i' }[m[2]];
       } else if (init === 'w') {
+        // ワ 와, ウォ 워 (ウォン 원)
         init = '';
-        vow = m[2] === 'a' ? 'wa' : m[2];
+        vow = m[2] === 'a' ? 'wa' : m[2] === 'o' ? 'wo' : m[2];
+      } else if (init === 'f' && m[2] !== 'u') {
+        // ファ 화, フィ 휘, フェ 훼, フォ 포
+        if (m[2] === 'o') init = 'p';
+        else vow = { a: 'wa', i: 'wi', e: 'we' }[m[2]];
       } else if (init === 'sh' && m[2] !== 'i') {
         // しゃ 샤, しゅ 슈, しょ 쇼 (ちゃ 차, じゃ 자 처럼 ㅊ·ㅈ 은 그대로)
         vow = { a: 'ya', u: 'yu', o: 'yo', e: 'e' }[m[2]];
@@ -323,7 +331,7 @@ function build(file) {
   }
 
   const lines = dialogs.reduce((n, d) => n + d.turns.length, 0) + sentences.filter((x) => x.kind !== 'dialog').length;
-  const meta = { id: src.id, level: src.level || '', order: src.order || 99, topic: src.topic, title: src.title, titleJa: src.titleJa, count: sentences.length, lines };
+  const meta = { id: src.id, situation: src.situation || src.id, num: src.num || 99, icon: src.icon || '', level: src.level || '', order: src.order || 99, topic: src.topic, title: src.title, titleJa: src.titleJa, count: sentences.length, lines };
   const out = Object.assign({}, meta, { sentences, dialogs });
   fs.writeFileSync(path.join(OUT, `${src.id}.json`), JSON.stringify(out, null, 1) + '\n');
   return Object.assign(meta, { file: `data/${src.id}.json` });
@@ -338,7 +346,7 @@ kuromoji.builder({ dicPath: DIC }).build(async (err, t) => {
     .filter((f) => f.endsWith('.json'))
     .sort()
     .map(build)
-    .sort((a, b) => a.order - b.order);
+    .sort((a, b) => a.num - b.num || a.order - b.order);
   fs.writeFileSync(path.join(OUT, 'index.json'), JSON.stringify({ situations: index }, null, 1) + '\n');
   for (const s of index) console.log(`${s.title}: ${s.count}문장`);
 });

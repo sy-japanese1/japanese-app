@@ -1097,5 +1097,8 @@
     }
   ],
   "level": "상",
-  "order": 2
+  "order": 2,
+  "situation": "restaurant",
+  "num": 2,
+  "icon": "🍜"
 }

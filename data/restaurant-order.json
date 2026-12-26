@@ -1,5 +1,8 @@
 {
  "id": "restaurant-order",
+ "situation": "restaurant",
+ "num": 2,
+ "icon": "🍜",
  "level": "상",
  "order": 2,
  "topic": "식사·쇼핑",
@@ -2925,7 +2928,7 @@
    "altsJa": [],
    "mistakes": [],
    "note": "",
-   "hangul": "호-쿠 오 쿠다사이."
+   "hangul": "포-쿠 오 쿠다사이."
   },
   {
    "id": "restaurant-order-v17",

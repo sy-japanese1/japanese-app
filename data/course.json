@@ -1,0 +1,43 @@
+{
+ "course": [
+  {
+   "situation": "airport",
+   "num": 1,
+   "title": "공항",
+   "icon": "✈️",
+   "desc": "입국심사, 짐 찾기, 세관, 환전, 시내 가기"
+  },
+  {
+   "situation": "restaurant",
+   "num": 2,
+   "title": "식당",
+   "icon": "🍜",
+   "desc": "자리 안내, 주문, 부탁하기, 계산"
+  },
+  {
+   "situation": "sightseeing",
+   "num": 3,
+   "title": "관광지",
+   "icon": "🏯",
+   "desc": "표 사기, 사진 부탁, 길 묻기, 기념품"
+  },
+  {
+   "num": 4,
+   "title": "호텔",
+   "icon": "🏨",
+   "soon": true
+  },
+  {
+   "num": 5,
+   "title": "교통 (전철·버스·택시)",
+   "icon": "🚃",
+   "soon": true
+  },
+  {
+   "num": 6,
+   "title": "쇼핑",
+   "icon": "🛍️",
+   "soon": true
+  }
+ ]
+}

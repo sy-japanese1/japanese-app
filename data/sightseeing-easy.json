@@ -1,0 +1,2846 @@
+{
+ "id": "sightseeing-easy",
+ "situation": "sightseeing",
+ "num": 3,
+ "icon": "🏯",
+ "level": "하",
+ "order": 1,
+ "topic": "여행·관광",
+ "title": "관광지",
+ "titleJa": "観光地で",
+ "count": 76,
+ "lines": 100,
+ "sentences": [
+  {
+   "id": "sightseeing-easy-c01",
+   "kind": "core",
+   "ja": "入り口はどこですか。",
+   "ruby": [
+    [
+     "入り口",
+     "いりくち"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Irikuchi wa doko desu ka.",
+   "ko": "입구는 어디예요?",
+   "kana": "いりくちはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이리쿠치 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c02",
+   "kind": "core",
+   "ja": "出口はどこですか。",
+   "ruby": [
+    [
+     "出口",
+     "でぐち"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Deguchi wa doko desu ka.",
+   "ko": "출구는 어디예요?",
+   "kana": "でぐちはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "데구치 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c03",
+   "kind": "core",
+   "ja": "チケットはどこで買いますか。",
+   "ruby": [
+    [
+     "チケットはどこで"
+    ],
+    [
+     "買",
+     "か"
+    ],
+    [
+     "いますか。"
+    ]
+   ],
+   "romaji": "Chiketto wa doko de kaimasu ka.",
+   "ko": "표는 어디서 사요?",
+   "kana": "ちけっとはどこでかいますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "치켓토 와 도코 데 카이마스 카."
+  },
+  {
+   "id": "sightseeing-easy-c04",
+   "kind": "core",
+   "ja": "大人二枚ください。",
+   "ruby": [
+    [
+     "大人",
+     "おとな"
+    ],
+    [
+     "二枚",
+     "にまい"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Otona nimai kudasai.",
+   "ko": "어른 두 장 주세요.",
+   "kana": "おとなにまいください",
+   "alts": [
+    "おとなにまいおねがいします"
+   ],
+   "altsJa": [
+    "大人二枚お願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오토나 니마이 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-c05",
+   "kind": "core",
+   "ja": "大人一枚ください。",
+   "ruby": [
+    [
+     "大人",
+     "おとな"
+    ],
+    [
+     "一枚",
+     "いちまい"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Otona ichimai kudasai.",
+   "ko": "어른 한 장 주세요.",
+   "kana": "おとないちまいください",
+   "alts": [
+    "おとないちまいおねがいします"
+   ],
+   "altsJa": [
+    "大人一枚お願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오토나 이치마이 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-c06",
+   "kind": "core",
+   "ja": "いくらですか。",
+   "ruby": [
+    [
+     "いくらですか。"
+    ]
+   ],
+   "romaji": "Ikura desu ka.",
+   "ko": "얼마예요?",
+   "kana": "いくらですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "이쿠라 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c07",
+   "kind": "core",
+   "ja": "何時までですか。",
+   "ruby": [
+    [
+     "何時",
+     "なんじ"
+    ],
+    [
+     "までですか。"
+    ]
+   ],
+   "romaji": "Nanji made desu ka.",
+   "ko": "몇 시까지예요?",
+   "kana": "なんじまでですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "난지 마데 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c08",
+   "kind": "core",
+   "ja": "写真を撮ってもいいですか。",
+   "ruby": [
+    [
+     "写真",
+     "しゃしん"
+    ],
+    [
+     "を"
+    ],
+    [
+     "撮",
+     "と"
+    ],
+    [
+     "ってもいいですか。"
+    ]
+   ],
+   "romaji": "Shashin o totte mo ii desu ka.",
+   "ko": "사진 찍어도 돼요?",
+   "kana": "しゃしんをとってもいいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "샤신 오 톳테 모 이이 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c09",
+   "kind": "core",
+   "ja": "写真を撮ってください。",
+   "ruby": [
+    [
+     "写真",
+     "しゃしん"
+    ],
+    [
+     "を"
+    ],
+    [
+     "撮",
+     "と"
+    ],
+    [
+     "ってください。"
+    ]
+   ],
+   "romaji": "Shashin o totte kudasai.",
+   "ko": "사진 찍어 주세요.",
+   "kana": "しゃしんをとってください",
+   "alts": [
+    "しゃしんをおねがいします",
+    "しゃしんをください"
+   ],
+   "altsJa": [
+    "写真をお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "샤신 오 톳테 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-c10",
+   "kind": "core",
+   "ja": "ここを押してください。",
+   "ruby": [
+    [
+     "ここを"
+    ],
+    [
+     "押",
+     "お"
+    ],
+    [
+     "してください。"
+    ]
+   ],
+   "romaji": "Koko o oshite kudasai.",
+   "ko": "여기를 눌러 주세요.",
+   "kana": "ここをおしてください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코코 오 오시테 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-c11",
+   "kind": "core",
+   "ja": "もう一枚お願いします。",
+   "ruby": [
+    [
+     "もう"
+    ],
+    [
+     "一枚",
+     "いちまい"
+    ],
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Mou ichimai onegai shimasu.",
+   "ko": "한 장 더 부탁해요.",
+   "kana": "もういちまいおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "모- 이치마이 오네가이 시마스."
+  },
+  {
+   "id": "sightseeing-easy-c12",
+   "kind": "core",
+   "ja": "きれいですね。",
+   "ruby": [
+    [
+     "きれいですね。"
+    ]
+   ],
+   "romaji": "Kirei desu ne.",
+   "ko": "예쁘네요.",
+   "kana": "きれいですね",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "키레이 데스 네."
+  },
+  {
+   "id": "sightseeing-easy-c13",
+   "kind": "core",
+   "ja": "すごいですね。",
+   "ruby": [
+    [
+     "すごいですね。"
+    ]
+   ],
+   "romaji": "Sugoi desu ne.",
+   "ko": "대단하네요.",
+   "kana": "すごいですね",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스고이 데스 네."
+  },
+  {
+   "id": "sightseeing-easy-c14",
+   "kind": "core",
+   "ja": "トイレはどこですか。",
+   "ruby": [
+    [
+     "トイレはどこですか。"
+    ]
+   ],
+   "romaji": "Toire wa doko desu ka.",
+   "ko": "화장실은 어디예요?",
+   "kana": "といれはどこですか",
+   "alts": [
+    "おてあらいはどこですか"
+   ],
+   "altsJa": [
+    "お手洗いはどこですか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "토이레 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c15",
+   "kind": "core",
+   "ja": "地図はありますか。",
+   "ruby": [
+    [
+     "地図",
+     "ちず"
+    ],
+    [
+     "はありますか。"
+    ]
+   ],
+   "romaji": "Chizu wa arimasu ka.",
+   "ko": "지도 있어요?",
+   "kana": "ちずはありますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "치즈 와 아리마스 카."
+  },
+  {
+   "id": "sightseeing-easy-c16",
+   "kind": "core",
+   "ja": "韓国語の地図はありますか。",
+   "ruby": [
+    [
+     "韓国",
+     "かんこく"
+    ],
+    [
+     "語",
+     "ご"
+    ],
+    [
+     "の"
+    ],
+    [
+     "地図",
+     "ちず"
+    ],
+    [
+     "はありますか。"
+    ]
+   ],
+   "romaji": "Kankokugo no chizu wa arimasu ka.",
+   "ko": "한국어 지도 있어요?",
+   "kana": "かんこくごのちずはありますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "칸코쿠고 노 치즈 와 아리마스 카."
+  },
+  {
+   "id": "sightseeing-easy-c17",
+   "kind": "core",
+   "ja": "ここはどこですか。",
+   "ruby": [
+    [
+     "ここはどこですか。"
+    ]
+   ],
+   "romaji": "Koko wa doko desu ka.",
+   "ko": "여기는 어디예요?",
+   "kana": "ここはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코코 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c18",
+   "kind": "core",
+   "ja": "駅はどこですか。",
+   "ruby": [
+    [
+     "駅",
+     "えき"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Eki wa doko desu ka.",
+   "ko": "역은 어디예요?",
+   "kana": "えきはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "에키 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c19",
+   "kind": "core",
+   "ja": "歩いて行けますか。",
+   "ruby": [
+    [
+     "歩",
+     "ある"
+    ],
+    [
+     "いて"
+    ],
+    [
+     "行",
+     "い"
+    ],
+    [
+     "けますか。"
+    ]
+   ],
+   "romaji": "Aruite ikemasu ka.",
+   "ko": "걸어서 갈 수 있어요?",
+   "kana": "あるいていけますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "아루이테 이케마스 카."
+  },
+  {
+   "id": "sightseeing-easy-c20",
+   "kind": "core",
+   "ja": "どのくらいかかりますか。",
+   "ruby": [
+    [
+     "どのくらいかかりますか。"
+    ]
+   ],
+   "romaji": "Dono kurai kakarimasu ka.",
+   "ko": "얼마나 걸려요?",
+   "kana": "どのくらいかかりますか",
+   "alts": [
+    "どれくらいかかりますか"
+   ],
+   "altsJa": [
+    "どれくらいかかりますか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "도노 쿠라이 카카리마스 카."
+  },
+  {
+   "id": "sightseeing-easy-c21",
+   "kind": "core",
+   "ja": "これは何ですか。",
+   "ruby": [
+    [
+     "これは"
+    ],
+    [
+     "何",
+     "なん"
+    ],
+    [
+     "ですか。"
+    ]
+   ],
+   "romaji": "Kore wa nan desu ka.",
+   "ko": "이건 뭐예요?",
+   "kana": "これはなんですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 와 난 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c22",
+   "kind": "core",
+   "ja": "おみやげはどこですか。",
+   "ruby": [
+    [
+     "おみやげはどこですか。"
+    ]
+   ],
+   "romaji": "Omiyage wa doko desu ka.",
+   "ko": "기념품은 어디 있어요?",
+   "kana": "おみやげはどこですか",
+   "alts": [
+    "おみやげはどこでかえますか"
+   ],
+   "altsJa": [
+    "おみやげはどこで買えますか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오미야게 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c23",
+   "kind": "core",
+   "ja": "これをください。",
+   "ruby": [
+    [
+     "これをください。"
+    ]
+   ],
+   "romaji": "Kore o kudasai.",
+   "ko": "이거 주세요.",
+   "kana": "これをください",
+   "alts": [
+    "これください",
+    "これをおねがいします"
+   ],
+   "altsJa": [
+    "これください。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 오 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-c24",
+   "kind": "core",
+   "ja": "おすすめはどこですか。",
+   "ruby": [
+    [
+     "おすすめはどこですか。"
+    ]
+   ],
+   "romaji": "Osusume wa doko desu ka.",
+   "ko": "추천하는 곳은 어디예요?",
+   "kana": "おすすめはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오스스메 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c25",
+   "kind": "core",
+   "ja": "有名なところはどこですか。",
+   "ruby": [
+    [
+     "有名",
+     "ゆうめい"
+    ],
+    [
+     "なところはどこですか。"
+    ]
+   ],
+   "romaji": "Yuumeina tokoro wa doko desu ka.",
+   "ko": "유명한 곳은 어디예요?",
+   "kana": "ゆうめいなところはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "유-메이나 토코로 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-c26",
+   "kind": "core",
+   "ja": "ロッカーはありますか。",
+   "ruby": [
+    [
+     "ロッカーはありますか。"
+    ]
+   ],
+   "romaji": "Rokkaa wa arimasu ka.",
+   "ko": "사물함 있어요?",
+   "kana": "ろっかーはありますか",
+   "alts": [
+    "こいんろっかーはありますか"
+   ],
+   "altsJa": [
+    "コインロッカーはありますか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "롯카- 와 아리마스 카."
+  },
+  {
+   "id": "sightseeing-easy-c27",
+   "kind": "core",
+   "ja": "ちょっと待ってください。",
+   "ruby": [
+    [
+     "ちょっと"
+    ],
+    [
+     "待",
+     "ま"
+    ],
+    [
+     "ってください。"
+    ]
+   ],
+   "romaji": "Chotto matte kudasai.",
+   "ko": "잠깐만 기다려 주세요.",
+   "kana": "ちょっとまってください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "촛토 맛테 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-c28",
+   "kind": "core",
+   "ja": "すみません。",
+   "ruby": [
+    [
+     "すみません。"
+    ]
+   ],
+   "romaji": "Sumimasen.",
+   "ko": "저기요. / 죄송해요.",
+   "kana": "すみません",
+   "alts": [
+    "すいません"
+   ],
+   "altsJa": [
+    "すいません。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스미마센."
+  },
+  {
+   "id": "sightseeing-easy-c29",
+   "kind": "core",
+   "ja": "ありがとうございます。",
+   "ruby": [
+    [
+     "ありがとうございます。"
+    ]
+   ],
+   "romaji": "Arigatou gozaimasu.",
+   "ko": "감사합니다.",
+   "kana": "ありがとうございます",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "아리가토- 고자이마스."
+  },
+  {
+   "id": "sightseeing-easy-c30",
+   "kind": "core",
+   "ja": "楽しかったです。",
+   "ruby": [
+    [
+     "楽",
+     "たの"
+    ],
+    [
+     "しかったです。"
+    ]
+   ],
+   "romaji": "Tanoshikatta desu.",
+   "ko": "즐거웠어요.",
+   "kana": "たのしかったです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "타노시캇타 데스."
+  },
+  {
+   "id": "sightseeing-easy-d1-02",
+   "kind": "dialog",
+   "ja": "カードでいいですか。",
+   "ruby": [
+    [
+     "カードでいいですか。"
+    ]
+   ],
+   "romaji": "Kaado de ii desu ka.",
+   "ko": "카드로 돼요?",
+   "kana": "かーどでいいですか",
+   "alts": [
+    "かーどはつかえますか"
+   ],
+   "altsJa": [
+    "カードは使えますか。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카-도 데 이이 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-d1-08",
+   "kind": "dialog",
+   "ja": "わかりました。",
+   "ruby": [
+    [
+     "わかりました。"
+    ]
+   ],
+   "romaji": "Wakarimashita.",
+   "ko": "알겠어요.",
+   "kana": "わかりました",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와카리마시타."
+  },
+  {
+   "id": "sightseeing-easy-d1-09",
+   "kind": "dialog",
+   "ja": "外はいいですか。",
+   "ruby": [
+    [
+     "外",
+     "そと"
+    ],
+    [
+     "はいいですか。"
+    ]
+   ],
+   "romaji": "Soto wa ii desu ka.",
+   "ko": "밖은 돼요?",
+   "kana": "そとはいいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "소토 와 이이 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-d2-01",
+   "kind": "dialog",
+   "ja": "すみません、写真を撮ってください。",
+   "ruby": [
+    [
+     "すみません、"
+    ],
+    [
+     "写真",
+     "しゃしん"
+    ],
+    [
+     "を"
+    ],
+    [
+     "撮",
+     "と"
+    ],
+    [
+     "ってください。"
+    ]
+   ],
+   "romaji": "Sumimasen, shashin o totte kudasai.",
+   "ko": "저기요, 사진 좀 찍어 주세요.",
+   "kana": "すみませんしゃしんをとってください",
+   "alts": [
+    "すみませんしゃしんをおねがいします",
+    "すみませんしゃしんをください"
+   ],
+   "altsJa": [
+    "すみません、写真をお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스미마센, 샤신 오 톳테 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-d2-03",
+   "kind": "dialog",
+   "ja": "はい、お願いします。",
+   "ruby": [
+    [
+     "はい、お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Hai, onegai shimasu.",
+   "ko": "네, 부탁해요.",
+   "kana": "はいおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 오네가이 시마스."
+  },
+  {
+   "id": "sightseeing-easy-d2-04",
+   "kind": "dialog",
+   "ja": "縦でお願いします。",
+   "ruby": [
+    [
+     "縦",
+     "たて"
+    ],
+    [
+     "でお"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Tate de onegai shimasu.",
+   "ko": "세로로 부탁해요.",
+   "kana": "たてでおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "타테 데 오네가이 시마스."
+  },
+  {
+   "id": "sightseeing-easy-d2-05",
+   "kind": "dialog",
+   "ja": "お願いします。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Onegai shimasu.",
+   "ko": "부탁해요.",
+   "kana": "おねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오네가이 시마스."
+  },
+  {
+   "id": "sightseeing-easy-d2-07",
+   "kind": "dialog",
+   "ja": "はい、ありがとうございます。",
+   "ruby": [
+    [
+     "はい、ありがとうございます。"
+    ]
+   ],
+   "romaji": "Hai, arigatou gozaimasu.",
+   "ko": "네, 감사합니다.",
+   "kana": "はいありがとうございます",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 아리가토- 고자이마스."
+  },
+  {
+   "id": "sightseeing-easy-d2-08",
+   "kind": "dialog",
+   "ja": "わあ、いいですね。",
+   "ruby": [
+    [
+     "わあ、いいですね。"
+    ]
+   ],
+   "romaji": "Waa, ii desu ne.",
+   "ko": "와, 좋네요.",
+   "kana": "わあいいですね",
+   "alts": [
+    "いいですね"
+   ],
+   "altsJa": [
+    "いいですね。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와-, 이이 데스 네."
+  },
+  {
+   "id": "sightseeing-easy-d2-09",
+   "kind": "dialog",
+   "ja": "はい、いいですよ。",
+   "ruby": [
+    [
+     "はい、いいですよ。"
+    ]
+   ],
+   "romaji": "Hai, ii desu yo.",
+   "ko": "네, 좋아요.",
+   "kana": "はいいいですよ",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 이이 데스 요."
+  },
+  {
+   "id": "sightseeing-easy-d2-10",
+   "kind": "dialog",
+   "ja": "どういたしまして。",
+   "ruby": [
+    [
+     "どういたしまして。"
+    ]
+   ],
+   "romaji": "Douitashimashite.",
+   "ko": "천만에요.",
+   "kana": "どういたしまして",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "도-이타시마시테."
+  },
+  {
+   "id": "sightseeing-easy-d3-01",
+   "kind": "dialog",
+   "ja": "すみません、ここはどこですか。",
+   "ruby": [
+    [
+     "すみません、ここはどこですか。"
+    ]
+   ],
+   "romaji": "Sumimasen, koko wa doko desu ka.",
+   "ko": "저기요, 여기는 어디예요?",
+   "kana": "すみませんここはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "스미마센, 코코 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-d3-02",
+   "kind": "dialog",
+   "ja": "浅草寺はどこですか。",
+   "ruby": [
+    [
+     "浅草寺",
+     "せんそうじ"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Sensouji wa doko desu ka.",
+   "ko": "센소지는 어디예요?",
+   "kana": "せんそうじはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "센소-지 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-d3-05",
+   "kind": "dialog",
+   "ja": "おみくじは何ですか。",
+   "ruby": [
+    [
+     "おみくじは"
+    ],
+    [
+     "何",
+     "なん"
+    ],
+    [
+     "ですか。"
+    ]
+   ],
+   "romaji": "Omikuji wa nan desu ka.",
+   "ko": "오미쿠지가 뭐예요?",
+   "kana": "おみくじはなんですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오미쿠지 와 난 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-d3-06",
+   "kind": "dialog",
+   "ja": "一回いくらですか。",
+   "ruby": [
+    [
+     "一回",
+     "いっかい"
+    ],
+    [
+     "いくらですか。"
+    ]
+   ],
+   "romaji": "Ikkai ikura desu ka.",
+   "ko": "한 번에 얼마예요?",
+   "kana": "いっかいいくらですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "잇카이 이쿠라 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-d3-07",
+   "kind": "dialog",
+   "ja": "じゃあ、一回お願いします。",
+   "ruby": [
+    [
+     "じゃあ、"
+    ],
+    [
+     "一回",
+     "いっかい"
+    ],
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Jaa, ikkai onegai shimasu.",
+   "ko": "그럼 한 번 부탁해요.",
+   "kana": "じゃあいっかいおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "자-, 잇카이 오네가이 시마스."
+  },
+  {
+   "id": "sightseeing-easy-d3-08",
+   "kind": "dialog",
+   "ja": "やった！うれしいです。",
+   "ruby": [
+    [
+     "やった！うれしいです。"
+    ]
+   ],
+   "romaji": "Yatta! Ureshii desu.",
+   "ko": "앗싸! 기뻐요.",
+   "kana": "やったうれしいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "얏타! 우레시이 데스."
+  },
+  {
+   "id": "sightseeing-easy-d3-10",
+   "kind": "dialog",
+   "ja": "わあ、見たいです。",
+   "ruby": [
+    [
+     "わあ、"
+    ],
+    [
+     "見",
+     "み"
+    ],
+    [
+     "たいです。"
+    ]
+   ],
+   "romaji": "Waa, mitai desu.",
+   "ko": "와, 보고 싶어요.",
+   "kana": "わあみたいです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "와-, 미타이 데스."
+  },
+  {
+   "id": "sightseeing-easy-d4-03",
+   "kind": "dialog",
+   "ja": "かわいいですね。",
+   "ruby": [
+    [
+     "かわいいですね。"
+    ]
+   ],
+   "romaji": "Kawaii desu ne.",
+   "ko": "귀엽네요.",
+   "kana": "かわいいですね",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "카와이이 데스 네."
+  },
+  {
+   "id": "sightseeing-easy-d4-04",
+   "kind": "dialog",
+   "ja": "これを二つください。",
+   "ruby": [
+    [
+     "これを"
+    ],
+    [
+     "二",
+     "ふた"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Kore o futatsu kudasai.",
+   "ko": "이거 두 개 주세요.",
+   "kana": "これをふたつください",
+   "alts": [
+    "これをふたつおねがいします"
+   ],
+   "altsJa": [
+    "これを二つお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 오 후타츠 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-d4-06",
+   "kind": "dialog",
+   "ja": "袋をください。",
+   "ruby": [
+    [
+     "袋",
+     "ふくろ"
+    ],
+    [
+     "をください。"
+    ]
+   ],
+   "romaji": "Fukuro o kudasai.",
+   "ko": "봉투 주세요.",
+   "kana": "ふくろをください",
+   "alts": [
+    "ふくろをおねがいします"
+   ],
+   "altsJa": [
+    "袋をお願いします。"
+   ],
+   "mistakes": [],
+   "note": "",
+   "hangul": "후쿠로 오 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-d4-08",
+   "kind": "dialog",
+   "ja": "はい、プレゼントです。",
+   "ruby": [
+    [
+     "はい、プレゼントです。"
+    ]
+   ],
+   "romaji": "Hai, purezento desu.",
+   "ko": "네, 선물이에요.",
+   "kana": "はいぷれぜんとです",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 푸레젠토 데스."
+  },
+  {
+   "id": "sightseeing-easy-d4-10",
+   "kind": "dialog",
+   "ja": "また来ます。",
+   "ruby": [
+    [
+     "また"
+    ],
+    [
+     "来",
+     "き"
+    ],
+    [
+     "ます。"
+    ]
+   ],
+   "romaji": "Mata kimasu.",
+   "ko": "또 올게요.",
+   "kana": "またきます",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "마타 키마스."
+  },
+  {
+   "id": "sightseeing-easy-d5-04",
+   "kind": "dialog",
+   "ja": "夜も開いていますか。",
+   "ruby": [
+    [
+     "夜",
+     "よる"
+    ],
+    [
+     "も"
+    ],
+    [
+     "開",
+     "ひら"
+    ],
+    [
+     "いていますか。"
+    ]
+   ],
+   "romaji": "Yoru mo hiraite imasu ka.",
+   "ko": "밤에도 열어요?",
+   "kana": "よるもひらいていますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "요루 모 히라이테 이마스 카."
+  },
+  {
+   "id": "sightseeing-easy-d5-07",
+   "kind": "dialog",
+   "ja": "高いですか。",
+   "ruby": [
+    [
+     "高",
+     "たか"
+    ],
+    [
+     "いですか。"
+    ]
+   ],
+   "romaji": "Takai desu ka.",
+   "ko": "비싸요?",
+   "kana": "たかいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "타카이 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-d5-10",
+   "kind": "dialog",
+   "ja": "はい、ありがとうございました。",
+   "ruby": [
+    [
+     "はい、ありがとうございました。"
+    ]
+   ],
+   "romaji": "Hai, arigatou gozaimashita.",
+   "ko": "네, 감사했습니다.",
+   "kana": "はいありがとうございました",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "하이, 아리가토- 고자이마시타."
+  },
+  {
+   "id": "sightseeing-easy-v01",
+   "kind": "variation",
+   "ja": "大人三枚ください。",
+   "ruby": [
+    [
+     "大人",
+     "おとな"
+    ],
+    [
+     "三枚",
+     "さんまい"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Otona sanmai kudasai.",
+   "ko": "어른 세 장 주세요.",
+   "kana": "おとなさんまいください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오토나 산마이 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-v02",
+   "kind": "variation",
+   "ja": "子ども一枚ください。",
+   "ruby": [
+    [
+     "子",
+     "こ"
+    ],
+    [
+     "ども"
+    ],
+    [
+     "一枚",
+     "いちまい"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Kodomo ichimai kudasai.",
+   "ko": "어린이 한 장 주세요.",
+   "kana": "こどもいちまいください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코도모 이치마이 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-v03",
+   "kind": "variation",
+   "ja": "大人一枚と子ども一枚ください。",
+   "ruby": [
+    [
+     "大人",
+     "おとな"
+    ],
+    [
+     "一枚",
+     "いちまい"
+    ],
+    [
+     "と"
+    ],
+    [
+     "子",
+     "こ"
+    ],
+    [
+     "ども"
+    ],
+    [
+     "一枚",
+     "いちまい"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Otona ichimai to kodomo ichimai kudasai.",
+   "ko": "어른 한 장이랑 어린이 한 장 주세요.",
+   "kana": "おとないちまいとこどもいちまいください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오토나 이치마이 토 코도모 이치마이 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-v04",
+   "kind": "variation",
+   "ja": "学生一枚ください。",
+   "ruby": [
+    [
+     "学生",
+     "がくせい"
+    ],
+    [
+     "一枚",
+     "いちまい"
+    ],
+    [
+     "ください。"
+    ]
+   ],
+   "romaji": "Gakusei ichimai kudasai.",
+   "ko": "학생 한 장 주세요.",
+   "kana": "がくせいいちまいください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "가쿠세이 이치마이 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-v05",
+   "kind": "variation",
+   "ja": "何時からですか。",
+   "ruby": [
+    [
+     "何時",
+     "なんじ"
+    ],
+    [
+     "からですか。"
+    ]
+   ],
+   "romaji": "Nanji kara desu ka.",
+   "ko": "몇 시부터예요?",
+   "kana": "なんじからですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "난지 카라 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-v06",
+   "kind": "variation",
+   "ja": "お城はどこですか。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "城",
+     "しろ"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Oshiro wa doko desu ka.",
+   "ko": "성은 어디예요?",
+   "kana": "おしろはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오시로 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-v07",
+   "kind": "variation",
+   "ja": "お寺はどこですか。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "寺",
+     "てら"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Otera wa doko desu ka.",
+   "ko": "절은 어디예요?",
+   "kana": "おてらはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오테라 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-v08",
+   "kind": "variation",
+   "ja": "神社はどこですか。",
+   "ruby": [
+    [
+     "神社",
+     "じんじゃ"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Jinja wa doko desu ka.",
+   "ko": "신사는 어디예요?",
+   "kana": "じんじゃはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "진자 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-v09",
+   "kind": "variation",
+   "ja": "美術館はどこですか。",
+   "ruby": [
+    [
+     "美術館",
+     "びじゅつかん"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Bijutsukan wa doko desu ka.",
+   "ko": "미술관은 어디예요?",
+   "kana": "びじゅつかんはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "비주츠칸 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-v10",
+   "kind": "variation",
+   "ja": "バス停はどこですか。",
+   "ruby": [
+    [
+     "バス"
+    ],
+    [
+     "停",
+     "てい"
+    ],
+    [
+     "はどこですか。"
+    ]
+   ],
+   "romaji": "Basutei wa doko desu ka.",
+   "ko": "버스 정류장은 어디예요?",
+   "kana": "ばすていはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "바스테이 와 도코 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-v11",
+   "kind": "variation",
+   "ja": "横でお願いします。",
+   "ruby": [
+    [
+     "横",
+     "よこ"
+    ],
+    [
+     "でお"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Yoko de onegai shimasu.",
+   "ko": "가로로 부탁해요.",
+   "kana": "よこでおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "요코 데 오네가이 시마스."
+  },
+  {
+   "id": "sightseeing-easy-v12",
+   "kind": "variation",
+   "ja": "もう一回お願いします。",
+   "ruby": [
+    [
+     "もう"
+    ],
+    [
+     "一回",
+     "いっかい"
+    ],
+    [
+     "お"
+    ],
+    [
+     "願",
+     "ねが"
+    ],
+    [
+     "いします。"
+    ]
+   ],
+   "romaji": "Mou ikkai onegai shimasu.",
+   "ko": "한 번 더 부탁해요.",
+   "kana": "もういっかいおねがいします",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "모- 잇카이 오네가이 시마스."
+  },
+  {
+   "id": "sightseeing-easy-v13",
+   "kind": "variation",
+   "ja": "ここで写真を撮ってもいいですか。",
+   "ruby": [
+    [
+     "ここで"
+    ],
+    [
+     "写真",
+     "しゃしん"
+    ],
+    [
+     "を"
+    ],
+    [
+     "撮",
+     "と"
+    ],
+    [
+     "ってもいいですか。"
+    ]
+   ],
+   "romaji": "Koko de shashin o totte mo ii desu ka.",
+   "ko": "여기서 사진 찍어도 돼요?",
+   "kana": "ここでしゃしんをとってもいいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코코 데 샤신 오 톳테 모 이이 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-v14",
+   "kind": "variation",
+   "ja": "動画を撮ってもいいですか。",
+   "ruby": [
+    [
+     "動画",
+     "どうが"
+    ],
+    [
+     "を"
+    ],
+    [
+     "撮",
+     "と"
+    ],
+    [
+     "ってもいいですか。"
+    ]
+   ],
+   "romaji": "Douga o totte mo ii desu ka.",
+   "ko": "동영상 찍어도 돼요?",
+   "kana": "どうがをとってもいいですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "도-가 오 톳테 모 이이 데스 카."
+  },
+  {
+   "id": "sightseeing-easy-v15",
+   "kind": "variation",
+   "ja": "これを三つください。",
+   "ruby": [
+    [
+     "これを"
+    ],
+    [
+     "三",
+     "みっ"
+    ],
+    [
+     "つください。"
+    ]
+   ],
+   "romaji": "Kore o mittsu kudasai.",
+   "ko": "이거 세 개 주세요.",
+   "kana": "これをみっつください",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "코레 오 밋츠 쿠다사이."
+  },
+  {
+   "id": "sightseeing-easy-v16",
+   "kind": "variation",
+   "ja": "かっこいいですね。",
+   "ruby": [
+    [
+     "かっこいいですね。"
+    ]
+   ],
+   "romaji": "Kakkoii desu ne.",
+   "ko": "멋있네요.",
+   "kana": "かっこいいですね",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "캇코이이 데스 네."
+  },
+  {
+   "id": "sightseeing-easy-v17",
+   "kind": "variation",
+   "ja": "おいしそうですね。",
+   "ruby": [
+    [
+     "おいしそうですね。"
+    ]
+   ],
+   "romaji": "Oishisou desu ne.",
+   "ko": "맛있어 보이네요.",
+   "kana": "おいしそうですね",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오이시소- 데스 네."
+  },
+  {
+   "id": "sightseeing-easy-v18",
+   "kind": "variation",
+   "ja": "ベンチはありますか。",
+   "ruby": [
+    [
+     "ベンチはありますか。"
+    ]
+   ],
+   "romaji": "Benchi wa arimasu ka.",
+   "ko": "벤치 있어요?",
+   "kana": "べんちはありますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "벤치 와 아리마스 카."
+  },
+  {
+   "id": "sightseeing-easy-v19",
+   "kind": "variation",
+   "ja": "自動販売機はありますか。",
+   "ruby": [
+    [
+     "自動",
+     "じどう"
+    ],
+    [
+     "販売",
+     "はんばい"
+    ],
+    [
+     "機",
+     "き"
+    ],
+    [
+     "はありますか。"
+    ]
+   ],
+   "romaji": "Jidou hanbaiki wa arimasu ka.",
+   "ko": "자판기 있어요?",
+   "kana": "じどうはんばいきはありますか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "지도- 한바이키 와 아리마스 카."
+  },
+  {
+   "id": "sightseeing-easy-v20",
+   "kind": "variation",
+   "ja": "お守りはどこですか。",
+   "ruby": [
+    [
+     "お"
+    ],
+    [
+     "守",
+     "まも"
+    ],
+    [
+     "りはどこですか。"
+    ]
+   ],
+   "romaji": "Omamori wa doko desu ka.",
+   "ko": "부적은 어디 있어요?",
+   "kana": "おまもりはどこですか",
+   "alts": [],
+   "altsJa": [],
+   "mistakes": [],
+   "note": "",
+   "hangul": "오마모리 와 도코 데스 카."
+  }
+ ],
+ "dialogs": [
+  {
+   "title": "표 사기",
+   "turns": [
+    {
+     "app": {
+      "ja": "いらっしゃいませ。",
+      "ko": "어서 오세요.",
+      "ruby": [
+       [
+        "いらっしゃいませ。"
+       ]
+      ],
+      "romaji": "Irasshaimase.",
+      "hangul": "이랏샤이마세."
+     },
+     "me": "sightseeing-easy-c04"
+    },
+    {
+     "app": {
+      "ja": "大人二枚ですね。千円です。",
+      "ko": "어른 두 장이요. 천 엔이에요.",
+      "ruby": [
+       [
+        "大人",
+        "おとな"
+       ],
+       [
+        "二枚",
+        "にまい"
+       ],
+       [
+        "ですね。"
+       ],
+       [
+        "千円",
+        "せんえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Otona nimai desu ne. Sen'en desu.",
+      "hangul": "오토나 니마이 데스 네. 센엔 데스."
+     },
+     "me": "sightseeing-easy-d1-02"
+    },
+    {
+     "app": {
+      "ja": "はい、大丈夫です。",
+      "ko": "네, 돼요.",
+      "ruby": [
+       [
+        "はい、"
+       ],
+       [
+        "大丈夫",
+        "だいじょうぶ"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Hai, daijoubu desu.",
+      "hangul": "하이, 다이조-부 데스."
+     },
+     "me": "sightseeing-easy-c07"
+    },
+    {
+     "app": {
+      "ja": "五時までです。",
+      "ko": "5시까지예요.",
+      "ruby": [
+       [
+        "五時",
+        "ごじ"
+       ],
+       [
+        "までです。"
+       ]
+      ],
+      "romaji": "Goji made desu.",
+      "hangul": "고지 마데 데스."
+     },
+     "me": "sightseeing-easy-c29"
+    },
+    {
+     "app": {
+      "ja": "こちら、地図です。",
+      "ko": "여기 지도예요.",
+      "ruby": [
+       [
+        "こちら、"
+       ],
+       [
+        "地図",
+        "ちず"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Kochira, chizu desu.",
+      "hangul": "코치라, 치즈 데스."
+     },
+     "me": "sightseeing-easy-c16"
+    },
+    {
+     "app": {
+      "ja": "はい、どうぞ。",
+      "ko": "네, 여기요.",
+      "ruby": [
+       [
+        "はい、どうぞ。"
+       ]
+      ],
+      "romaji": "Hai, douzo.",
+      "hangul": "하이, 도-조."
+     },
+     "me": "sightseeing-easy-c01"
+    },
+    {
+     "app": {
+      "ja": "あちらです。",
+      "ko": "저쪽이에요.",
+      "ruby": [
+       [
+        "あちらです。"
+       ]
+      ],
+      "romaji": "Achira desu.",
+      "hangul": "아치라 데스."
+     },
+     "me": "sightseeing-easy-c26"
+    },
+    {
+     "app": {
+      "ja": "入り口の右にあります。",
+      "ko": "입구 오른쪽에 있어요.",
+      "ruby": [
+       [
+        "入り口",
+        "いりくち"
+       ],
+       [
+        "の"
+       ],
+       [
+        "右",
+        "みぎ"
+       ],
+       [
+        "にあります。"
+       ]
+      ],
+      "romaji": "Irikuchi no migi ni arimasu.",
+      "hangul": "이리쿠치 노 미기 니 아리마스."
+     },
+     "me": "sightseeing-easy-d1-08"
+    },
+    {
+     "app": {
+      "ja": "中は写真はだめです。",
+      "ko": "안에서는 사진을 찍으면 안 돼요.",
+      "ruby": [
+       [
+        "中",
+        "なか"
+       ],
+       [
+        "は"
+       ],
+       [
+        "写真",
+        "しゃしん"
+       ],
+       [
+        "はだめです。"
+       ]
+      ],
+      "romaji": "Naka wa shashin wa dame desu.",
+      "hangul": "나카 와 샤신 와 다메 데스."
+     },
+     "me": "sightseeing-easy-d1-09"
+    },
+    {
+     "app": {
+      "ja": "外は大丈夫です。",
+      "ko": "밖은 괜찮아요.",
+      "ruby": [
+       [
+        "外",
+        "そと"
+       ],
+       [
+        "は"
+       ],
+       [
+        "大丈夫",
+        "だいじょうぶ"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Soto wa daijoubu desu.",
+      "hangul": "소토 와 다이조-부 데스."
+     },
+     "me": "sightseeing-easy-c29"
+    }
+   ]
+  },
+  {
+   "title": "사진 부탁하기",
+   "turns": [
+    {
+     "app": {
+      "ja": "はい？",
+      "ko": "네?",
+      "ruby": [
+       [
+        "はい？"
+       ]
+      ],
+      "romaji": "Hai?",
+      "hangul": "하이?"
+     },
+     "me": "sightseeing-easy-d2-01"
+    },
+    {
+     "app": {
+      "ja": "いいですよ。",
+      "ko": "좋아요.",
+      "ruby": [
+       [
+        "いいですよ。"
+       ]
+      ],
+      "romaji": "Ii desu yo.",
+      "hangul": "이이 데스 요."
+     },
+     "me": "sightseeing-easy-c10"
+    },
+    {
+     "app": {
+      "ja": "お城も入れますか。",
+      "ko": "성도 같이 넣을까요?",
+      "ruby": [
+       [
+        "お"
+       ],
+       [
+        "城",
+        "しろ"
+       ],
+       [
+        "も"
+       ],
+       [
+        "入",
+        "い"
+       ],
+       [
+        "れますか。"
+       ]
+      ],
+      "romaji": "Oshiro mo iremasu ka.",
+      "hangul": "오시로 모 이레마스 카."
+     },
+     "me": "sightseeing-easy-d2-03"
+    },
+    {
+     "app": {
+      "ja": "縦ですか、横ですか。",
+      "ko": "세로요, 가로요?",
+      "ruby": [
+       [
+        "縦",
+        "たて"
+       ],
+       [
+        "ですか、"
+       ],
+       [
+        "横",
+        "よこ"
+       ],
+       [
+        "ですか。"
+       ]
+      ],
+      "romaji": "Tate desu ka, yoko desu ka.",
+      "hangul": "타테 데스 카, 요코 데스 카."
+     },
+     "me": "sightseeing-easy-d2-04"
+    },
+    {
+     "app": {
+      "ja": "はい、撮りますよ。",
+      "ko": "네, 찍을게요.",
+      "ruby": [
+       [
+        "はい、"
+       ],
+       [
+        "撮",
+        "と"
+       ],
+       [
+        "りますよ。"
+       ]
+      ],
+      "romaji": "Hai, torimasu yo.",
+      "hangul": "하이, 토리마스 요."
+     },
+     "me": "sightseeing-easy-d2-05"
+    },
+    {
+     "app": {
+      "ja": "はい、チーズ。",
+      "ko": "자, 치즈.",
+      "ruby": [
+       [
+        "はい、チーズ。"
+       ]
+      ],
+      "romaji": "Hai, chiizu.",
+      "hangul": "하이, 치-즈."
+     },
+     "me": "sightseeing-easy-c11"
+    },
+    {
+     "app": {
+      "ja": "これでいいですか。",
+      "ko": "이거 괜찮아요?",
+      "ruby": [
+       [
+        "これでいいですか。"
+       ]
+      ],
+      "romaji": "Kore de ii desu ka.",
+      "hangul": "코레 데 이이 데스 카."
+     },
+     "me": "sightseeing-easy-d2-07"
+    },
+    {
+     "app": {
+      "ja": "どうぞ、見てください。",
+      "ko": "보세요.",
+      "ruby": [
+       [
+        "どうぞ、"
+       ],
+       [
+        "見",
+        "み"
+       ],
+       [
+        "てください。"
+       ]
+      ],
+      "romaji": "Douzo, mite kudasai.",
+      "hangul": "도-조, 미테 쿠다사이."
+     },
+     "me": "sightseeing-easy-d2-08"
+    },
+    {
+     "app": {
+      "ja": "私も撮ってもらえますか。",
+      "ko": "저도 찍어 주실 수 있어요?",
+      "ruby": [
+       [
+        "私",
+        "わたし"
+       ],
+       [
+        "も"
+       ],
+       [
+        "撮",
+        "と"
+       ],
+       [
+        "ってもらえますか。"
+       ]
+      ],
+      "romaji": "Watashi mo totte moraemasu ka.",
+      "hangul": "와타시 모 톳테 모라에마스 카."
+     },
+     "me": "sightseeing-easy-d2-09"
+    },
+    {
+     "app": {
+      "ja": "ありがとうございます。",
+      "ko": "감사합니다.",
+      "ruby": [
+       [
+        "ありがとうございます。"
+       ]
+      ],
+      "romaji": "Arigatou gozaimasu.",
+      "hangul": "아리가토- 고자이마스."
+     },
+     "me": "sightseeing-easy-d2-10"
+    }
+   ]
+  },
+  {
+   "title": "길 묻고 신사·절 구경하기",
+   "turns": [
+    {
+     "app": {
+      "ja": "はい、どうしましたか。",
+      "ko": "네, 무슨 일이세요?",
+      "ruby": [
+       [
+        "はい、どうしましたか。"
+       ]
+      ],
+      "romaji": "Hai, dou shimashita ka.",
+      "hangul": "하이, 도- 시마시타 카."
+     },
+     "me": "sightseeing-easy-d3-01"
+    },
+    {
+     "app": {
+      "ja": "ここは浅草です。",
+      "ko": "여기는 아사쿠사예요.",
+      "ruby": [
+       [
+        "ここは"
+       ],
+       [
+        "浅草",
+        "あさくさ"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Koko wa asakusa desu.",
+      "hangul": "코코 와 아사쿠사 데스."
+     },
+     "me": "sightseeing-easy-d3-02"
+    },
+    {
+     "app": {
+      "ja": "まっすぐ行って、右です。",
+      "ko": "쭉 가서 오른쪽이에요.",
+      "ruby": [
+       [
+        "まっすぐ"
+       ],
+       [
+        "行",
+        "い"
+       ],
+       [
+        "って、"
+       ],
+       [
+        "右",
+        "みぎ"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Massugu itte, migi desu.",
+      "hangul": "맛스구 잇테, 미기 데스."
+     },
+     "me": "sightseeing-easy-c19"
+    },
+    {
+     "app": {
+      "ja": "はい、五分ぐらいです。",
+      "ko": "네, 5분쯤이에요.",
+      "ruby": [
+       [
+        "はい、"
+       ],
+       [
+        "五分",
+        "ごふん"
+       ],
+       [
+        "ぐらいです。"
+       ]
+      ],
+      "romaji": "Hai, gofun gurai desu.",
+      "hangul": "하이, 고훈 구라이 데스."
+     },
+     "me": "sightseeing-easy-c29"
+    },
+    {
+     "app": {
+      "ja": "おみくじはいかがですか。",
+      "ko": "오미쿠지 뽑아 보실래요?",
+      "ruby": [
+       [
+        "おみくじはいかがですか。"
+       ]
+      ],
+      "romaji": "Omikuji wa ikaga desu ka.",
+      "hangul": "오미쿠지 와 이카가 데스 카."
+     },
+     "me": "sightseeing-easy-d3-05"
+    },
+    {
+     "app": {
+      "ja": "運勢を見る紙です。",
+      "ko": "운세를 보는 종이예요.",
+      "ruby": [
+       [
+        "運勢",
+        "うんせい"
+       ],
+       [
+        "を"
+       ],
+       [
+        "見",
+        "み"
+       ],
+       [
+        "る"
+       ],
+       [
+        "紙",
+        "かみ"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Unsei o miru kami desu.",
+      "hangul": "운세이 오 미루 카미 데스."
+     },
+     "me": "sightseeing-easy-d3-06"
+    },
+    {
+     "app": {
+      "ja": "百円です。",
+      "ko": "100엔이에요.",
+      "ruby": [
+       [
+        "百円",
+        "ひゃくえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Hyakuen desu.",
+      "hangul": "햐쿠엔 데스."
+     },
+     "me": "sightseeing-easy-d3-07"
+    },
+    {
+     "app": {
+      "ja": "大吉ですね！",
+      "ko": "대길이네요!",
+      "ruby": [
+       [
+        "大吉",
+        "だいきち"
+       ],
+       [
+        "ですね！"
+       ]
+      ],
+      "romaji": "Daikichi desu ne!",
+      "hangul": "다이키치 데스 네!"
+     },
+     "me": "sightseeing-easy-d3-08"
+    },
+    {
+     "app": {
+      "ja": "おめでとうございます。",
+      "ko": "축하해요.",
+      "ruby": [
+       [
+        "おめでとうございます。"
+       ]
+      ],
+      "romaji": "Omedetou gozaimasu.",
+      "hangul": "오메데토- 고자이마스."
+     },
+     "me": "sightseeing-easy-c29"
+    },
+    {
+     "app": {
+      "ja": "おみやげもありますよ。",
+      "ko": "기념품도 있어요.",
+      "ruby": [
+       [
+        "おみやげもありますよ。"
+       ]
+      ],
+      "romaji": "Omiyage mo arimasu yo.",
+      "hangul": "오미야게 모 아리마스 요."
+     },
+     "me": "sightseeing-easy-d3-10"
+    }
+   ]
+  },
+  {
+   "title": "기념품 사기",
+   "turns": [
+    {
+     "app": {
+      "ja": "いらっしゃいませ。",
+      "ko": "어서 오세요.",
+      "ruby": [
+       [
+        "いらっしゃいませ。"
+       ]
+      ],
+      "romaji": "Irasshaimase.",
+      "hangul": "이랏샤이마세."
+     },
+     "me": "sightseeing-easy-c21"
+    },
+    {
+     "app": {
+      "ja": "これはお守りです。",
+      "ko": "이건 부적이에요.",
+      "ruby": [
+       [
+        "これはお"
+       ],
+       [
+        "守",
+        "まも"
+       ],
+       [
+        "りです。"
+       ]
+      ],
+      "romaji": "Kore wa omamori desu.",
+      "hangul": "코레 와 오마모리 데스."
+     },
+     "me": "sightseeing-easy-c06"
+    },
+    {
+     "app": {
+      "ja": "五百円です。",
+      "ko": "500엔이에요.",
+      "ruby": [
+       [
+        "五百円",
+        "ごひゃくえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Gohyakuen desu.",
+      "hangul": "고햐쿠엔 데스."
+     },
+     "me": "sightseeing-easy-d4-03"
+    },
+    {
+     "app": {
+      "ja": "人気ですよ。",
+      "ko": "인기 있어요.",
+      "ruby": [
+       [
+        "人気",
+        "にんき"
+       ],
+       [
+        "ですよ。"
+       ]
+      ],
+      "romaji": "Ninki desu yo.",
+      "hangul": "닌키 데스 요."
+     },
+     "me": "sightseeing-easy-d4-04"
+    },
+    {
+     "app": {
+      "ja": "二つで千円です。",
+      "ko": "두 개에 천 엔이에요.",
+      "ruby": [
+       [
+        "二",
+        "ふた"
+       ],
+       [
+        "つで"
+       ],
+       [
+        "千円",
+        "せんえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Futatsu de sen'en desu.",
+      "hangul": "후타츠 데 센엔 데스."
+     },
+     "me": "sightseeing-easy-d1-02"
+    },
+    {
+     "app": {
+      "ja": "はい、大丈夫です。",
+      "ko": "네, 돼요.",
+      "ruby": [
+       [
+        "はい、"
+       ],
+       [
+        "大丈夫",
+        "だいじょうぶ"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Hai, daijoubu desu.",
+      "hangul": "하이, 다이조-부 데스."
+     },
+     "me": "sightseeing-easy-d4-06"
+    },
+    {
+     "app": {
+      "ja": "袋は三円です。",
+      "ko": "봉투는 3엔이에요.",
+      "ruby": [
+       [
+        "袋",
+        "ふくろ"
+       ],
+       [
+        "は"
+       ],
+       [
+        "三円",
+        "さんえん"
+       ],
+       [
+        "です。"
+       ]
+      ],
+      "romaji": "Fukuro wa san'en desu.",
+      "hangul": "후쿠로 와 산엔 데스."
+     },
+     "me": "sightseeing-easy-d2-03"
+    },
+    {
+     "app": {
+      "ja": "プレゼントですか。",
+      "ko": "선물이에요?",
+      "ruby": [
+       [
+        "プレゼントですか。"
+       ]
+      ],
+      "romaji": "Purezento desu ka.",
+      "hangul": "푸레젠토 데스 카."
+     },
+     "me": "sightseeing-easy-d4-08"
+    },
+    {
+     "app": {
+      "ja": "一つずつ入れますね。",
+      "ko": "하나씩 넣어 드릴게요.",
+      "ruby": [
+       [
+        "一",
+        "ひと"
+       ],
+       [
+        "つずつ"
+       ],
+       [
+        "入",
+        "い"
+       ],
+       [
+        "れますね。"
+       ]
+      ],
+      "romaji": "Hitotsu zutsu iremasu ne.",
+      "hangul": "히토츠 즈츠 이레마스 네."
+     },
+     "me": "sightseeing-easy-c29"
+    },
+    {
+     "app": {
+      "ja": "ありがとうございました。",
+      "ko": "감사합니다.",
+      "ruby": [
+       [
+        "ありがとうございました。"
+       ]
+      ],
+      "romaji": "Arigatou gozaimashita.",
+      "hangul": "아리가토- 고자이마시타."
+     },
+     "me": "sightseeing-easy-d4-10"
+    }
+   ]
+  },
+  {
+   "title": "다음 갈 곳 묻기",
+   "turns": [
+    {
+     "app": {
+      "ja": "どうしましたか。",
+      "ko": "무슨 일이세요?",
+      "ruby": [
+       [
+        "どうしましたか。"
+       ]
+      ],
+      "romaji": "Dou shimashita ka.",
+      "hangul": "도- 시마시타 카."
+     },
+     "me": "sightseeing-easy-c25"
+    },
+    {
+     "app": {
+      "ja": "スカイツリーはどうですか。",
+      "ko": "스카이트리는 어때요?",
+      "ruby": [
+       [
+        "スカイツリーはどうですか。"
+       ]
+      ],
+      "romaji": "Sukai tsurii wa dou desu ka.",
+      "hangul": "스카이 츠리- 와 도- 데스 카."
+     },
+     "me": "sightseeing-easy-c20"
+    },
+    {
+     "app": {
+      "ja": "電車で十分ぐらいです。",
+      "ko": "전철로 10분쯤이에요.",
+      "ruby": [
+       [
+        "電車",
+        "でんしゃ"
+       ],
+       [
+        "で"
+       ],
+       [
+        "十分",
+        "じゅっぷん"
+       ],
+       [
+        "ぐらいです。"
+       ]
+      ],
+      "romaji": "Densha de juppun gurai desu.",
+      "hangul": "덴샤 데 줏푼 구라이 데스."
+     },
+     "me": "sightseeing-easy-c18"
+    },
+    {
+     "app": {
+      "ja": "この道をまっすぐです。",
+      "ko": "이 길로 쭉 가세요.",
+      "ruby": [
+       [
+        "この"
+       ],
+       [
+        "道",
+        "みち"
+       ],
+       [
+        "をまっすぐです。"
+       ]
+      ],
+      "romaji": "Kono michi o massugu desu.",
+      "hangul": "코노 미치 오 맛스구 데스."
+     },
+     "me": "sightseeing-easy-d5-04"
+    },
+    {
+     "app": {
+      "ja": "はい、夜もきれいですよ。",
+      "ko": "네, 밤에도 예뻐요.",
+      "ruby": [
+       [
+        "はい、"
+       ],
+       [
+        "夜",
+        "よる"
+       ],
+       [
+        "もきれいですよ。"
+       ]
+      ],
+      "romaji": "Hai, yoru mo kirei desu yo.",
+      "hangul": "하이, 요루 모 키레이 데스 요."
+     },
+     "me": "sightseeing-easy-c07"
+    },
+    {
+     "app": {
+      "ja": "十時までです。",
+      "ko": "10시까지예요.",
+      "ruby": [
+       [
+        "十時",
+        "じゅうじ"
+       ],
+       [
+        "までです。"
+       ]
+      ],
+      "romaji": "Juuji made desu.",
+      "hangul": "주-지 마데 데스."
+     },
+     "me": "sightseeing-easy-c03"
+    },
+    {
+     "app": {
+      "ja": "スカイツリーで買えます。",
+      "ko": "스카이트리에서 살 수 있어요.",
+      "ruby": [
+       [
+        "スカイツリーで"
+       ],
+       [
+        "買",
+        "か"
+       ],
+       [
+        "えます。"
+       ]
+      ],
+      "romaji": "Sukai tsurii de kaemasu.",
+      "hangul": "스카이 츠리- 데 카에마스."
+     },
+     "me": "sightseeing-easy-d5-07"
+    },
+    {
+     "app": {
+      "ja": "二千円ぐらいです。",
+      "ko": "2천 엔쯤이에요.",
+      "ruby": [
+       [
+        "二千円",
+        "にせんえん"
+       ],
+       [
+        "ぐらいです。"
+       ]
+      ],
+      "romaji": "Nisen'en gurai desu.",
+      "hangul": "니센엔 구라이 데스."
+     },
+     "me": "sightseeing-easy-d1-08"
+    },
+    {
+     "app": {
+      "ja": "楽しんでくださいね。",
+      "ko": "즐거운 시간 보내세요.",
+      "ruby": [
+       [
+        "楽",
+        "たの"
+       ],
+       [
+        "しんでくださいね。"
+       ]
+      ],
+      "romaji": "Tanoshinde kudasai ne.",
+      "hangul": "타노신데 쿠다사이 네."
+     },
+     "me": "sightseeing-easy-c29"
+    },
+    {
+     "app": {
+      "ja": "気をつけて。",
+      "ko": "조심히 가세요.",
+      "ruby": [
+       [
+        "気",
+        "き"
+       ],
+       [
+        "をつけて。"
+       ]
+      ],
+      "romaji": "Ki o tsukete.",
+      "hangul": "키 오 츠케테."
+     },
+     "me": "sightseeing-easy-d5-10"
+    }
+   ]
+  }
+ ]
+}

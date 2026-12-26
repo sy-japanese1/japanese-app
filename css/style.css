@@ -146,3 +146,10 @@ pre.flags { white-space: pre-wrap; font-size: 0.8rem; background: #f4f4f4; paddi
   .praise-bit { display: none; }
   @keyframes praise-fade { 0%, 80% { opacity: 1; } 100% { opacity: 0; } }
 }
+
+.course-item { text-align: left; display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; column-gap: 8px; }
+.course-icon { font-size: 1.5rem; }
+.course-title { font-weight: 700; }
+.course-desc { grid-column: 2 / 4; font-size: 0.82rem; color: var(--muted); }
+.course-item .count { float: none; }
+.course-item.soon { opacity: 0.55; cursor: default; }

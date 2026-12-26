@@ -1,7 +1,24 @@
 {
  "situations": [
   {
+   "id": "airport-easy",
+   "situation": "airport",
+   "num": 1,
+   "icon": "✈️",
+   "level": "하",
+   "order": 1,
+   "topic": "여행·교통",
+   "title": "공항",
+   "titleJa": "空港で",
+   "count": 79,
+   "lines": 100,
+   "file": "data/airport-easy.json"
+  },
+  {
    "id": "restaurant-order-easy",
+   "situation": "restaurant",
+   "num": 2,
+   "icon": "🍜",
    "level": "하",
    "order": 1,
    "topic": "식사·쇼핑",
@@ -13,6 +30,9 @@
   },
   {
    "id": "restaurant-order",
+   "situation": "restaurant",
+   "num": 2,
+   "icon": "🍜",
    "level": "상",
    "order": 2,
    "topic": "식사·쇼핑",
@@ -21,6 +41,20 @@
    "count": 100,
    "lines": 100,
    "file": "data/restaurant-order.json"
+  },
+  {
+   "id": "sightseeing-easy",
+   "situation": "sightseeing",
+   "num": 3,
+   "icon": "🏯",
+   "level": "하",
+   "order": 1,
+   "topic": "여행·관광",
+   "title": "관광지",
+   "titleJa": "観光地で",
+   "count": 76,
+   "lines": 100,
+   "file": "data/sightseeing-easy.json"
   }
  ]
 }
